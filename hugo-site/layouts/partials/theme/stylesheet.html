@@ -1,0 +1,9 @@
+{{- $stylesheet := "" -}}
+{{- if . -}}
+  {{- $stylesheet = slice (resources.Get "css/oahu-underground.css") (resources.Get "css/site-theme.css") (resources.Get "css/homepage-x-post.css") | resources.Concat "css/journalism.css" -}}
+{{- else -}}
+  {{- $postcssOpts := dict "inlineImports" true "config" "postcss.config.js" -}}
+  {{- $stylesheet = slice (resources.Get "css/main.css") (resources.Get "css/site-theme.css") | resources.Concat "css/technical.css" | css.PostCSS $postcssOpts -}}
+{{- end -}}
+{{- $stylesheet = $stylesheet | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $stylesheet.RelPermalink }}" integrity="{{ $stylesheet.Data.Integrity }}" crossorigin="anonymous" />

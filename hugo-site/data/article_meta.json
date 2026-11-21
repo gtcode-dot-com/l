@@ -6453,6 +6453,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-12T21:45:07.430578+00:00"
   },
+  "news/ai-security/china-linked-hackers-exploit-critical-vmware-vcenter-zero-day-to-gain-admin-access-and-steal-data": {
+    "slug": "news/ai-security/china-linked-hackers-exploit-critical-vmware-vcenter-zero-day-to-gain-admin-access-and-steal-data",
+    "meta_description": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data\",\n  \"description\": \"The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a...\",\n  \"datePublished\": \"2026-11-21T22:27:10.691586+00:00\",\n  \"dateModified\": \"2026-11-21T22:27:10.691586+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:27:42.256616+00:00"
+  },
   "news/ai-security/china-linked-hackers-exploit-vmware-esxi-zero-days-to-escape-virtual-machines": {
     "slug": "news/ai-security/china-linked-hackers-exploit-vmware-esxi-zero-days-to-escape-virtual-machines",
     "meta_description": "Jan 09, 2026 Ravie Lakshmanan Virtualization / Vulnerability Chinese-speaking threat actors are suspected to have leveraged a compromised...",
@@ -9595,6 +9602,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit c-ares DLL Side-Loading to Bypass Security and Deploy Malware\",\n  \"description\": \"Security experts have disclosed details of an active malware campaign that's exploiting a DLL side-loading vulnerability in a legitimate binary...\",\n  \"datePublished\": \"2026-01-14T16:15:12.676896+00:00\",\n  \"dateModified\": \"2026-01-14T16:15:12.676896+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/hackers-exploit-c-ares-dll-side-loading.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/hackers-exploit-c-ares-dll-side-loading.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:55.752134+00:00"
+  },
+  "news/ai-security/hackers-exploit-critical-cisco-expressway-flaw-breach-four-devices-and-reach-internal-network": {
+    "slug": "news/ai-security/hackers-exploit-critical-cisco-expressway-flaw-breach-four-devices-and-reach-internal-network",
+    "meta_description": "Ravie Lakshmanan Nov 20, 2026 Vulnerability / Network Security Threat actors have been observed exploiting a recently disclosed critical security...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network\",\n  \"description\": \"Ravie Lakshmanan Nov 20, 2026 Vulnerability / Network Security Threat actors have been observed exploiting a recently disclosed critical security...\",\n  \"datePublished\": \"2026-11-21T22:27:10.417245+00:00\",\n  \"dateModified\": \"2026-11-21T22:27:10.417245+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:27:41.734280+00:00"
   },
   "news/ai-security/hackers-exploit-cve-2025-32975-cvss-10-0-to-hijack-unpatched-quest-kace-sma-systems": {
     "slug": "news/ai-security/hackers-exploit-cve-2025-32975-cvss-10-0-to-hijack-unpatched-quest-kace-sma-systems",
@@ -15175,6 +15189,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:07.575989+00:00"
   },
+  "news/ai-security/romulus-clickfix-attacks-deliver-rat-that-can-spy-on-users-and-control-pcs": {
+    "slug": "news/ai-security/romulus-clickfix-attacks-deliver-rat-that-can-spy-on-users-and-control-pcs",
+    "meta_description": "Ravie Lakshmanan Nov 20, 2026 Malware / Threat Intelligence Threat actors have been observed using the ROMULUS ClickFix malware delivery platform...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs\",\n  \"description\": \"Ravie Lakshmanan Nov 20, 2026 Malware / Threat Intelligence Threat actors have been observed using the ROMULUS ClickFix malware delivery platform...\",\n  \"datePublished\": \"2026-11-21T22:27:10.952628+00:00\",\n  \"dateModified\": \"2026-11-21T22:27:10.952628+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:27:43.202258+00:00"
+  },
   "news/ai-security/rondodox-botnet-exploits-critical-react2shell-flaw-to-hijack-iot-devices-and-web-servers": {
     "slug": "news/ai-security/rondodox-botnet-exploits-critical-react2shell-flaw-to-hijack-iot-devices-and-web-servers",
     "meta_description": "Jan 01, 2026 Ravie Lakshmanan Network Security / Vulnerability Cybersecurity researchers have disclosed details of a persistent nine-month-long...",
@@ -16008,6 +16029,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-15T02:04:49.002092+00:00"
   },
+  "news/ai-security/sonicwall-warns-gen-6-firewalls-won-t-get-security-patches-even-for-critical-flaws": {
+    "slug": "news/ai-security/sonicwall-warns-gen-6-firewalls-won-t-get-security-patches-even-for-critical-flaws",
+    "meta_description": "Ravie Lakshmanan Nov 20, 2026 Network Security / Vulnerability SonicWall has urged all customers still running Generation 6 firewalls to retire...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws\",\n  \"description\": \"Ravie Lakshmanan Nov 20, 2026 Network Security / Vulnerability SonicWall has urged all customers still running Generation 6 firewalls to retire...\",\n  \"datePublished\": \"2026-11-21T22:27:10.133977+00:00\",\n  \"dateModified\": \"2026-11-21T22:27:10.133977+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:27:42.710593+00:00"
+  },
   "news/ai-security/south-korean-police-accidentally-post-cryptocurrency-wallet-password": {
     "slug": "news/ai-security/south-korean-police-accidentally-post-cryptocurrency-wallet-password",
     "meta_description": "An expensive mistake : > Someone jumped at the opportunity to steal $4.4 million in crypto assets after South Korea’s National Tax Service exposed...",
@@ -16511,6 +16539,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The Outsized Shadow: Why 5% of AI Users Are Your Biggest Security Risk\",\n  \"description\": \"Big security risks come in small packages. While enterprise security teams focus on policing the proliferation of employees using ChatGPT and...\",\n  \"datePublished\": \"2026-09-17T06:19:00.181248+00:00\",\n  \"dateModified\": \"2026-09-17T06:19:00.181248+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/08/the-outsized-shadow-why-5-of-ai-users.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/08/the-outsized-shadow-why-5-of-ai-users.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-17T06:20:24.935125+00:00"
+  },
+  "news/ai-security/the-path-to-ai-autonomy-in-the-soc": {
+    "slug": "news/ai-security/the-path-to-ai-autonomy-in-the-soc",
+    "meta_description": "Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The Path to AI Autonomy in the SOC\",\n  \"description\": \"Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000...\",\n  \"datePublished\": \"2026-11-21T22:27:09.850158+00:00\",\n  \"dateModified\": \"2026-11-21T22:27:09.850158+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:27:41.288169+00:00"
   },
   "news/ai-security/the-promptware-kill-chain": {
     "slug": "news/ai-security/the-promptware-kill-chain",

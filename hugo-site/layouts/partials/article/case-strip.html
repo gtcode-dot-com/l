@@ -1,0 +1,12 @@
+{{- $active := .active -}}
+{{- $isActiveException := .isActiveException | default false -}}
+{{- if and (not $isActiveException) $active.Params.case_details -}}
+<dl class="ou-case-strip" aria-label="Case details">
+  {{- range $active.Params.case_details }}
+  <div class="ou-case-strip-item">
+    <dt>{{ .label }}</dt>
+    <dd>{{ if .datetime }}<time datetime="{{ .datetime }}">{{ .value }}</time>{{ else }}{{ .value }}{{ end }}</dd>
+  </div>
+  {{- end }}
+</dl>
+{{- end -}}

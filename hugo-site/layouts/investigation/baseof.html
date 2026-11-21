@@ -1,5 +1,6 @@
 {{/* Investigation base — uses oahu-underground.css (same as homepage) */}}
 {{- $page := . -}}
+{{- $journalismTheme := partial "theme/is-journalism.html" $page -}}
 {{- $active := partial "exception/resolve-active-page.html" $page -}}
 {{- $isActiveException := and (partial "exception/enabled.html" .) (ne $active.RelPermalink $page.RelPermalink) -}}
 {{- $siteLang := .Site.Language.Locale | default "en" -}}
@@ -124,37 +125,16 @@
     <link rel="preload" as="font" href="/fonts/inter-400.woff2" type="font/woff2" crossorigin="anonymous" />
     <link rel="preload" as="image" href="{{ partialCached "brand/asset-url.html" "/img/gtcode-badge.svg" "/img/gtcode-badge.svg" }}" type="image/svg+xml" />
 
-    <!-- Oahu Underground Stylesheet (same as homepage) -->
-    {{ $ouCSS := slice (resources.Get "css/oahu-underground.css") (resources.Get "css/site-theme.css") | resources.Concat "css/journalism.css" | minify | fingerprint }}
-    <link rel="stylesheet" href="{{ $ouCSS.RelPermalink }}" integrity="{{ $ouCSS.Data.Integrity }}" crossorigin="anonymous" />
+    {{ partialCached "theme/stylesheet.html" $journalismTheme $journalismTheme }}
     {{ if $enableMath }}
     <link rel="stylesheet" href="/vendor/katex/katex.min.css" />
     {{ end }}
 
     <!-- Favicon -->
-    {{ partial "brand/icons.html" "#111c20" }}
+    {{ partial "brand/icons.html" (cond $journalismTheme "#111c20" "#f8faf9") }}
   </head>
   <body>
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    <header class="site-header">
-      <div class="site-header-inner">
-        <a href="/" class="site-logo">
-          <img src="{{ partialCached "brand/asset-url.html" "/img/gtcode-badge.svg" "/img/gtcode-badge.svg" }}" alt="{{ if (partial "exception/enabled.html" .) }}GTCode{{ else }}Oahu Underground{{ end }} mark" class="site-logo-mark" width="40" height="40" loading="lazy" decoding="async" />
-          <span>{{ if (partial "exception/enabled.html" .) }}GTCode{{ else }}{{ .Site.Params.newsroom_name | default "Oahu Underground" }}{{ end }}</span>
-        </a>
-        <button class="site-nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
-          <span class="sr-only">Toggle primary navigation</span>
-          <span class="site-nav-toggle-icon" aria-hidden="true">
-            <span class="site-nav-toggle-bar"></span>
-            <span class="site-nav-toggle-bar"></span>
-            <span class="site-nav-toggle-bar"></span>
-          </span>
-          <span class="site-nav-toggle-label">Menu</span>
-        </button>
-        {{ partial "primary-nav.html" . }}
-      </div>
-    </header>
-    <div class="site-nav-overlay" aria-hidden="true"></div>
+    {{ partial "site-header.html" (dict "page" $page "journalism" $journalismTheme) }}
 
     <main class="site-main" id="main-content">
       {{ partial "ai-agent-comment.html" . }}
@@ -162,62 +142,7 @@
       {{ block "main" . }}{{ end }}
     </main>
 
-    <footer class="site-footer">
-      <div class="site-footer-inner">
-        <div class="footer-section">
-          <p class="footer-heading">About</p>
-          <p>{{ if (partial "exception/enabled.html" .) }}GTCode is the technical home of Ekewaka Lono, focused on AI systems engineering, ML research, implementation guides, and consulting.{{ else }}{{ .Site.Params.description }}{{ end }}</p>
-        </div>
-        <div class="footer-section">
-          <p class="footer-heading">News</p>
-          {{- $newsData := hugo.Data.news_categories | default dict -}}
-          {{- $categories := $newsData.categories | default slice -}}
-          <ul>
-            {{- if gt (len $categories) 0 -}}
-              {{- range $categories -}}
-                <li><a href="/news/{{ .slug }}/">{{ .title }}</a></li>
-              {{- end -}}
-            {{- else -}}
-              <li><a href="/news/ai-security/">AI Security</a></li>
-              <li><a href="/news/ai-research/">AI Research</a></li>
-              <li><a href="/news/comp-journalism/">Computational Journalism</a></li>
-            {{- end -}}
-          </ul>
-        </div>
-        <div class="footer-section">
-          <p class="footer-heading">Categories</p>
-          <ul>
-            {{ if not (partial "exception/enabled.html" .) }}
-            <li><a href="/hawaii-courts/">Hawaii Courts</a></li>
-            <li><a href="/geopolitics/">Geopolitics</a></li>
-            <li><a href="/intelligence/">Intelligence</a></li>
-            <li><a href="/diagnostics/">Diagnostics</a></li>
-            <li><a href="/disclosures/">Reporter Disclosures</a></li>
-            <li><a href="/policy-essays/">Policy Essays</a></li>
-            {{ end }}
-            <li><a href="/consulting/">AI Consulting</a></li>
-            <li><a href="/guides/">Guides</a></li>
-            <li><a href="/papers/">Papers</a></li>
-            <li><a href="/articles/">Articles</a></li>
-            {{ if site.Params.display_repos }}<li><a href="/repos/">Repos</a></li>{{ end }}
-            <li><a href="/news/">News Wire</a></li>
-            <li><a href="/agent.txt">agent.txt</a></li>
-            <li><a href="/llm.txt">llm.txt</a></li>
-            {{ if (partial "exception/enabled.html" .) }}
-            <li><a href="/policies/ai/">AI Policy</a></li>
-            <li><a href="/policies/agent/">AI Agent Policy</a></li>
-            <li><a href="/policies/llm/">LLM Usage Policy</a></li>
-            {{ else }}
-            <li><a href="/policies/editorial-standards/">Editorial Standards</a></li>
-            <li><a href="/policies/corrections-policy/">Corrections Policy</a></li>
-            {{ end }}
-          </ul>
-        </div>
-      </div>
-      <div class="footer-copyright">
-        &copy; {{ now.Format "2006" }}&nbsp;<a href="/">{{ if (partial "exception/enabled.html" .) }}GTCode{{ else }}{{ .Site.Params.newsroom_name | default "Oahu Underground" }}{{ end }}</a>. {{ partial "content-use-footer.html" . }} Powered by GCMS.
-      </div>
-    </footer>
+    {{ partial "site-footer.html" (dict "page" $page "journalism" $journalismTheme) }}
 
     {{/* Use the active content's render-hook flag, including exception pages. */}}
     {{ if or ($active.Store.Get "hasMermaid") (.Store.Get "hasMermaid") }}

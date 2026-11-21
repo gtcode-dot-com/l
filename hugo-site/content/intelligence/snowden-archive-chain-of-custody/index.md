@@ -54,7 +54,7 @@ og_image_alt: "Illustration of Hawaii, Hong Kong, and Moscow linked across a dar
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-03-11T00:00:00Z"
 article_modified_time: "2026-10-08T00:00:00-10:00"
 article_section: "Intelligence"
@@ -140,7 +140,7 @@ structured_data_graph:
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"

@@ -1,0 +1,34 @@
+{{ define "page-head" }}
+  {{ if not (partial "exception/is-hidden.html" .) }}
+    {{ $koreanAccountJS := resources.Get "js/korean-account.js" | minify | fingerprint }}
+    <script src="{{ $koreanAccountJS.RelPermalink }}" integrity="{{ $koreanAccountJS.Data.Integrity }}" defer></script>
+  {{ end }}
+{{ end }}
+
+{{ define "main" }}
+  {{ $active := partial "exception/resolve-active-page.html" . }}
+  {{ if ne $active.RelPermalink .RelPermalink }}
+    <article class="ou-article">
+      <div class="ou-article-content">
+        <h1>{{ $active.Title }}</h1>
+        {{ $active.Content }}
+      </div>
+    </article>
+  {{ else }}
+    {{ partial "record/account.html" (dict "record" .) }}
+    <section class="ou-section" id="supporting-records" aria-labelledby="supporting-records-title">
+      <div class="ou-section-wide">
+        <div class="ou-section-body">
+          <h2 id="supporting-records-title">Supporting records and reporting</h2>
+          <p>See <a href="/disclosures/before-the-tax-office/">Before the Tax Office</a>, <a href="/disclosures/prior-law-enforcement-contact/">Prior Law Enforcement Contact and Civic Overlap</a>, and the <a href="/hawaii-courts/information-trail-2015-2022/">case-file retrieval questions</a> for the longer accounts and records to obtain.</p>
+          {{ with site.GetPage "/homepage-notice" }}
+            <h3 id="homepage-notice-title">{{ .Title }}</h3>
+            {{ .Content }}
+          {{ end }}
+          <p><a href="/#investigations">Back to the featured investigations</a></p>
+          {{ partial "citation-block.html" . }}
+        </div>
+      </div>
+    </section>
+  {{ end }}
+{{ end }}

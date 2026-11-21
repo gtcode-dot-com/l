@@ -1,0 +1,9 @@
+{{- $isJournalism := false -}}
+{{- if partial "exception/enabled.html" . -}}
+  {{- $isJournalism = and .IsHome (partial "exception/homepage-only.html" .) -}}
+{{- else -}}
+  {{- $journalismTypes := slice "reporter" "record" "investigation" "ou-article" -}}
+  {{- $journalismPolicies := slice "/policies/editorial-standards/" "/policies/corrections-policy/" "/policies/ethics-policy/" "/policies/content-use/" -}}
+  {{- $isJournalism = or .IsHome (in $journalismTypes .Type) (in $journalismPolicies .RelPermalink) -}}
+{{- end -}}
+{{- return $isJournalism -}}

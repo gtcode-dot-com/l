@@ -27,7 +27,7 @@
   <div class="nav-dropdown">
     <a href="/hawaii-courts/" {{ if $isInvestigations }}class="active"{{ end }}>Investigations</a>
     <div class="nav-dropdown-menu">
-      <a href="/hawaii-courts/" {{ if or (eq $section "hawaii-courts") (eq $portfolioKey "hawaii-courts") (eq $rel "/hawaii-courts/") }}class="active"{{ end }}>Hawaii Courts</a>
+      <a href="/hawaii-courts/" {{ if or (eq $section "hawaii-courts") (eq $portfolioKey "hawaii-courts") (eq $rel "/hawaii-courts/") }}class="active"{{ end }}>Hawaiʻi Courts</a>
       <a href="/geopolitics/" {{ if or (eq $section "geopolitics") (eq $portfolioKey "geopolitics") (eq $rel "/geopolitics/") }}class="active"{{ end }}>Geopolitics</a>
       <a href="/intelligence/" {{ if or (eq $section "intelligence") (eq $portfolioKey "intelligence") (eq $rel "/intelligence/") }}class="active"{{ end }}>Intelligence</a>
       <a href="/diagnostics/" {{ if or (eq $section "diagnostics") (eq $portfolioKey "diagnostics") (eq $rel "/diagnostics/") }}class="active"{{ end }}>Diagnostics</a>
@@ -36,8 +36,8 @@
     </div>
   </div>
 
-  <a href="/#start-here">Start Here</a>
-  <a href="/#about-reporter">About</a>
+  <a href="/record/" {{ if eq $rel "/record/" }}class="active"{{ end }}>The Record</a>
+  <a href="/about/" {{ if eq $rel "/about/" }}class="active"{{ end }}>About</a>
   <a href="/#tips">Tips</a>
 
   <div class="nav-dropdown">

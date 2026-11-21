@@ -1,0 +1,13 @@
+{{- $items := .items | default (site.Home.Params.hub.evidence) -}}
+{{- $compact := .compact | default false -}}
+{{- if $items -}}
+<dl class="ou-evidence-key{{ if $compact }} ou-evidence-key--compact{{ end }}">
+  {{- range $items }}
+  {{- $key := .key | default (lower (replaceRE `[^a-z0-9]+` "-" .label)) -}}
+  <div class="ou-evidence-key-item ou-evidence-tone--{{ $key }}">
+    <dt>{{ .label }}</dt>
+    <dd>{{ .description }}</dd>
+  </div>
+  {{- end }}
+</dl>
+{{- end -}}

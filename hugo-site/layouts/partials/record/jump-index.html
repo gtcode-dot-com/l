@@ -1,0 +1,37 @@
+{{- $groups := slice -}}
+{{- $heading := "" -}}
+{{- $entries := slice -}}
+{{- range findRE `(?m)^(?:## [IV]+\. .+|[0-9]+\. <span id="account-[0-9]+".+)` .RawContent -}}
+  {{- if hasPrefix . "## " -}}
+    {{- with $entries -}}{{- $groups = $groups | append (dict "heading" $heading "entries" .) -}}{{- end -}}
+    {{- $heading = strings.TrimPrefix "## " . -}}
+    {{- $entries = slice -}}
+  {{- else -}}
+    {{- $number := replaceRE `^([0-9]+)\..*` "$1" . -}}
+    {{- $strong := index (index (findRESubmatch `\*\*(.+?)\*\*` . 1) 0) 1 -}}
+    {{- $label := index (split $strong " — ") 0 -}}
+    {{- $label = replaceRE `\[([^]]+)\]\([^)]*\)` "$1" $label -}}
+    {{- $entries = $entries | append (dict "number" $number "label" $label) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $entries -}}{{- $groups = $groups | append (dict "heading" $heading "entries" .) -}}{{- end -}}
+<details class="record-jump-index" id="entry-index">
+  <summary>Jump to any of the 25 entries</summary>
+  <nav class="record-jump-groups" aria-label="Record entries">
+    {{- range $groups }}
+    <section>
+      <h2>{{ .heading }}</h2>
+      <ul>
+        {{- range .entries }}
+        <li>
+          <a href="#entry-{{ .number }}">
+            <span class="record-jump-number">{{ .number }}.</span>
+            <span>{{ .label }}</span>
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+  </nav>
+</details>

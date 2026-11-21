@@ -4,8 +4,6 @@
   {{- $isActiveException := and (partial "exception/enabled.html" .) $page.Params.exception (ne $active.RelPermalink $page.RelPermalink) -}}
   {{- $listPages := partial "exception/filter-list-pages.html" $page.Pages -}}
   {{- $regularPages := partial "exception/filter-list-pages.html" $page.Site.RegularPages -}}
-  <h1 class="sr-only">{{ $active.Title }}</h1>
-
   {{ if $isActiveException }}
   <article class="ou-article">
     <header class="ou-article-header">
@@ -19,6 +17,7 @@
     </div>
   </article>
   {{ else }}
+  <h1 class="sr-only">{{ $active.Title }}</h1>
 
   {{/* Featured Article Section */}}
   {{ with .Params.featured_article }}
@@ -70,12 +69,12 @@
   {{/* Hero Image — below publisher's note */}}
   {{ with .Params.og_image }}
   <div class="ou-list-hero">
-    <div class="ou-section-inner">
+    <div class="ou-section-wide">
       <figure class="ou-list-hero-fig">
         {{ partial "media/responsive-image.html" (dict
           "page" $
           "src" .
-          "alt" "Oahu Underground Investigations"
+          "alt" ($.Params.og_image_alt | default "")
           "slot" "investigation_list_hero"
           "width" ($.Params.og_image_width | default 1200)
           "height" ($.Params.og_image_height | default 630)

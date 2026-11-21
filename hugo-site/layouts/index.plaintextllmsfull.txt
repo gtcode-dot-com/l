@@ -36,11 +36,7 @@ This site publishes: (1) Oahu Underground — independent investigative journali
 - Research portfolios: {{ "portfolios/" | absURL }}
 {{- end }}
 {{- if not $isActiveException }}
-{{ with site.GetPage "/homepage-fragments/adult-sequence" }}
-## Homepage: {{ .Title }}
-
-{{ .RawContent }}
-{{ end }}
+{{ partial "homepage-hub-text.md" . }}
 {{- end }}
 {{- if not $isActiveException }}
 {{- with site.GetPage "/investigation" }}

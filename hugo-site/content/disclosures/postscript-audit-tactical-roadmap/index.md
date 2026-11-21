@@ -2,16 +2,17 @@
 exception: true
 draft: false
 title: "The Postscript of the Audit: Systems-Level Defenses and Tactical Roadmaps"
+seo_title: "Audit Postscript: Defenses and Tactical Roadmaps"
 slug: postscript-audit-tactical-roadmap
 date: 2026-06-01
-lastmod: 2026-10-07
+lastmod: 2026-11-21
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "disclosures"
 portfolio_label: "Disclosures"
 portfolio_index: "/disclosures/"
 published_display: "June 1, 2026"
-modified_display: "October 7, 2026"
+modified_display: "November 21, 2026"
 eyebrow: "Methodology Postscript"
 card_summary: "A systems-level analysis of how the archive's defensive architecture interacts with institutional response patterns and operational protocols for secondary reviewers."
 description: "Systems-level analysis and tactical roadmap for secondary reviewers of the Oahu Underground Archive."
@@ -34,9 +35,9 @@ og_image_alt: "Oahu Underground — The Postscript of the Audit"
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-06-01T00:00:00Z"
-article_modified_time: "2026-10-07T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Disclosures"
 article_tags:
   - "Oahu Underground"
@@ -81,11 +82,11 @@ structured_data_graph:
     description: Systems-level analysis and tactical roadmap for secondary reviewers of the Oahu Underground
       Archive.
     datePublished: '2026-06-01T00:00:00Z'
-    dateModified: '2026-10-07T00:00:00-10:00'
+    dateModified: '2026-11-21T00:00:00-10:00'
     author:
       '@type': Person
       name: Ekewaka Lono
-      url: https://gtcode.com/#ekewaka-lono
+      url: https://gtcode.com/about/
     publisher:
       '@type': Organization
       name: Oahu Underground
@@ -181,7 +182,7 @@ To prevent the archive from becoming an inactive record, secondary reviewers sho
     *   *Corporate Registrations:* Tracing corporate/business interests associated with relevant persons or spouses for cross-checking against financial disclosures. [^4]
 
 #### 3. Publication Protocol
-*   **Republishing and Attribution:** Safely republish public records and audited statistics. Any claims regarding unverified or sealed proceedings must be explicitly attributed as allegations or inferences, rather than presented as established facts.
+*   **Republishing and Attribution:** Republish public records and audited statistics with their sources. Attribute what a witness saw or heard. When a question depends on sealed material, name the specific audio, exhibit, or filing and explain what it could establish.
 *   **Legal Review:** Perform a pre-publication legal review for compliance with defamation and privacy laws before releasing editorialized summaries or narrative connections.
 
 ---

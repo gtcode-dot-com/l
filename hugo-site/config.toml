@@ -100,18 +100,16 @@ relativeURLs = false
   page = ["HTML", "Markdown"]
 
 [params]
-  # HOMEPAGE SWITCH: true = blank Hello World page; false = original homepage.
-
-  # true = departure note
+  # true = standalone "Hello" page. This takes priority for the homepage.
   alternative_homepage = false
 
   # true = HIDE journalism, disclosures, personal essays, and the homepage note; show consultancy/alternate pages.
   # false = SHOW the original journalism, disclosures, personal essays, and homepage note.
   enable_exceptions = false
 
-  # With enable_exceptions = false: keep the 25-entry homepage without related-reporting
-  # or disclosure-subpage links; apply exception mode everywhere else.
-  # false restores normal behavior. enable_exceptions = true still takes precedence.
+  # With both switches above false, true keeps the 25-entry account on the
+  # homepage and applies exception mode elsewhere. The public hub at / and
+  # complete account at /record/ are available with all three switches false.
   homepage_only_disclosures = false
 
   # true = show the Repos menu items and all /repos pages; false = hide them entirely.
@@ -124,7 +122,7 @@ relativeURLs = false
   # true publishes notes sitewide. With false, only the homepage-only disclosures
   # homepage publishes its note (alternative_homepage=false, enable_exceptions=false).
   # Markdown/text exports exclude these notes regardless of this switch.
-  render_ai_agent_notes = false
+  render_ai_agent_notes = true
   description = 'Ekewaka Lono is an independent investigative journalist in Oahu, Hawaii, covering institutional accountability, judicial conduct, and public-record power mapping in the islands.'
   author = 'Ekewaka Lono'
   home_title_suffix = 'Investigative Journalism + AI Consulting'

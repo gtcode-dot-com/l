@@ -3,18 +3,21 @@ exception: true
 draft: false
 weight: 21
 title: "The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response"
-seo_title: "Audrey Stanley: Death-Threat Report During Defense Investigation"
-subtitle: "A death threat the author understood as pressure against his defense investigation and intended disclosure during a pending prosecution, counsel’s dismissal of his report, and a later tentative leave-Hawaiʻi proposal"
-description: "Ekewaka Lono’s account of a death threat he understood as pressure to stop his defense investigation and disclosure, counsel Audrey Stanley’s dismissive response, and a later tentative proposal involving departure from Hawaiʻi."
+seo_title: "Audrey Stanley and the Hartmann Death Threat"
+subtitle: "The Hartmann death threat, Audrey Stanley’s response, and the proposal that I leave Hawaiʻi"
+description: "The Hartmann death threat during my defense, Audrey Stanley’s dismissal, and the proposal she said came from the prosecution for me to leave Hawaiʻi."
 date: 2026-10-01
-lastmod: "2026-10-10"
+lastmod: "2026-11-21"
+case_details:
+  - label: "Threat"
+    value: "After February 2016 and before the July 2017 trial"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 1, 2026"
-modified_display: "October 10, 2026"
+modified_display: "November 21, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/the-threat-report/"
 robots: "index, follow, max-image-preview:large"
@@ -30,13 +33,13 @@ meta_keywords:
 
 # Card Display
 eyebrow: "Professional Responsibility"
-card_summary: "Ekewaka Lono’s account of a death threat he understood as pressure to stop his defense investigation and disclosure, counsel Audrey Stanley’s dismissive response, and a later tentative proposal involving departure from Hawaiʻi."
+card_summary: "The Hartmann death threat during my defense, Audrey Stanley’s dismissal, and the proposal she said came from the prosecution for me to leave Hawaiʻi."
 
 # Hero / Open Graph
 hero_image: "/img/ou-threat-report-og-1200x630.jpg"
 hero_image_alt: "Editorial illustration of two case-file folders, a communication log, and a branching record trail representing a death-threat report concerning defense investigation and a later leave-Hawaiʻi proposal"
 og_title: "The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response"
-og_description: "Ekewaka Lono’s account of a death threat he understood as pressure to stop his defense investigation and disclosure, counsel Audrey Stanley’s dismissive response, and a later tentative proposal involving departure from Hawaiʻi."
+og_description: "The Hartmann death threat during my defense, Audrey Stanley’s dismissal, and the proposal she said came from the prosecution for me to leave Hawaiʻi."
 og_image: "/img/ou-threat-report-og-1200x630.jpg"
 og_image_width: 1200
 og_image_height: 630
@@ -44,9 +47,9 @@ og_image_alt: "Editorial illustration of two case-file folders, a communication 
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-01T00:00:00Z"
-article_modified_time: "2026-10-10T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Audrey L.E. Stanley"
@@ -58,7 +61,7 @@ article_tags:
 # Twitter Card
 twitter_card: "summary_large_image"
 twitter_title: "The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response"
-twitter_description: "Ekewaka Lono’s account of a death threat he understood as pressure to stop his defense investigation and disclosure, counsel Audrey Stanley’s dismissive response, and a later tentative proposal involving departure from Hawaiʻi."
+twitter_description: "The Hartmann death threat during my defense, Audrey Stanley’s dismissal, and the proposal she said came from the prosecution for me to leave Hawaiʻi."
 twitter_image: "/img/ou-threat-report-og-1200x630.jpg"
 twitter_image_alt: "The Threat Report — editorial illustration of case files and a communication trail"
 
@@ -89,15 +92,15 @@ structured_data_graph:
         "@type": "WebPage"
         "@id": "https://gtcode.com/hawaii-courts/the-threat-report/"
       headline: "The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response"
-      alternativeHeadline: "A death threat the author understood as pressure against his defense investigation and intended disclosure during a pending prosecution, counsel’s dismissal of his report, and a later tentative leave-Hawaiʻi proposal"
-      description: "Ekewaka Lono’s account of a death threat he understood as pressure to stop his defense investigation and disclosure, counsel Audrey Stanley’s dismissive response, and a later tentative proposal involving departure from Hawaiʻi."
+      alternativeHeadline: "The Hartmann death threat, Audrey Stanley’s response, and the proposal that I leave Hawaiʻi"
+      description: "The Hartmann death threat during my defense, Audrey Stanley’s dismissal, and the proposal she said came from the prosecution for me to leave Hawaiʻi."
       image: "https://gtcode.com/img/ou-threat-report-og-1200x630.jpg"
       datePublished: "2026-10-01T00:00:00Z"
-      dateModified: "2026-10-10T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -119,7 +122,7 @@ structured_data_graph:
 
 > **Related reading:** [The Information Trail: Open Questions from 2015–2022]({{< relref "hawaii-courts/information-trail-2015-2022/index.md" >}}) lists participant-knowledge questions and records that could test possible connections.
 
-Audrey L.E. Stanley[^1] was my assigned public defender when I reported the Hartmann death threat. She dismissed my report and later relayed a tentative proposal involving my departure from Hawaiʻi.
+Gene Hartmann told me, “Stay away from [name withheld].” Rita Hartmann added, “Or you will get whacked.” My assigned public defender, Audrey L.E. Stanley[^1], called it a “conditional death threat” and dismissed it, in substance, as “no big deal.” She later relayed a proposal from the prosecution that I leave Hawaiʻi as a possible way to resolve the case.
 
 ## A Death Threat During My Defense Investigation {#a-death-threat-to-stop-my-defense-investigation}
 
@@ -146,6 +149,8 @@ Hawaiʻi law raises two questions about that account. HRS §710-1071 addresses t
 The witness-intimidation question requires evidence of what each speaker understood about my expected testimony and what the warning was intended to accomplish. My intention to testify and Gene’s knowledge of the case and investigation are part of my account. They do not, by themselves, establish either speaker’s understanding of my prospective testimony. *State v. Pudiquet* shows how circumstances can supply evidence of that belief and intent. *State v. Alston* distinguishes the intent elements of witness intimidation and terroristic threatening.[^4]
 
 The extortion question concerns whether the warning was used to make me abandon lawful investigation or disclosure I was pursuing in connection with my defense. It does not depend on prospective-witness status. The surrounding conversation, each speaker’s intent, my legal right to pursue the conduct, and whether the warning compelled or induced me to stop it still need examination.[^9] No criminal adjudication of the Hartmann conduct is reported here.
+
+The Record gives [my account of the Hartmann threat](/record/#entry-1) and [Stanley’s response](/record/#entry-8).
 
 ## What Stanley Heard From Me
 

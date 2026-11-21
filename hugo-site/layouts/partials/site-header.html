@@ -1,0 +1,33 @@
+{{- $page := .page -}}
+{{- $journalism := .journalism | default false -}}
+{{- $exceptionsEnabled := partial "exception/enabled.html" $page -}}
+{{- $brandName := .brandName | default "" -}}
+{{- if eq $brandName "" -}}
+  {{- if $exceptionsEnabled -}}
+    {{- $brandName = "GTCode" -}}
+  {{- else if $journalism -}}
+    {{- $brandName = $page.Site.Params.newsroom_name | default "Oahu Underground" -}}
+  {{- else -}}
+    {{- $brandName = $page.Site.Params.site_brand_short | default $page.Site.Title -}}
+  {{- end -}}
+{{- end -}}
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="/" class="site-logo" aria-label="{{ $brandName }} home">
+      <img src="{{ partialCached "brand/asset-url.html" "/img/gtcode-badge.svg" "/img/gtcode-badge.svg" }}" alt="{{ $brandName }} mark" class="site-logo-mark" width="40" height="40" loading="eager" decoding="async" />
+      <span>{{ $brandName }}</span>
+    </a>
+    <button class="site-nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
+      <span class="sr-only">Toggle primary navigation</span>
+      <span class="site-nav-toggle-icon" aria-hidden="true">
+        <span class="site-nav-toggle-bar"></span>
+        <span class="site-nav-toggle-bar"></span>
+        <span class="site-nav-toggle-bar"></span>
+      </span>
+      <span class="site-nav-toggle-label">Menu</span>
+    </button>
+    {{ partial "primary-nav.html" $page }}
+  </div>
+</header>
+<div class="site-nav-overlay" aria-hidden="true"></div>

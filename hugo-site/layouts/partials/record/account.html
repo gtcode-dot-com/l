@@ -1,0 +1,53 @@
+{{- $homepageOnly := .homepageOnly -}}
+{{- with .record -}}
+<section class="home-account{{ if not $homepageOnly }} record-page{{ end }}" aria-labelledby="home-account-title" id="start-here">
+  <header class="home-account-header">
+    {{ $updated := .Lastmod }}
+    {{ if $homepageOnly }}{{ $updated = time.AsTime .Params.account_lastmod }}{{ end }}
+    {{ if $homepageOnly }}
+    <p class="ou-section-label">Oahu Underground · Independent investigative reporting from Hawaiʻi by {{ partial "author/byline.html" . }}</p>
+    <p>This page presents my firsthand account of threats, attacks, and official responses.</p>
+    <h1 id="home-account-title">{{ .Params.account_title }}</h1>
+    <p class="home-account-intro">{{ .Params.account_description }}</p>
+    <p class="home-account-meta">Updated <time datetime="{{ $updated.Format "2006-01-02" }}">{{ $updated.Format "January 2, 2006" }}</time> · <a href="#responses-and-corrections">Responses and corrections</a></p>
+    {{ else }}
+    <div class="record-hero ou-feature-panel">
+      {{- if fileExists "static/img/ou-record-card.jpg" }}
+        {{ partial "media/responsive-image.html" (dict "page" . "src" "/img/ou-record-card.jpg" "alt" "Illustration of a 25-point index-card timeline leading to an open archive box." "slot" "homepage_record_banner" "class" "record-hero-art" "loading" "eager" "fetchpriority" "high") }}
+      {{- end }}
+      <div class="record-hero-copy ou-feature-panel-copy">
+        <p class="ou-section-label">Oahu Underground · Independent investigative reporting from Hawaiʻi by {{ partial "author/byline.html" . }}</p>
+        <h1 id="home-account-title">{{ .LinkTitle }}</h1>
+        <p class="record-subtitle">{{ .Params.account_title }}</p>
+        <p class="home-account-intro">{{ .Params.account_description }}</p>
+        <ul class="record-docket-strip" role="list">
+          <li>25 entries</li>
+          <li>2015–2026</li>
+          <li>HPD 22-353421 / 22-365099</li>
+          <li>Updated <time datetime="{{ $updated.Format "2006-01-02" }}">{{ $updated.Format "January 2, 2006" }}</time></li>
+          <li><a href="#responses-and-corrections">Responses &amp; corrections</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="record-reading-guide">
+      <h2>How to read this record</h2>
+      <p>I’ve grouped the 25 entries by event and institution. I describe what I saw and heard, link to records, and name the evidence that could answer the remaining questions. See <a href="#responses-and-corrections">responses and dated corrections</a>.</p>
+      {{ partial "evidence-key.html" (dict "compact" true) }}
+    </div>
+    {{ partial "record/jump-index.html" . }}
+    {{ end }}
+  </header>
+  <div class="home-account-layout">
+    <nav class="home-account-contents" aria-label="Account sections">
+      <p class="ou-section-label">In this account</p>
+      {{ .TableOfContents }}
+      {{ if not $homepageOnly }}
+      <a href="#supporting-records">Supporting records and reporting</a>
+      {{ end }}
+    </nav>
+    <article class="home-account-body" aria-label="Threats, attacks, and official misconduct: 25 entries">
+      {{ partial "record/account-source.html" (dict "source" .Content "hideRelated" $homepageOnly) | safeHTML }}
+    </article>
+  </div>
+</section>
+{{- end -}}

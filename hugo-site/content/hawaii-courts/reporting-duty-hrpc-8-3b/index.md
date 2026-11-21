@@ -8,14 +8,20 @@ seo_title: "The Reporting Duty: HRPC 8.3(b) and the Sealed Court Record"
 subtitle: "HRPC 8.3(b), Mens Rea, and Sealed-Record Dependency"
 description: "A legal analysis of HRPC 8.3(b), counsel’s actual knowledge, confidentiality, and institutional incentives affecting reports of judicial misconduct."
 date: 2026-06-08
-lastmod: "2026-11-12"
+lastmod: "2026-11-21"
+case_details:
+  - label: "Injunction hearing"
+    value: "December 2, 2022"
+    datetime: "2022-12-02"
+  - label: "Hearing record"
+    value: "Audio only; sealed"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "June 8, 2026"
-modified_display: "November 12, 2026"
+modified_display: "November 21, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/"
@@ -68,9 +74,9 @@ og_image_alt: "Oahu Underground cover art for The Reporting Duty, showing a seal
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-06-08T00:00:00Z"
-article_modified_time: "2026-11-12T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Bosko Petricevic"
@@ -133,11 +139,11 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/"
       image: "https://gtcode.com/img/ou-reporting-duty-og-1200x630.jpg"
       datePublished: "2026-06-08T00:00:00Z"
-      dateModified: "2026-11-12T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -182,7 +188,7 @@ The argument has three separate stages:
 
 1. **What happened and what the participants understood:** [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence), [Loo’s intent](#mens-rea-i-loo), [the witness’s intent](#mens-rea-ii-the-redacted-witness), and [counsel’s actual knowledge](#actual-knowledge-and-professional-responsibility-bosko-petricevic).
 2. **Whether a reporting duty followed:** [the three gates](#the-three-gates-before-shall)—knowledge, seriousness, and permitted disclosure—then [the rule’s design problem](#the-design-defect-in-hrpc-83b).
-3. **How to test the analysis:** the [authority map](#case-law-and-authority-map), [records to retrieve](#records-that-would-clarify), and [strongest innocent reading](#the-strongest-innocent-reading).
+3. **How to test the analysis:** the [authority map](#case-law-and-authority-map), [records to retrieve](#records-that-would-clarify), and [alternative explanations](#the-strongest-innocent-reading).
 
 The central claim is about incentives: a rule that depends on an opposing lawyer’s knowledge can leave a contested event unclarified. A finding against any participant still requires the evidence and legal elements examined below.
 
@@ -191,6 +197,8 @@ The central claim is about incentives: a rule that depends on an opposing lawyer
 > **Courtroom account:** [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives my firsthand account of the December 2, 2022 hearing. This article examines participants’ knowledge and intent, confidentiality, and the reporting obligation.[^1]
 
 Petricevic represented the witness; I had no independent counsel present. His opportunity to perceive the conduct is distinct from what he actually saw and understood. The witness remains redacted because the subject here is the court process and the reporting rule.
+
+See [my account of what Petricevic did at the hearing](/record/#entry-15).
 
 ## Scope and Method
 
@@ -216,7 +224,7 @@ Loo’s intent requires evidence beyond the head movement itself. Timing, line o
 
 The timing and communicative character described in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) are relevant to distinguishing an instruction from an ordinary reaction. My interpretation of familiarity remains an inference; it does not establish prior agreement.
 
-The strongest innocent reading contests communicative intent while leaving the visual observation itself specific and legally meaningful.
+The alternative explanations concern what Loo intended the movement to communicate. The direction and timing of the movement are facts witnesses can address.
 
 Six explanations and indicators bear on Loo’s intent. Their force depends on the timing, direction, communicative content, interruption, and handling of the record:
 
@@ -261,7 +269,7 @@ Courtroom layout and sightlines can test Petricevic’s opportunity to perceive 
 
 [The Lawyer in the Room](/hawaii-courts/lawyer-in-the-room-bosko-petricevic/#the-knowledge-question) examines counsel’s actual knowledge and the limits of the reporting duty. The question here is how that duty operates when the lawyer represents the party who benefited from the reported conduct.
 
-I had no independent counsel in the room. The opposing lawyer with a potential Rule 8.3(b) duty represented the party who benefited from the alleged signal. That left me without my own trained advocate to object, preserve the issue, or assess a reporting duty. It did not eliminate my ability to complain, any reporting channels available to court personnel, or the possibility of later outside investigation.
+I had no independent counsel in the room. The opposing lawyer with a potential Rule 8.3(b) duty represented the witness who answered “no” immediately after Loo’s signal. I had to try to put the signal on the record myself, without a lawyer there to object or assess a reporting duty. It did not eliminate my ability to complain, any reporting channels available to court personnel, or the possibility of later outside investigation.
 
 His client-benefit posture matters because it is the design defect. Rule 8.3(b) conceives of the observing lawyer as a professional officer of the court. The adversary system conceives of him as the advocate for a client whose position benefited from the alleged misconduct. Those conceptions collide where the misconduct favors the client and harms the opposing pro se party.
 
@@ -476,7 +484,7 @@ The path to clarification is procedurally ordinary:
 4. Review the text-message exhibit concerning acid.
 5. Compare the exhibit to the witness's denial.
 6. Reconstruct courtroom layout and line of sight: bench, witness, Petricevic, me, and any courtroom staff.
-7. Ask the redacted witness, under proper authority, whether he saw Loo nod "no" before the denial.
+7. Ask the redacted witness, under proper authority, whether he saw Loo shake his head from side to side before the denial and what he understood from that movement.
 8. Ask Petricevic, under proper authority, what he saw and understood.
 9. Ask whether Petricevic performed an HRPC 8.3(b) analysis.
 10. Ask whether any report was made.
@@ -494,7 +502,7 @@ The path to clarification is procedurally ordinary:
 
 Those records would clarify the dispute without requiring the public to accept my visual account on faith. They would also prevent the sealed audio from functioning simultaneously as evidence and as barrier.
 
-## The Strongest Innocent Reading
+## Alternative Explanations and the Records That Could Test Them {#the-strongest-innocent-reading}
 
 A fair analysis must state the best version of the opposing position. The strongest version can accept my perception of the room without reducing it to generic confusion—I saw what I saw—and it concentrates instead on intent and institutional caution.
 

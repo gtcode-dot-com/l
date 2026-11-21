@@ -1,10 +1,9 @@
 {{- $page := . -}}
 {{- $active := partial "exception/resolve-active-page.html" $page -}}
-{{- /* Homepage-only mode renders the account, not its technical exception page. */ -}}
-{{- if and $page.IsHome (partial "exception/homepage-only.html" $page) -}}
-  {{- $active = $page -}}
-{{- end -}}
-{{- $isActiveException := and (partial "exception/enabled.html" .) (ne $active.RelPermalink $page.RelPermalink) -}}
+{{- $homepageOnly := and $page.IsHome (partial "exception/homepage-only.html" $page) -}}
+{{- if $homepageOnly -}}{{- $active = site.GetPage "/record" -}}{{- end -}}
+{{- $structuredData := $active.Params.structured_data_graph -}}
+{{- $isActiveException := and (not $homepageOnly) (ne $active.RelPermalink $page.RelPermalink) -}}
 {{- partial "fetch-article-meta.html" (dict "context" .) -}}
 {{- $articleMeta := .Scratch.Get "_article_meta" -}}
 {{- if not $articleMeta -}}
@@ -15,9 +14,26 @@
 {{- $siteName := .Site.Params.seo_site_name | default .Site.Title -}}
 {{- $jsonldDescMax := int (.Site.Params.seo_jsonld_description_max_chars | default 320) -}}
 {{- $author := .Site.Params.author | default "GTCode" -}}
+{{- $authorProfileURL := partial "author/profile-url.html" $active -}}
+{{- $articleAuthor := dict "@type" "Person" "name" (printf "%v" ($active.Params.author | default $author)) -}}
+{{- with $authorProfileURL -}}
+  {{- $profileURL := . | absURL -}}
+  {{- $articleAuthor = merge $articleAuthor (dict "@id" (printf "%s#person" $profileURL) "url" $profileURL) -}}
+{{- end -}}
 {{- $pageURL := .Scratch.Get "_seo_canonical" -}}
 {{- if not $pageURL -}}
   {{- $pageURL = replace .Permalink "http://" "https://" -}}
+{{- end -}}
+{{- with partial "breadcrumbs/items.html" $page -}}
+  {{- $crumbs := slice -}}
+  {{- range $index, $item := . -}}
+    {{- $url := $pageURL -}}
+    {{- with $item.url }}{{ $url = replace . "http://" "https://" }}{{ end -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add $index 1) "name" $item.name "item" $url) -}}
+  {{- end -}}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}
+</script>
 {{- end -}}
 {{- $siteLogo := .Site.Params.logo | default "/apple-touch-icon.png" -}}
 {{- if hasPrefix $siteLogo "/" }}{{ $siteLogo = printf "%s%s" (strings.TrimRight "/" $siteRoot) $siteLogo }}{{ end -}}
@@ -45,10 +61,10 @@
     {{- $data = merge $data (dict "dateModified" ($active.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
   {{- end -}}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
-{{- else if .Params.structured_data_graph -}}
+{{- else if $structuredData -}}
 {{- $jsonText := "" -}}
-{{- if or (reflect.IsMap .Params.structured_data_graph) (reflect.IsSlice .Params.structured_data_graph) -}}
-  {{- $graph := .Params.structured_data_graph -}}
+{{- if or (reflect.IsMap $structuredData) (reflect.IsSlice $structuredData) -}}
+  {{- $graph := $structuredData -}}
   {{- if and .Params.generate_collection_parts (reflect.IsMap $graph) -}}
     {{- /* Use the same visible section pages as the curated cards and Additional Files.
          Titles and canonical URLs come from pages, not a second handwritten index. */ -}}
@@ -72,7 +88,7 @@
   {{- end -}}
   {{- $jsonText = $graph | jsonify -}}
 {{- else -}}
-  {{- $jsonText = printf "%v" .Params.structured_data_graph -}}
+  {{- $jsonText = printf "%v" $structuredData -}}
 {{- end -}}
 {{- $jsonText = replaceRE "\"logo\"\\s*:\\s*\\{\\s*\"@type\"\\s*:\\s*\"ImageObject\"\\s*,\\s*\"url\"\\s*:\\s*\"\"\\s*\\}" (printf "\"logo\":{\"@type\":\"ImageObject\",\"url\":\"%s\"}" $siteLogo) $jsonText -}}
 {{- $jsonText = replaceRE "\"logo\"\\s*:\\s*\\{\\s*\"url\"\\s*:\\s*\"\"\\s*,\\s*\"@type\"\\s*:\\s*\"ImageObject\"\\s*\\}" (printf "\"logo\":{\"@type\":\"ImageObject\",\"url\":\"%s\"}" $siteLogo) $jsonText -}}
@@ -89,6 +105,9 @@
 {{- $jsonText = replaceRE "\"itemlistelement\"\\s*:" "\"itemListElement\":" $jsonText -}}
 {{- $jsonText = replaceRE "\"itemlistorder\"\\s*:" "\"itemListOrder\":" $jsonText -}}
 {{- $jsonText = replaceRE "\"numberofitems\"\\s*:" "\"numberOfItems\":" $jsonText -}}
+{{- $jsonText = replaceRE "\"primaryimageofpage\"\\s*:" "\"primaryImageOfPage\":" $jsonText -}}
+{{- $jsonText = replaceRE "\"mainentity\"\\s*:" "\"mainEntity\":" $jsonText -}}
+{{- $jsonText = replaceRE "\"jobtitle\"\\s*:" "\"jobTitle\":" $jsonText -}}
 {{- $jsonText = replaceRE "\"contenturl\"\\s*:" "\"contentUrl\":" $jsonText -}}
 {{- /* Inject or override dateModified from .Lastmod (single source of truth).
      Skip section/list pages (e.g. _index.md) whose structured_data_graph may
@@ -103,6 +122,12 @@
   {{- else if findRE "\"datePublished\"" $jsonText -}}
     {{- $jsonText = replaceRE "(\"datePublished\"\\s*:\\s*\"[^\"]*\")" (printf "${1},\"dateModified\":\"%s\"" $pageModifiedISO) $jsonText -}}
   {{- end -}}
+{{- end -}}
+{{- if $homepageOnly -}}
+  {{- $jsonText = replace $jsonText "https://gtcode.com/record/" $pageURL -}}
+  {{- $jsonText = replace $jsonText $active.Params.seo_title $active.Params.account_seo_title -}}
+  {{- $recordDate := (time.AsTime $active.Params.lastmod).Format "2006-01-02" -}}
+  {{- $jsonText = replace $jsonText $recordDate $active.Params.account_lastmod -}}
 {{- end -}}
 <script type="application/ld+json">{{ $jsonText | safeJS }}</script>
 {{- else if and $articleMeta $articleMeta.json_ld }}
@@ -175,42 +200,38 @@
   {{- $jsonText = replaceRE "(?s)</?[^>]+>" "" $jsonText -}}
 <script type="application/ld+json">{{ $jsonText | safeJS }}</script>
 {{- else -}}
-{{- /* BreadcrumbList */ -}}
-{{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" $siteRoot) -}}
-{{- range .Ancestors.Reverse -}}
-  {{- if and (not .IsHome) (not (partial "exception/is-hidden.html" .)) -}}
-    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" (cond (eq .Kind "taxonomy") "Tags" (.Params.breadcrumb_label | default .LinkTitle)) "item" (replace .Permalink "http://" "https://")) -}}
+{{- /* Public reporter biographies and article bylines identify the pen name. */ -}}
+{{- $personProfileURL := $authorProfileURL -}}
+{{- if and .IsHome (not (partial "exception/enabled.html" .)) -}}
+  {{- with site.GetPage "/about" -}}{{- $personProfileURL = .RelPermalink -}}{{- end -}}
+{{- end -}}
+{{- if ne .Type "reporter" -}}
+  {{- $person := dict
+      "@context" "https://schema.org"
+      "@type" "Person"
+      "name" $author
+      "url" $siteRoot
+      "worksFor" (dict "@type" "Organization" "name" $siteName "url" $siteRoot)
+  -}}
+  {{- with $personProfileURL -}}
+    {{- $profileURL := . | absURL -}}
+    {{- $person = merge $person (dict "@id" (printf "%s#person" $profileURL) "url" $profileURL) -}}
+  {{- else -}}
+    {{- with .Site.Params.author_image -}}
+      {{- $person = merge $person (dict "image" (replace . "http://" "https://")) -}}
+    {{- end -}}
+    {{- $sameAs := slice -}}
+    {{- range .Site.Params.author_sameas -}}
+      {{- if or site.Params.display_repos (not (findRE `(?i)^https?://hex\.pm(?:/|$)` .)) -}}
+        {{- $sameAs = $sameAs | append . -}}
+      {{- end -}}
+    {{- end -}}
+    {{- with $sameAs -}}
+      {{- $person = merge $person (dict "sameAs" .) -}}
+    {{- end -}}
   {{- end -}}
-{{- end -}}
-{{- if not .IsHome -}}
-  {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add (len $crumbs) 1) "name" (cond (eq .Kind "taxonomy") "Tags" (.Params.breadcrumb_label | default .LinkTitle)) "item" $pageURL) -}}
-{{- end -}}
-{{- if gt (len $crumbs) 1 -}}
-<script type="application/ld+json">
-{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}
-</script>
-{{- end -}}
-{{- /* Person schema */ -}}
-{{- $person := dict
-    "@context" "https://schema.org"
-    "@type" "Person"
-    "name" $author
-    "url" $siteRoot
-    "worksFor" (dict "@type" "Organization" "name" $siteName "url" $siteRoot)
--}}
-{{- if .Site.Params.author_image }}
-  {{- $person = merge $person (dict "image" (replace .Site.Params.author_image "http://" "https://")) -}}
-{{- end -}}
-{{- $sameAs := slice -}}
-{{- range .Site.Params.author_sameas -}}
-  {{- if or site.Params.display_repos (not (findRE `(?i)^https?://hex\.pm(?:/|$)` .)) -}}
-    {{- $sameAs = $sameAs | append . -}}
-  {{- end -}}
-{{- end -}}
-{{- with $sameAs -}}
-  {{- $person = merge $person (dict "sameAs" .) -}}
-{{- end -}}
 <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{- end -}}
 {{- $sd := .Params.structured_data -}}
 {{- $sdPage := .Params.structured_data_webpage -}}
 {{- $schemaTypeMap := dict
@@ -386,7 +407,7 @@
         "datePublished" $published
         "dateModified" $modified
         "articleSection" "Investigation"
-        "author" (dict "@type" "Person" "name" $author)
+        "author" $articleAuthor
         "publisher" (dict "@type" "Organization" "name" $siteName "url" $siteRoot "logo" (dict "@type" "ImageObject" "url" $siteLogo "width" 180 "height" 180))
         "mainEntityOfPage" (dict "@type" "WebPage" "@id" $pageURL)
         "url" $pageURL
@@ -427,7 +448,7 @@
         "speakable" (dict "@type" "SpeakableSpecification" "cssSelector" (slice ".article-content" ".ou-article-content"))
     -}}
   {{- with $author }}
-    {{- $data = merge $data (dict "author" (dict "@type" "Person" "name" .)) -}}
+    {{- $data = merge $data (dict "author" $articleAuthor) -}}
   {{- end }}
   {{- if gt (len $image) 0 }}
     {{- $data = merge $data (dict "image" $image) -}}
@@ -477,7 +498,7 @@
 	  {{- if ne $published "" }}{{ $data = merge $data (dict "datePublished" $published) }}{{ end -}}
 	  {{- if ne $modified "" }}{{ $data = merge $data (dict "dateModified" $modified) }}{{ end -}}
 	  {{- if eq $schemaType "Article" -}}
-	    {{- $data = merge $data (dict "author" (dict "@type" "Person" "name" $author) "publisher" (dict "@type" "Organization" "name" $siteName "url" $siteRoot "logo" (dict "@type" "ImageObject" "url" $siteLogo "width" 180 "height" 180)) "mainEntityOfPage" (dict "@type" "WebPage" "@id" $pageURL) "wordCount" .WordCount "isAccessibleForFree" true) -}}
+	    {{- $data = merge $data (dict "author" $articleAuthor "publisher" (dict "@type" "Organization" "name" $siteName "url" $siteRoot "logo" (dict "@type" "ImageObject" "url" $siteLogo "width" 180 "height" 180)) "mainEntityOfPage" (dict "@type" "WebPage" "@id" $pageURL) "wordCount" .WordCount "isAccessibleForFree" true) -}}
 	  {{- end -}}
 	<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
 	{{- end -}}

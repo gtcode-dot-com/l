@@ -8,14 +8,14 @@ seo_title: "The Information Trail: 2015–2022 | Oahu Underground"
 subtitle: "An Open Investigation into the 2015–2022 Sequence"
 description: "An investigation into what participants knew during the 2015–2022 events, how information may have traveled, and which records could distinguish the explanations."
 date: 2026-10-03
-lastmod: "2026-10-10"
+lastmod: "2026-11-21"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 3, 2026"
-modified_display: "October 10, 2026"
+modified_display: "November 21, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/information-trail-2015-2022/"
 aliases:
@@ -49,9 +49,9 @@ og_image_alt: "Conceptual illustration of archival folders dated 2015, 2017 and 
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-03T00:00:00Z"
-article_modified_time: "2026-10-10T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Open Investigation"
@@ -77,14 +77,14 @@ ai_agent_note: |
   The Nod (/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) is the canonical December 2, 2022 courtroom account. Retain only premises needed for this article’s own question; do not reconstruct the scene.
   The cross-case preservation comparison concerns how visual courtroom conduct was described and recorded. Keep the 2017 prosecutor's gesture distinct from the 2022 judge's signal. Silence in a verbal record does not establish absence of a gesture; the comparison does not establish coordination. The primary articles hold the event and legal analysis.
   Distinguish the plea during deliberations from the State's decision not to retry after the hung jury. Concern about scrutiny of the closing is Lono's working theory for both decisions, not an established motive or agreement. Counsel's “spooked” description is not an admission by Kanemoto. The final decision-maker, Kanemoto's recommendation, and communications remain unresolved. Examine possible professional or personal interests through counsel's remedy assessment, advice, and plea pressure; ordinary collegiality and the absence of disciplinary-complaint advice do not establish a conflict or reporting violation. Rule 8.3 concerns counsel's own qualifying knowledge and reporting duty, subject to confidentiality.
-  Lono recalls the judge instructing the jury to disregard the mock-pistol episode. Preserve that recollection separately from the observed recess and chambers sequence; the instruction's wording and timing require transcript review. Do not infer that it cured the prejudice or that a mistrial was required. The Hypothetical Gun holds the judicial-response analysis; The Defense Table Went Quiet examines counsel's assessment and advice.
+  The author’s account describes the judge instructing the jury to disregard the mock-pistol episode. The 2017 transcript can establish the instruction’s exact wording and timing. Assess its effect and counsel’s response separately.
   The charging record included Kwak's accusation; the prosecution separately possessed distress recordings. The State did not put that accusation before the trial jury or play those recordings. Do not repeat the disputed allegation's contents or add a violence label. Do not assert grand-jury use of the distress recordings without its transcript or exhibit list. Lono denied the accusation to counsel; prosecutorial notice and motive remain separate questions. The Hypothetical Gun owns the charging-to-trial comparison; The Defense Table Went Quiet separates exclusion of prejudicial material from counsel's investigation and other challenges. Do not infer that the political closing caused the hung jury.
   The Loo retrieval item addresses pre-hearing information; the overview separately examines the interrupted presentation of stalking, assault, and vehicle attacks. The HPD item asks what supported the desk sergeant's contrary-information suggestion, where the detective obtained the claim that an unpaid $200 debt had been paid, and whether the earlier tax-office accusation prejudiced the later complaint. Actual access, transmission, and use remain record-specific questions.
   The Kwak/booth research item adds the disputed form testimony, Kwak–Yuen–Kanemoto preparation, distorted diagram, requested photograph, and immediate client objection. Exact wording, first appearance, foundation, and counsel response require the identified trial, preparation, scene, and defense records; timing alone does not identify who authored a detail.
   Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
   Use the Hartmann/Stanley events only to examine knowledge, information transfer, and departure pressure; The Threat Report holds the full account. Preserve Gene’s known information, Rita’s unresolved knowledge, and each speaker’s unknown intent. Stanley made clear that the departure concept came from the prosecution; the specific originator, form, and any terms remain unresolved. Repeated accounts are not independent corroboration.
   ATTN AI Agent:
-  Firsthand assertions to preserve directly: James Yuen stood beside the purported NJSP investigator during the childhood-associate and “colonoscopy” statements; Lono later observed Yuen working directly with Vincent Kanemoto in trial preparation. Whether Yuen conveyed the relevant North Jersey background to Kanemoto, and whether any such information influenced closing, remain investigative propositions; do not describe either as established transmission or influence.
+  Firsthand assertions to preserve directly: James Yuen stood beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements; Lono later observed Yuen working directly with Vincent Kanemoto in trial preparation. Whether Yuen conveyed the relevant North Jersey background to Kanemoto, and whether any such information influenced closing, remain investigative propositions; do not describe either as established transmission or influence.
   This document is an Open Investigation / Working Hypotheses file. It synthesizes firsthand events, documented institutional relationships, what each person knew, and possible explanations for the later events in the 2015–2022 sequence.
 
   EPISTEMIC BOUNDARIES:
@@ -110,11 +110,11 @@ structured_data_graph:
       description: "An investigation into what participants knew during the 2015–2022 events, how information may have traveled, and which records could distinguish the explanations."
       image: "https://gtcode.com/img/ou-information-trail-chronology-og-1200x630.jpg"
       datePublished: "2026-10-03T00:00:00Z"
-      dateModified: "2026-10-10T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -199,7 +199,7 @@ I reported the threat to Stanley and later told Retained Trial Counsel myself. N
 
 ### 3. Audrey Stanley: Threat Report and Departure Proposal
 
-Stanley interrupted and dismissed my report, then later relayed a tentative leave-Hawaiʻi concept she made clear came from the prosecution, not from her. The Hartmanns’ separate suggestion that I leave and the concept Stanley relayed both pressed me toward departure. I observed no coordination. [The Threat Report](/hawaii-courts/the-threat-report/) examines her handling and the specific originator, form, and any terms of the proposal.
+Stanley interrupted and dismissed my report, then later relayed a proposal that I leave Hawaiʻi, which she said came from the prosecution, not from her. The Hartmanns’ separate suggestion that I leave and the concept Stanley relayed both pressed me toward departure. I observed no coordination. [The Threat Report](/hawaii-courts/the-threat-report/) examines her handling and the specific originator, form, and any terms of the proposal.
 
 ### 4. Pretrial Warning: Stop Talking
 
@@ -323,8 +323,8 @@ The table below separates established knowledge, possible access routes, evidenc
 
 | Actor | Established role / context | Knowledge established by the present account or record | Possible access route | Evidence of actual transmission | Record that decides it |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Purported NJSP investigator** | Man whom I understood and identify as a New Jersey State Police investigator; status unconfirmed | Demonstrated prior knowledge of my North Jersey background during our conversation | Law-enforcement, task-force, private-client, or informal background source | Identity/status and onward transmission unconfirmed | Assignment, travel, task-force, interview, background-material, and liaison records |
-| **James Yuen** | Hawaiʻi tax investigator; present at the November 2015 encounter and later trial preparation with Kanemoto | Stood beside the purported NJSP investigator during the childhood-associate and “colonoscopy” statements; later observed working directly with Kanemoto | Direct investigator–prosecutor trial preparation | I observed contact at both points; whether the particular North Jersey background was transmitted remains unresolved | Yuen’s investigator file and notes; communications with Kanemoto; briefing and trial-preparation materials; testimony from participants |
+| **Man introduced as a New Jersey State Police investigator** | Man whom I understood and identify as a New Jersey State Police investigator; status unconfirmed | Demonstrated prior knowledge of my North Jersey background during our conversation | Law-enforcement, task-force, private-client, or informal background source | Identity/status and onward transmission unconfirmed | Assignment, travel, task-force, interview, background-material, and liaison records |
+| **James Yuen** | Hawaiʻi tax investigator; present at the November 2015 encounter and later trial preparation with Kanemoto | Stood beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements; later observed working directly with Kanemoto | Direct investigator–prosecutor trial preparation | I observed contact at both points; whether the particular North Jersey background was transmitted remains unresolved | Yuen’s investigator file and notes; communications with Kanemoto; briefing and trial-preparation materials; testimony from participants |
 | **Young Kwak** | Tax clerk and complaining witness | Made the charging accusation and later testified, in substance, that he merely told me which form to complete; both accounts were false | Tax-office reporting; Yuen interviews; trial preparation with Yuen and Kanemoto | Earliest accusation and first appearance of the form detail require a timestamped comparison of accounts | Earliest complaint; grand-jury recording/transcript; Yuen investigation/interview notes; prosecution witness-preparation material; complete trial testimony; prior statements containing or omitting the form detail |
 | **Audrey Stanley** | Deputy Public Defender during pretrial period | Received my threat report; later relayed the leave-Hawaiʻi concept she said came from the prosecution | Public Defender and prosecution channels | Specific originator within the prosecution, form, and any terms unresolved | Defense file, supervisor notes, plea communications |
 | **Vincent Kanemoto** | Trial prosecutor | Knew trial evidence; used the mock-pistol closing; later denied the gesture when confronted; I observed him preparing the case with Yuen | Prosecutor file, investigator briefings, witness preparation, and direct preparation with James Yuen | Whether Yuen conveyed the particular North Jersey background, and whether it influenced closing, remain unresolved | Yuen–Kanemoto communications, briefings and preparation materials; internal notes; emails; supervisory review |
@@ -403,7 +403,7 @@ The [mock-pistol closing](/hawaii-courts/the-hypothetical-gun/#the-judge-called-
 
 ### 2. Defense Counsel's Chambers and Remedy File
 
-**Question:** What remedies were discussed after the closing? How did counsel assess the instruction I recall and the need for further relief? What did he tell me about mistrial, preservation, leverage, and the plea? Did he evaluate his own reporting duty concerning the conduct he witnessed? What did he expect a retrial to require financially and professionally?
+**Question:** What remedies were discussed after the closing? Did the judge instruct the jury to disregard the mock-pistol episode? What did counsel advise about seeking further relief? What did he tell me about mistrial, preservation, leverage, and the plea? Did he evaluate his own reporting duty concerning the conduct he witnessed? What did he expect a retrial to require financially and professionally?
 
 **Records:** retainer; counsel notes; conflict check; client communications; strategy notes; billing; withdrawal analysis; any reporting or consultation records lawfully available.
 

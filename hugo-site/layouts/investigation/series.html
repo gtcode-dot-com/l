@@ -17,7 +17,7 @@
       {{ end }}
       <div class="ou-article-meta">
         {{ with $active.Params.author }}
-          <span>By {{ . }}</span>
+          <span>By {{ partial "author/byline.html" $active }}</span>
         {{ end }}
         {{- $publishedDatetime := "" -}}
         {{- if not $active.Date.IsZero }}{{ $publishedDatetime = $active.Date.Format "2006-01-02" }}{{ end -}}

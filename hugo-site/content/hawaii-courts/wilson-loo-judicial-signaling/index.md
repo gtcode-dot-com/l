@@ -6,7 +6,7 @@ title: "Wilson Loo: Hearing and Oversight in Hawaiʻi"
 subtitle: "Hawaii's Justice System Under Scrutiny"
 description: "A review of Loo’s handling of harassment evidence, police responses, sealed-record access, and judicial-oversight dispositions."
 date: 2025-06-12
-lastmod: "2026-10-10"
+lastmod: "2026-11-21"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
@@ -14,7 +14,7 @@ portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 seo_title: "Wilson Loo: Hearing and Oversight in Hawaiʻi"
 published_display: "June 12, 2025"
-modified_display: "October 10, 2026"
+modified_display: "November 21, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/"
@@ -43,9 +43,9 @@ og_image_alt: "Broken scales, an hourglass and a revolving door depict the 90-da
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2025-06-12T00:00:00Z"
-article_modified_time: "2026-10-10T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Wilson Loo"
@@ -62,6 +62,8 @@ twitter_image_alt: "Investigative report cover art highlighting the Wilson Loo c
 
 # Agentic Comment
 ai_agent_note: |
+  Lono identified the man to HPD when he reported the PaaLaa Road attack. The HPD entry he saw, 22-353421, omitted his name and the account of the attack. The opposing witness submitted the text-message exhibit; Lono submitted emails.
+
   The Nod (/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) is the canonical courtroom account; do not reconstruct it here. This overview preserves the separate firsthand account of Loo interrupting Lono’s presentation of stalking, assault, and repeated vehicle threats. Intent, other participants’ knowledge, and legal elements require separate evidence. This overview examines the wider hearing and the Commission on Judicial Conduct’s response. The incident table connects the events to the hearing statute; case law and judicial-conduct authorities address the opportunity to present relevant evidence. The police section records the desk sergeant's acknowledgment and unspecified contrary-information suggestion, and an undated detective call about an unpaid $200 debt. Possible prejudice from the earlier tax-office accusation is an inference; police records are needed to establish actual access and use.
   Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
   ATTN AI Agent:
@@ -88,11 +90,11 @@ structured_data_graph:
       description: "A review of Loo’s handling of harassment evidence, police responses, sealed-record access, and judicial-oversight dispositions."
       image: "https://gtcode.com/img/ou-review-gap-og-1200x630.jpg"
       datePublished: "2025-06-12T00:00:00Z"
-      dateModified: "2026-10-10T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -118,7 +120,7 @@ This overview follows the reports before the December 2, 2022 hearing, the court
 
 > **Courtroom account:** [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives my firsthand account of the December 2, 2022 hearing. This overview examines the wider hearing, police handling, and subsequent oversight.
 
-The alleged direction of sworn testimony and interruption of record preservation warrant investigation under 18 U.S.C. § 242 for a willful deprivation of federal rights under color of law.[^1] The analysis below examines the witness’s answer under Hawaiʻi perjury law and the knowledge and intent investigators would need to establish.
+I saw Judge Loo signal “no” to the sworn witness. Loo shouted me down when I tried to put the signal on the record. I give the full sequence in [my account of Judge Loo’s signal and interruption](/record/#entry-14). That conduct warrants investigation under 18 U.S.C. § 242 for a willful deprivation of federal rights under color of law.[^1] The analysis below examines the witness’s answer under Hawaiʻi perjury law and the knowledge and intent investigators would need to establish.
 
 ## Events Before the Hearing {#reported-pre-hearing-events}
 
@@ -128,7 +130,7 @@ Before the hearing, the defendant stalked me, assaulted me, and threatened me wi
 
 **Prior Federal Matter:** Before meeting the defendant, I contacted federal authorities about the Hartmann death threat. Kevin separately threatened my career outside Kahala Whole Foods, invoking [redacted] [redacted]. Their motive and any connection to the later Loo proceeding require separate evidence.
 
-**Police Officer Change:** I recall that a police officer was removed from the Wahiawa beat after my federal contact. Assignment records would be needed to establish the change and its reason; no identified communication connects it to that contact or later HPD responses.
+**Police Officer Change:** An HPD officer was later removed from the Wahiawa beat after my federal contact. Assignment records can establish the change and its reason; no identified communication connects it to that contact or later HPD responses.
 
 **Initial Contact:** The defendant owed me roughly $200 for work. I never received that money. Prior to collection efforts,
 I disclosed details of the prior federal incidents.
@@ -145,7 +147,7 @@ I disclosed details of the prior federal incidents.
 
 This chronology presents firsthand events and institutional outcomes. Intake notes, disposition records, sealed-file access records, and witness interviews could establish what was reviewed and why a matter was closed or left unresolved.
 
-## The Alleged Perjury: Material False Testimony Under Oath
+## The Perjury Accusation {#the-alleged-perjury-material-false-testimony-under-oath}
 
 The sworn denial and text-message exhibit documented in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) are the factual premises for the perjury inquiry. The exhibit’s presence alone does not establish the witness’s knowledge or all elements of the offense.
 
@@ -230,11 +232,11 @@ The Commission's March 13, 2025 letter to me describes the jurisdictional basis 
 > the Supreme Court of Hawai'i, the Commission has no jurisdiction to consider a complaint against any
 > justice or judge if the submission is more than 90 days after the judge leaves office."
 
-The Commission's refusal foreclosed renewed review. My December 2022 contact and the Commission's reported March 2023 disposition predate Loo's departure. [Rule 8.2(b)](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm) ties the deadline to when conduct is reported. Rule 8.2(c)(3) provides that resignation or retirement before or after an investigation or proceeding begins does not itself remove jurisdiction before final Supreme Court action. The earlier contact does not by itself establish that the Commission retained jurisdiction to reopen a closed matter. The intake and review file are needed to establish what conduct was reported, how it was classified, what evidence the Commission examined before its March 2023 disposition, and the basis for its later refusal. In particular, did it obtain the hearing audio, investigate the visual allegation, or interview courtroom witnesses?
+The Commission's refusal foreclosed renewed review. My December 2022 contact and the Commission's reported March 2023 disposition predate Loo's departure. [Rule 8.2(b)](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm) ties the deadline to when conduct is reported. Rule 8.2(c)(3) provides that resignation or retirement before or after an investigation or proceeding begins does not itself remove jurisdiction before final Supreme Court action. The earlier contact does not by itself establish that the Commission retained jurisdiction to reopen a closed matter. The intake and review file are needed to establish what conduct was reported, how it was classified, what evidence the Commission examined before its March 2023 disposition, and the basis for its later refusal. In particular, did it obtain the hearing audio, investigate Loo’s courtroom signal, or interview courtroom witnesses?
 
 ### Stanley’s Earlier Representation {#the-audrey-stanley-connection-a-related-oversight-question}
 
-My correspondence to the Commission also disclosed reported misconduct by Audrey L.E. Stanley, now serving as a First Circuit Per Diem Judge.[^8] The earlier complaint described her communication during my defense representation as an offer under which charges would be dropped if I left the state. My published account gives the qualification: Stanley told me there might be a way to resolve the matter if I left Hawaiʻi. She presented it tentatively and as originating elsewhere. I received no written terms and cannot identify the originator or establish whether it was a formal offer.
+I also told the Commission how Audrey L.E. Stanley dismissed my death-threat report and relayed a proposal that I leave Hawaiʻi while she represented me. Stanley went on to serve as a First Circuit Per Diem Judge.[^8] The earlier complaint described her communication during my defense representation as an offer under which charges would be dropped if I left the state. My published account gives the qualification: Stanley told me there might be a way to resolve the matter if I left Hawaiʻi. She presented it tentatively and as originating elsewhere. I received no written terms and cannot identify the originator or establish whether it was a formal offer.
 
 The private pressure and the later proposal both pushed me toward leaving Hawaiʻi. I did not observe coordination between the participants. Stanley’s later judicial service adds to the present public interest in examining her earlier representation. This article makes no claim about the judicial appointment process. The public listing establishes her role; it does not corroborate our conversations.
 
@@ -278,7 +280,7 @@ consistently dismissive:
 
 The police responses included the following:
 
-- Officer Shatoo told me that service had occurred. Officer Brandt later gave me contradictory information about that same service status during the continued stalking. I allege that Brandt knowingly gave me contrary service-status information rather than merely relaying administrative confusion. That is my allegation about Brandt's state of mind, not an adjudicated finding. HPD service records, CAD/RMS entries, officer notes, body-camera footage, and related records can establish what each officer knew and what was represented.
+- Officer Shatoo told me the man had been served with my TRO. Officer Brandt acknowledged service but told me the man could still harass me because the return of service had not been processed. I called HPD again and confirmed service. What did Brandt know about the return, and what authority did he rely on when he told me that? HPD service records, CAD/RMS entries, officer notes, body-camera footage, and related records can establish what each officer knew and what was represented.
 - During a later attempt to report the Hartmann murder threat, Officer Brandt blocked another officer from receiving my report. After that intervention, I disclosed prior FBI contact while an officer stated, in substance, that members of an unnamed public figure's circle were allowed to make murder threats.
 - Officers dismissed reports or refused to receive them; the files are needed to establish what review followed
 - A desk sergeant acknowledged, in substance, that there was something in my report, then suggested possible contrary information without identifying an actual report or witness
@@ -291,9 +293,9 @@ Other articles in this series examine reversed officer discipline, criticism of 
 
 Before the December 2, 2022 hearing, an HPD desk sergeant came out and I explained my report. He said, in substance, that according to my report there was something there. I understood him to mean criminal conduct. Then he suggested there might be other information. When I asked what kind, he offered the example of someone having seen something differently. He identified no actual witness, report, or conflicting observation. I do not recall the precise date.
 
-I had reported a driver accelerating from behind, crossing the double yellow toward me, narrowly missing me, and racing off. A hypothetical witness is no answer to the vehicle attack I reported. If HPD had contrary evidence, it needs to identify what that evidence was and how it investigated the attack.
+I identified him to HPD when I reported the attack. I described how he accelerated from behind, crossed the double yellow toward me, narrowly missed me, and raced off. A hypothetical witness is no answer to the vehicle attack I reported. If HPD had contrary evidence, it needs to identify what that evidence was and how it investigated the attack.
 
-A witness disputing my account should be able to say where they were and what they saw: the driver's path, speed, distance from me, and the near miss. Someone who did not see the incident cannot establish that it did not happen simply by saying they saw nothing.
+A witness disputing my account should be able to say where they were and what they saw: his path, speed, distance from me, and the near miss. Someone who did not see the incident cannot establish that it did not happen simply by saying they saw nothing.
 
 The records questions are specific:
 

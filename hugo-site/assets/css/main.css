@@ -24,6 +24,8 @@
   --theme-shadow: 0 12px 32px rgb(20 42 34 / 8%);
   --theme-main-width: 1280px;
   --theme-main-padding: clamp(1.75rem, 4vw, 3rem) var(--theme-gutter);
+  --breadcrumb-gutter: 0px;
+  --breadcrumb-after: 2rem;
 
   /* Color Palette - Enhanced */
   --color-primary: var(--theme-accent);
@@ -1631,10 +1633,6 @@ body.nav-open .site-nav-overlay {
    Guides Experience
    ============================================ */
 
-.breadcrumb-guides {
-  margin-bottom: var(--space-6);
-}
-
 .guides-shell {
   display: grid;
   grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
@@ -2122,39 +2120,6 @@ body.nav-open .site-nav-overlay {
 .btn-link:hover {
   color: var(--color-primary-dark);
   transform: translateX(4px);
-}
-
-/* ============================================
-   Breadcrumb
-   ============================================ */
-
-.breadcrumb {
-  display: flex;
-  gap: var(--space-3);
-  align-items: center;
-  font-size: var(--text-sm);
-  color: var(--color-text-light);
-  margin-bottom: var(--space-8);
-  padding: var(--space-4);
-  background: var(--color-bg);
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--color-border-light);
-}
-
-.breadcrumb a {
-  color: var(--color-text-light);
-  text-decoration: none;
-  transition: all var(--transition-fast);
-  font-weight: 500;
-}
-
-.breadcrumb a:hover {
-  color: var(--color-primary);
-}
-
-.breadcrumb-separator {
-  color: var(--color-border-dark);
-  user-select: none;
 }
 
 /* ============================================
@@ -3304,7 +3269,6 @@ article {
 @media print {
   .site-header,
   .site-footer,
-  .breadcrumb,
   .btn {
     display: none;
   }

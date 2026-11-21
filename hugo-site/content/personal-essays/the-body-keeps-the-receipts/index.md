@@ -72,7 +72,7 @@ structured_data_graph:
     author:
       '@type': Person
       name: Ekewaka Lono
-      url: https://gtcode.com/#ekewaka-lono
+      url: https://gtcode.com/about/
     publisher:
       '@type': Organization
       name: Oahu Underground

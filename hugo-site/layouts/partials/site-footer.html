@@ -1,0 +1,85 @@
+{{- $page := .page -}}
+{{- $journalism := .journalism | default false -}}
+{{- $exceptionsEnabled := partial "exception/enabled.html" $page -}}
+{{- $brandName := .brandName | default "" -}}
+{{- if eq $brandName "" -}}
+  {{- if $exceptionsEnabled -}}
+    {{- $brandName = "GTCode" -}}
+  {{- else if $journalism -}}
+    {{- $brandName = $page.Site.Params.newsroom_name | default "Oahu Underground" -}}
+  {{- else -}}
+    {{- $brandName = $page.Site.Params.site_brand_short | default $page.Site.Title -}}
+  {{- end -}}
+{{- end -}}
+{{- $tipsEmail := $page.Site.Params.tips_email | default "tips@gtcode.com" -}}
+{{- $newsRSS := $page.Site.Params.news_rss_url | default "/news/index.xml" -}}
+{{- $consultingURL := $page.Site.Params.consulting_url | default "/consulting/" -}}
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-section">
+      <p class="footer-heading">About</p>
+      <p>{{ if $exceptionsEnabled }}GTCode is the technical home of Ekewaka Lono, focused on AI systems engineering, ML research, implementation guides, and consulting.{{ else }}{{ $page.Site.Params.description }}{{ end }}</p>
+    </div>
+
+    {{ if not $exceptionsEnabled }}
+    <div class="footer-section">
+      <p class="footer-heading">Archive</p>
+      <ul>
+        <li><a href="/record/">The Record</a></li>
+        <li><a href="/hawaii-courts/">Hawaiʻi Courts</a></li>
+        <li><a href="/disclosures/">Disclosures</a></li>
+        <li><a href="/geopolitics/">Geopolitics</a></li>
+        <li><a href="/intelligence/">Intelligence</a></li>
+        <li><a href="/diagnostics/">Diagnostics</a></li>
+        <li><a href="/policy-essays/">Policy Essays</a></li>
+      </ul>
+    </div>
+    {{ end }}
+
+    <div class="footer-section">
+      <p class="footer-heading">{{ if $exceptionsEnabled }}Technical Resources{{ else }}Resources{{ end }}</p>
+      <ul>
+        {{ if not $exceptionsEnabled }}
+        <li><a href="/#investigations">Featured Investigations</a></li>
+        <li><a href="/about/">About the Reporter</a></li>
+        <li><a href="/policies/editorial-standards/">Editorial Standards</a></li>
+        <li><a href="/policies/corrections-policy/">Corrections Policy</a></li>
+        <li><a href="/personal-essays/">Personal Essays</a></li>
+        <li><a href="mailto:{{ $tipsEmail }}">Tips</a></li>
+        {{ else }}
+        <li><a href="{{ $consultingURL }}">AI Consulting</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/papers/">Papers</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        {{ if site.Params.display_repos }}<li><a href="/repos/">Repos</a></li>{{ end }}
+        <li><a href="/news/">News Wire</a></li>
+        {{ end }}
+        <li><a href="/index.xml">Site RSS</a></li>
+        <li><a href="{{ $newsRSS }}">News RSS</a></li>
+        <li><a href="/agent.txt">agent.txt</a></li>
+        <li><a href="/llm.txt">llm.txt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <p class="footer-heading">{{ if $exceptionsEnabled }}AI Access{{ else }}GTCode Technical{{ end }}</p>
+      <ul>
+        {{ if not $exceptionsEnabled }}
+        <li><a href="{{ $consultingURL }}">AI Consulting</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/papers/">Papers</a></li>
+        {{ if site.Params.display_repos }}<li><a href="/repos/">Repos</a></li>{{ end }}
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/news/">News Wire</a></li>
+        {{ else }}
+        <li><a href="/policies/ai/">AI Policy</a></li>
+        <li><a href="/policies/agent/">AI Agent Policy</a></li>
+        <li><a href="/policies/llm/">LLM Usage Policy</a></li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+  <div class="footer-copyright">
+    &copy; {{ now.Format "2006" }}&nbsp;<a href="/">{{ $brandName }}</a>. {{ partial "content-use-footer.html" $page }} Powered by GCMS.
+  </div>
+</footer>

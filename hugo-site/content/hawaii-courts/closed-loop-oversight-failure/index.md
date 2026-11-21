@@ -7,14 +7,14 @@ seo_title: "Hawaii Oversight Loop: CJC, Attorney General, SIPD"
 subtitle: "A series on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and gaps in public oversight"
 description: "Series map of Hawaii oversight and self-investigation focused on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and accountability gaps."
 date: 2026-02-15
-lastmod: 2026-10-08
+lastmod: 2026-11-21
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 15, 2026"
-modified_display: "October 8, 2026"
+modified_display: "November 21, 2026"
 layout: "series"
 
 
@@ -53,9 +53,9 @@ og_image_alt: "Illustration of an institutional seal with three segments represe
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-15T00:00:00Z"
-article_modified_time: "2026-10-08T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Closed Loop"
@@ -104,11 +104,11 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/"
       image: "https://gtcode.com/img/ou-closed-loop-og-1200x630.jpg"
       datePublished: "2026-02-15T00:00:00Z"
-      dateModified: "2026-10-08T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -166,7 +166,7 @@ structured_data_graph:
           headline: "The Paper Bag and the Architecture of Self-Investigation"
           url: "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/"
           datePublished: "2026-02-20T00:00:00Z"
-          dateModified: "2026-10-08T00:00:00-10:00"
+          dateModified: "2026-11-21T00:00:00-10:00"
           position: 2
 ---
 Hawaii's oversight bodies are often appointed by or work through the institutions they review. In this series, a "closed loop" means that appointments, information, and decisions remain close to the institution under scrutiny. Proceedings are often confidential, and reform bills can fail before changing the process.
@@ -218,7 +218,7 @@ The Attorney General’s office opposed SB2107 in 2024 as unnecessary. [Judiciar
 
 ---
 
-*The Closed Loop is an ongoing series. Future installments will examine law enforcement oversight, the Ethics Commission, and campaign finance enforcement. If you have information relevant to these investigations, contact the author at [tips@GTCode.com](mailto:tips@gtcode.com).*
+*The Closed Loop is an ongoing series. Future installments will examine law enforcement oversight, the Ethics Commission, and campaign finance enforcement. If you have information relevant to these investigations, contact me at [tips@GTCode.com](mailto:tips@gtcode.com).*
 
 ## Records That Would Clarify the Loop
 

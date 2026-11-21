@@ -7,14 +7,14 @@ seo_title: "Hawaii AG, SB2107, and SIPD: The Paper Bag Inquiry"
 subtitle: "Closed Loop Part II on special counsel authority and executive self-investigation limits"
 description: "Public records compare AG testimony on SB2107 with later statements in the $35,000 paper bag inquiry and map executive-branch self-investigation limits."
 date: 2026-02-20
-lastmod: 2026-10-08
+lastmod: 2026-11-21
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 20, 2026"
-modified_display: "October 8, 2026"
+modified_display: "November 21, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/"
@@ -54,9 +54,9 @@ og_image_alt: "Illustration of a brown paper bag on a dark surface with architec
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-20T00:00:00Z"
-article_modified_time: "2026-10-08T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Closed Loop"
@@ -106,11 +106,11 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/"
       image: "https://gtcode.com/img/ou-paper-bag-og-1200x630.jpg"
       datePublished: "2026-02-20T00:00:00Z"
-      dateModified: "2026-10-08T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -411,7 +411,7 @@ The next procedural steps are concrete: publish SIPD's annual case, staffing, an
 
 ---
 
-*This is the second article in The Closed Loop series. [Part I: The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/) documented the judicial branch. If you have information about SIPD's operations, the SB2107 testimony, or the disposition of SIPD's required legislative reports, contact the author at [tips@GTCode.com](mailto:tips@gtcode.com).*
+*This is the second article in The Closed Loop series. [Part I: The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/) documented the judicial branch. If you have information about SIPD's operations, the SB2107 testimony, or the disposition of SIPD's required legislative reports, contact me at [tips@GTCode.com](mailto:tips@gtcode.com).*
 
 ---
 

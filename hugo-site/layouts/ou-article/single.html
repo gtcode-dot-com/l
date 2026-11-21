@@ -2,6 +2,7 @@
   {{- $page := . -}}
   {{- $section := .CurrentSection -}}
   {{- $active := partial "exception/resolve-active-page.html" $page -}}
+  {{- $isActiveException := and (partial "exception/enabled.html" .) $page.Params.exception (ne $active.RelPermalink $page.RelPermalink) -}}
 
   <article class="ou-article">
     <!-- Article Header -->
@@ -15,7 +16,7 @@
       {{ end }}
       <div class="ou-article-meta">
         {{ with $active.Params.author }}
-          <span>By {{ . }}</span>
+          <span>By {{ partial "author/byline.html" $active }}</span>
         {{ end }}
         {{ $publishedDate := "" }}
         {{ if not $active.Date.IsZero }}
@@ -36,6 +37,7 @@
           <span>Updated <time datetime="{{ $updatedDate }}">{{ $updated.Format "Jan 2, 2006" }}</time></span>
         {{ end }}
       </div>
+      {{ partial "article/case-strip.html" (dict "page" $page "active" $active "isActiveException" $isActiveException) }}
     </header>
 
     <!-- Article Content -->

@@ -1,0 +1,9 @@
+{{- $url := "" -}}
+{{- if eq (printf "%v" (.Params.author | default "")) site.Params.author -}}
+  {{- with site.GetPage "/about" -}}
+    {{- if not (partial "exception/is-hidden.html" .) -}}
+      {{- $url = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

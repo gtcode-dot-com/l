@@ -1,0 +1,6 @@
+{{- $name := .Params.author -}}
+{{- with partial "author/profile-url.html" . -}}
+  <a href="{{ . }}" rel="author">{{ $name }}</a>
+{{- else -}}
+  {{- $name -}}
+{{- end -}}

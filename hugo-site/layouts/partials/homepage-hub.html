@@ -1,0 +1,116 @@
+{{- $page := .page -}}
+{{- $record := .record -}}
+{{- $hub := $page.Params.hub -}}
+{{- $anchorIDs := slice "start-here" "supporting-records" "homepage-notice-title" -}}
+{{- range findRESubmatch `(?:^|\s)id="([^"]+)"` $record.Content -}}
+  {{- $anchorIDs = $anchorIDs | append (index . 1) -}}
+{{- end -}}
+<div class="ou-section-wide home-hub">
+  <header class="home-hub-hero ou-feature-panel" aria-labelledby="archive-title">
+    {{- if fileExists (printf "static%s" $hub.image) }}
+      {{ partial "media/responsive-image.html" (dict "page" $page "src" $hub.image "alt" $hub.image_alt "slot" "homepage_editorial_hero" "class" "home-hub-hero-art" "fetchpriority" "high") }}
+    {{- end }}
+    <div class="ou-feature-panel-copy">
+      <h1 id="archive-title">{{ $page.LinkTitle }}</h1>
+      <blockquote><p>“{{ $hub.quote }}”</p></blockquote>
+      <p class="home-hub-attribution">{{ $hub.attribution }} <a href="{{ $hub.quote_source }}">Read the courtroom account</a>.</p>
+      <p class="home-hub-dek">{{ $hub.dek }}</p>
+    </div>
+  </header>
+
+  <section class="home-hub-record ou-feature-panel" aria-labelledby="record-callout">
+    {{- if fileExists (printf "static%s" $hub.record_image) }}
+      {{ partial "media/responsive-image.html" (dict "page" $page "src" $hub.record_image "alt" $hub.record_image_alt "slot" "homepage_record_banner" "class" "home-hub-record-art") }}
+    {{- end }}
+    <div class="ou-feature-panel-copy">
+      <h2 id="record-callout">{{ $record.LinkTitle }}</h2>
+      <p>25 entries covering 2015–2026, with open questions and dated corrections.</p>
+      <div class="home-hub-record-actions">
+        <a class="home-hub-button" href="{{ $record.RelPermalink }}" id="legacy-record-link" data-record-anchors="{{ delimit $anchorIDs " " }}">Read The Record</a>
+        <a href="/hawaii-courts/the-nod-visual-allegation/">Start with The Nod</a>
+        <a href="{{ $record.RelPermalink }}#questions-the-named-people-and-institutions-should-answer">Open questions</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-hub-evidence" aria-label="How to read this archive">
+    {{ partial "evidence-key.html" (dict "items" $hub.evidence) }}
+  </section>
+
+  <section class="home-hub-section" id="investigations" aria-labelledby="investigations-title">
+    <h2 id="investigations-title">Featured investigations</h2>
+    <p class="home-hub-lede"><a href="{{ $record.RelPermalink }}#case-outcomes">“{{ $hub.thesis }}”</a></p>
+    {{- range $hub.groups }}
+    {{- $cardSizes := "(max-width: 560px) 100vw, (max-width: 1240px) 50vw, 540px" }}
+    {{- if eq (len .files) 4 }}
+      {{- $cardSizes = "(max-width: 560px) 100vw, (max-width: 1099px) 50vw, (max-width: 1240px) 25vw, 265px" }}
+    {{- else if eq (len .files) 1 }}
+      {{- $cardSizes = "(max-width: 560px) 100vw, (max-width: 1240px) 34vw, 365px" }}
+    {{- end }}
+    <section class="home-hub-group">
+      <h3>{{ .title }}</h3>
+      <ul class="home-hub-cards">
+        {{- range .files }}
+          {{- $file := . }}
+          {{- with site.GetPage .path }}
+          <li>
+            <a class="home-hub-card" href="{{ .RelPermalink }}">
+              {{ partial "media/responsive-image.html" (dict "page" . "src" (.Params.card_image | default .Params.og_image) "alt" (.Params.card_image_alt | default .Params.og_image_alt) "slot" "investigation_card" "sizes" $cardSizes "class" "home-hub-thumbnail") }}
+              <div class="home-hub-card-copy">
+                <h4>{{ $file.title }}</h4>
+                <p>{{ $file.hook }}</p>
+              </div>
+            </a>
+          </li>
+          {{- end }}
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+    <a href="/hawaii-courts/">All Hawaiʻi Courts files</a>
+  </section>
+
+  <section class="home-hub-section" aria-labelledby="outcomes-title">
+    <h2 id="outcomes-title">Where things stand</h2>
+    {{- $columns := slice "Date" "Proceeding or office" "Outcome" }}
+    <div class="ou-article-content ou-section-wide">
+      <div class="ou-table-scroll" role="region" tabindex="0" aria-labelledby="outcomes-title">
+        <table>
+          <thead><tr>{{ range $columns }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+          <tbody>
+            {{- range $hub.outcomes }}
+            <tr>
+              <td data-label="{{ index $columns 0 }}">{{ .date }}</td>
+              <th scope="row" data-label="{{ index $columns 1 }}"><a href="{{ .href }}">{{ .body }}</a></th>
+              <td data-label="{{ index $columns 2 }}">
+                {{- with .statuses }}
+                <span class="ou-status-list">
+                  {{- range . }}
+                  <span class="ou-status-badge ou-status-badge--{{ .tone | default "neutral" }}">{{ .label }}</span>
+                  {{- end }}
+                </span>
+                {{- end }}
+                <span>{{ .result }}</span>
+              </td>
+            </tr>
+            {{- end }}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-hub-section" aria-labelledby="records-test">
+    <h2 id="records-test">What the records could test</h2>
+    <ul class="home-hub-questions">
+      {{- range $hub.records }}
+      <li><a href="{{ .href }}">{{ .title }}</a><p>{{ .question }}</p></li>
+      {{- end }}
+    </ul>
+    <nav class="home-hub-links" aria-label="Related archive pages">
+      <a href="/disclosures/">Disclosures</a>
+      <a href="/policies/editorial-standards/">Editorial standards</a>
+      <a href="/policies/corrections-policy/">Corrections policy</a>
+    </nav>
+  </section>
+</div>

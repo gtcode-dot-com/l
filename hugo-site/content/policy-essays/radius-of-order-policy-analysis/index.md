@@ -55,7 +55,7 @@ og_image_alt: "The Radius of Order — editorial image for the policy thought ex
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-03-24T00:00:00Z"
 article_modified_time: "2026-10-08T00:00:00-10:00"
 article_section: "Policy Essays"
@@ -125,7 +125,7 @@ structured_data_graph:
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"

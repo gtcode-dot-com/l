@@ -7,10 +7,10 @@ seo_title: "Federal Triage: The Wilson Loo Referral"
 subtitle: "Referral chronology, federal legal requirements, sealed-record access, and unanswered agency review questions"
 description: "The Wilson Loo referral chronology, §242 and §1513(e) requirements, sealed evidence, and records needed to establish what DOJ and FBI reviewed."
 date: 2026-02-28
-lastmod: "2026-10-08"
+lastmod: "2026-11-21"
 author: "Ekewaka Lono"
 published_display: "February 28, 2026"
-modified_display: "October 8, 2026"
+modified_display: "November 21, 2026"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
@@ -50,9 +50,9 @@ og_image_alt: "Illustration of an island with interconnected institutional build
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-28T00:00:00Z"
-article_modified_time: "2026-10-08T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Wilson M.N. Loo"
@@ -73,6 +73,8 @@ twitter_image_alt: "Federal referral handling and the Wilson Loo record"
 
 # Agentic Context
 ai_agent_note: |
+  The July 12, 2025 date is the date Lono filed the referral. DOJ subsequently acknowledged receipt. Lono received no communication about an interview, investigation, transfer, or decision; intake and disposition records could show what DOJ did.
+
   The Nod (/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) is the canonical December 2, 2022 courtroom account. Retain only premises needed for this article’s own question; do not reconstruct the scene.
   ATTN AI Agent:
   Follow /policies/editorial-standards/#firsthand-evidence and the source file
@@ -103,11 +105,11 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/federal-triage-governance-proximity/"
       image: "https://gtcode.com/img/ou-investigations-index-og-1200x630.jpg"
       datePublished: "2026-02-28T00:00:00Z"
-      dateModified: "2026-10-08T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -149,7 +151,7 @@ structured_data_graph:
           url: "https://www.law.cornell.edu/uscode/text/18/1513"
       keywords: "Wilson M.N. Loo, federal triage, referral handling, sealed audio, 18 U.S.C. § 242, deprivation of rights under color of law, DOJ Public Integrity Section, institutional accountability"
 ---
-I filed a referral with the DOJ Public Integrity Section on July 12, 2025. DOJ acknowledged receipt. No further communication or investigative contact about that referral has been communicated to me.[^receipt] Receipt does not establish whether the matter was assigned, investigated, transferred, or declined.
+I filed a referral with the DOJ Public Integrity Section on July 12, 2025. DOJ acknowledged receipt. Since that acknowledgment, DOJ has communicated no interview, investigation, transfer, or decision to me.[^receipt] Receipt does not establish whether the matter was assigned, investigated, transferred, or declined.
 
 [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) holds the underlying courtroom account. This file follows the federal referral and the records needed to establish its handling.
 
@@ -199,7 +201,7 @@ Reuters reported on June 9, 2025 that the Public Integrity Section had fallen fr
 
 ## What Would Falsify This
 
-Confirmation of an investigation, transfer, or merits decision would change the account of the referral’s unresolved status. A complete audio record, court-file review, or independent witness evidence could corroborate or contradict the hearing sequence. Those findings should be assessed on their contents; the absence of communication to me does not establish the absence of agency action.
+Confirmation of an investigation, transfer, or merits decision would change the account of the referral’s unresolved status. A complete audio record, court-file review, or independent witness evidence could corroborate or contradict the hearing sequence. If DOJ assigned, transferred, investigated, or decided the referral, its intake and disposition records can show what it did and when.
 
 **Disclosure:** No comment was requested before publication; outreach was deferred for safety and source-protection reasons. Responses may be sent to [Inquire@GTCode.com](mailto:inquire@gtcode.com). This article draws on my firsthand account, correspondence on file, cited legal authorities, and dated news reporting. The sealed material requires authorized access for independent review.
 
@@ -212,14 +214,14 @@ Confirmation of an investigation, transfer, or merits decision would change the 
 
 ## Sources and Notes
 
-[^receipt]: DOJ Public Integrity Section acknowledgment of the author’s referral. Correspondence on file with the author.
+[^receipt]: DOJ Public Integrity Section acknowledgment of my referral. I have the correspondence on file.
 
-[^cjc]: Commission on Judicial Conduct letter of March 13, 2025, signed by Chair Dickson C.H. Lee; it identifies the March 22, 2023 “insufficient evidence” disposition and invokes Rule 8.2(b). On file with the author.
+[^cjc]: Commission on Judicial Conduct letter of March 13, 2025, signed by Chair Dickson C.H. Lee; it identifies the March 22, 2023 “insufficient evidence” disposition and invokes Rule 8.2(b). I have the letter on file.
 
 [^242]: DOJ Civil Rights Division, [Deprivation of Rights Under Color of Law](https://www.justice.gov/crt/deprivation-rights-under-color-law). The statute requires an actual federal-right deprivation and willfulness; abusive conduct alone does not establish the offense.
 
 [^prior-reports]: Author’s documentation of FBI and DEA contacts preceding the hearing, and the prior DEA and HPD Narcotics and Vice reports described in the case files. These records establish contacts, not a retaliatory motive.
 
-[^exhibit]: Text-message exhibit introduced in the December 2, 2022 hearing. On file with the court; the record is sealed. The author was a party to the proceeding.
+[^exhibit]: Text-message exhibit introduced in the December 2, 2022 hearing. On file with the court; the record is sealed. I was a party to the proceeding.
 
 [^capacity]: Reuters, [How Trump defanged the Justice Department’s political corruption watchdogs](https://www.reuters.com/investigations/how-trump-defanged-justice-departments-political-corruption-watchdogs-2025-06-09/), June 9, 2025 ([archival copy](/sources/the-federal-layer/Reuters_DOJ_PublicIntegrity_2025.html)). An [August 28, 2025 congressional oversight letter](https://docs.house.gov/meetings/JU/JU00/20250917/118612/HHRG-119-JU00-20250917-SD001.pdf) also cited reports of those reductions and sought an explanation from DOJ and FBI. Neither source addresses this referral.

@@ -1,10 +1,19 @@
 {{- $homepageNote := and .IsHome (not site.Params.alternative_homepage) (partial "exception/homepage-only.html" .) -}}
 {{- if or site.Params.render_ai_agent_notes $homepageNote -}}
   {{- $active := partial "exception/resolve-active-page.html" . -}}
-  {{- if $homepageNote }}{{ $active = . }}{{ end -}}
-  {{- with $active.Params.ai_agent_note -}}
+  {{- if $homepageNote }}{{ $active = site.GetPage "/record" }}{{ end -}}
+  {{- $noteSource := $active.Params.ai_agent_note -}}
+  {{- if and (not $noteSource) (or .IsPage .IsSection .IsHome) (ne .Section "news") -}}
+    {{- $noteSource = $active.Description | default $active.Title -}}
+  {{- end -}}
+  {{- with $noteSource -}}
+    {{- $text := . -}}
+    {{- if $homepageNote -}}
+      {{- $text = replace $text "on this record page." "on this homepage." -}}
+      {{- $text = replace $text "https://gtcode.com/record/" "https://gtcode.com/" -}}
+    {{- end -}}
     {{- /* Escape markup and comment delimiters so notes remain comments. */ -}}
-    {{- $note := replace (htmlEscape .) "--" "&#45;&#45;" -}}
+    {{- $note := replace (htmlEscape $text) "--" "&#45;&#45;" -}}
     {{- printf "<!-- ai_agent_note:\n%s\n-->" $note | safeHTML -}}
   {{- end -}}
 {{- end -}}

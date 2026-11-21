@@ -3,18 +3,18 @@ exception: true
 draft: false
 weight: 11
 title: "Mechanisms of Review Failure"
-seo_title: "Mechanisms of Review Failure — Sealed Records, Stigma, and Oversight Closure"
+seo_title: "Mechanisms of Review Failure and Sealed Records"
 subtitle: "A mechanism library for sealed records, stigma, routing, and oversight closure"
-description: "A cautious mechanism library for evaluating review failures after primary records are assembled, with attention to sealed records, complaint routing, written dispositions, and oversight closure."
+description: "A framework for examining how sealed records, complaint routing, and written dispositions affect whether oversight bodies can review a complaint."
 date: 2026-02-24
-lastmod: "2026-10-10"
+lastmod: "2026-11-21"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 24, 2026"
-modified_display: "October 10, 2026"
+modified_display: "November 21, 2026"
 
 # SEO & Indexing
 homepage_exclude: true
@@ -46,9 +46,9 @@ og_image_alt: "Illustration of review files, sealed records, and routing paths r
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-24T00:00:00Z"
-article_modified_time: "2026-10-10T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Review Failure"
@@ -113,14 +113,14 @@ structured_data_graph:
         "@id": "https://gtcode.com/hawaii-courts/mechanisms-of-review-failure/"
       headline: "Mechanisms of Review Failure"
       alternativeHeadline: "A mechanism library for sealed records, stigma, and oversight closure"
-      description: "A cautious mechanism library for evaluating review failures after primary records are assembled."
+      description: "A framework for examining how sealed records, complaint routing, and written dispositions affect whether oversight bodies can review a complaint."
       image: "https://gtcode.com/img/ou-investigations-index-og-1200x630.jpg"
       datePublished: "2026-02-24T00:00:00Z"
-      dateModified: "2026-10-10T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"

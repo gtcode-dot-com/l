@@ -1,0 +1,8 @@
+{{- $tone := .Get "tone" | default "documented" -}}
+{{- $label := .Get "label" | default (cond (eq $tone "witnessed") "Witnessed" (cond (eq $tone "sealed") "Sealed records" "Documented")) -}}
+<aside class="ou-evidence-callout ou-evidence-tone--{{ $tone }}" aria-label="{{ $label }}">
+  <p class="ou-evidence-callout-label">{{ $label }}</p>
+  <div class="ou-evidence-callout-body">
+    {{ .Inner | markdownify }}
+  </div>
+</aside>

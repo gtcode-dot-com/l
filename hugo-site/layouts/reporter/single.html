@@ -1,0 +1,24 @@
+{{ define "main" }}
+  {{- $profile := partial "exception/resolve-active-page.html" . -}}
+  <article class="ou-article">
+    <header class="ou-article-header">
+      <h1 class="ou-article-title">{{ $profile.Title }}</h1>
+    </header>
+    {{ with $profile.Params.hero_image }}
+    <figure class="ou-article-hero">
+      {{ partial "media/responsive-image.html" (dict
+        "page" $profile
+        "src" .
+        "alt" $profile.Params.og_image_alt
+        "width" $profile.Params.hero_image_width
+        "height" $profile.Params.hero_image_height
+        "slot" "investigation_article_hero"
+      ) }}
+      <figcaption class="ou-article-hero-caption">The Koʻolau Range at dusk.</figcaption>
+    </figure>
+    {{ end }}
+    <div class="ou-article-content">
+      {{ $profile.Content }}
+    </div>
+  </article>
+{{ end }}

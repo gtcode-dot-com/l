@@ -3,17 +3,17 @@ exception: true
 title: "Cartography for Guppies"
 slug: cartography-for-guppies
 date: 2026-02-05
-lastmod: "2026-10-10"
+lastmod: "2026-11-21"
 author: Ekewaka Lono
 draft: false
 type: "investigation"
 portfolio_key: "disclosures"
 portfolio_label: "Disclosures"
 portfolio_index: "/disclosures/"
-seo_title: "Cartography for Guppies — A Publisher's Note from Oahu Underground"
+seo_title: "Cartography for Guppies: A Publisher’s Note"
 subtitle: "A Publisher's Note"
 published_display: "February 5, 2026"
-modified_display: "October 10, 2026"
+modified_display: "November 21, 2026"
 eyebrow: "Publisher's Note"
 card_summary: "How to read Oahu Underground: public records first, process failures second, and clear boundaries between fact, firsthand account, context, and inference."
 description: "Publisher's note from Ekewaka Lono on Oʻahu Underground's evidence method, public archive, and accountability work."
@@ -43,9 +43,9 @@ og_image_alt: "Illustration of a small fish navigating dark waters overlaid with
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-05T00:00:00Z"
-article_modified_time: "2026-10-10T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Disclosures"
 article_tags:
   - "Oahu Underground"
@@ -94,11 +94,11 @@ structured_data_graph:
       description: "Publisher's note introducing Oʻahu Underground and its methodology of mapping institutional power through public records."
       image: "https://gtcode.com/img/ou-cartography-for-guppies-og-1200x630.jpg"
       datePublished: "2026-02-05T00:00:00Z"
-      dateModified: "2026-10-10T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -149,7 +149,7 @@ The 2017 prosecution ended in a hung jury, no retrial, and later expungement. Pu
 
 Publication makes the account inspectable. Truth remains an evidence question, and public review does not necessarily produce a personal remedy.
 
-## What the Archive Is Supposed to Accomplish
+## What This Archive Exists to Do {#what-the-archive-is-supposed-to-accomplish}
 
 Publication has public and archival uses even when no institution acts immediately.
 

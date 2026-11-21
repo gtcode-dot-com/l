@@ -41,7 +41,7 @@ og_image_alt: "Illustration of interlocking institutional gears turning without 
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2025-08-13T00:00:00Z"
 article_modified_time: "2026-10-09T00:00:00-10:00"
 article_section: "Hawaii Courts"
@@ -85,7 +85,7 @@ structured_data_graph:
   author:
     "@type": "Person"
     name: "Ekewaka Lono"
-    url: "https://gtcode.com/#ekewaka-lono"
+    url: "https://gtcode.com/about/"
   publisher:
     "@type": "Organization"
     name: "Oahu Underground"

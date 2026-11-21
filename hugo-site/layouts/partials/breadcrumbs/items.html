@@ -1,0 +1,17 @@
+{{- $items := slice -}}
+{{- if not .IsHome -}}
+  {{- $items = $items | append (dict "name" "Home" "href" "/" "url" .Site.BaseURL) -}}
+  {{- range .Ancestors.Reverse -}}
+    {{- if and (not .IsHome) (not (partial "exception/is-hidden.html" .)) -}}
+      {{- $name := cond (eq .Kind "taxonomy") "Tags" (.Params.breadcrumb_label | default .LinkTitle) -}}
+      {{- $items = $items | append (dict "name" $name "href" .RelPermalink "url" .Permalink) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $active := partial "exception/resolve-active-page.html" . -}}
+  {{- $name := $active.Params.breadcrumb_label | default $active.LinkTitle | default $active.Title -}}
+  {{- if and (eq .Kind "taxonomy") (not (partial "exception/is-hidden.html" .)) -}}
+    {{- $name = "Tags" -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "name" $name "current" true) -}}
+{{- end -}}
+{{- return $items -}}

@@ -3,18 +3,18 @@ exception: true
 draft: false
 weight: 2
 title: "Reporter's Disclosures: Prior Law Enforcement Contact and Civic Overlap"
-seo_title: "Reporter's Disclosures: Prior Law Enforcement Contact and Civic Overlap"
-subtitle: "Prior law-enforcement contact, prosecution history, and the background to Lono’s reporting"
-description: "Ekewaka Lono’s account of prior law-enforcement contact, prosecution, threats, and later reporting, with sources and records needed for review."
+seo_title: "Prior Law Enforcement Contact and Civic Overlap"
+subtitle: "My law-enforcement contacts, prosecution, and the events behind my reporting"
+description: "My firsthand account of law-enforcement contacts, prosecution, and threats, with links to sources and the records that could answer what remains open."
 date: 2026-05-13
-lastmod: "2026-10-10"
+lastmod: "2026-11-21"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "disclosures"
 portfolio_label: "Disclosures"
 portfolio_index: "/disclosures/"
 published_display: "May 13, 2026"
-modified_display: "October 10, 2026"
+modified_display: "November 21, 2026"
 homepage_exclude: true
 
 # SEO & Indexing
@@ -35,11 +35,11 @@ meta_keywords:
 
 # Card Display
 eyebrow: "Reporter Disclosures"
-card_summary: "Lono’s prior law-enforcement contact, prosecution history, threats, and the background to his later reporting."
+card_summary: "My law-enforcement contacts, the prosecution I faced, and the threats and police responses that led to my later reporting."
 
 # Open Graph
 og_title: "Reporter's Disclosures: Prior Law Enforcement Contact and Civic Overlap"
-og_description: "The background to Lono’s reporting, distinguishing his firsthand account, public documents, sealed evidence, and interpretations."
+og_description: "The events behind my reporting, with what I saw and heard, what public records establish, and what the sealed file could answer."
 og_image: "/img/ou-investigations-index-og-1200x630.jpg"
 og_image_width: 1200
 og_image_height: 630
@@ -47,9 +47,9 @@ og_image_alt: "Oahu Underground investigations index image representing public-r
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-05-13T00:00:00Z"
-article_modified_time: "2026-10-10T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Disclosures"
 article_tags:
   - "Reporter Disclosures"
@@ -61,7 +61,7 @@ article_tags:
 # Twitter Card
 twitter_card: "summary"
 twitter_title: "Reporter's Disclosures: Prior Law Enforcement Contact and Civic Overlap"
-twitter_description: "Lono’s prior law-enforcement contact and the events behind the Oahu Underground investigations."
+twitter_description: "My law-enforcement contacts and the events behind the Oahu Underground investigations."
 twitter_image: "/img/ou-investigations-index-og-1200x630.jpg"
 twitter_image_alt: "Oahu Underground investigations index image representing public-record files and evidence-boundary review"
 
@@ -93,15 +93,15 @@ structured_data_graph:
         "@id": "https://gtcode.com/disclosures/prior-law-enforcement-contact/"
       image: "https://gtcode.com/img/ou-investigations-index-og-1200x630.jpg"
       headline: "Reporter's Disclosures: Prior Law Enforcement Contact and Civic Overlap"
-      alternativeHeadline: "Prior law-enforcement contact, prosecution history, and the background to Lono’s reporting"
-      description: "Ekewaka Lono’s account of prior law-enforcement contact, prosecution, threats, and later reporting, with sources and records needed for review."
+      alternativeHeadline: "My law-enforcement contacts, prosecution, and the events behind my reporting"
+      description: "My firsthand account of law-enforcement contacts, prosecution, and threats, with links to sources and the records that could answer what remains open."
       url: "https://gtcode.com/disclosures/prior-law-enforcement-contact/"
       datePublished: "2026-05-13T00:00:00Z"
-      dateModified: "2026-10-10T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -157,7 +157,7 @@ Shortly before trial, a man who described himself as an associate of a public fi
 
 Audrey L.E. Stanley[^1] was my assigned public defender before her September 23, 2024 appointment as a per diem Family Court judge. I told her about the Hartmann episode and its connection to my defense investigation. She interrupted and dismissed my report without explaining reporting or protective options.
 
-She later relayed a tentative concept under which leaving Hawaiʻi might resolve the prosecution. She made clear that it came from the prosecution, not from her. I received no clear written terms and could not identify the specific originator or determine whether this was an offer, informal message, dismissal condition, or something else. The Hartmanns’ separate departure suggestion and the concept she relayed both pressed me toward leaving. I observed no coordination.
+She later relayed a proposal that leaving Hawaiʻi might resolve the prosecution. She made clear that it came from the prosecution, not from her. I received no clear written terms and could not identify the specific originator or determine whether this was an offer, informal message, dismissal condition, or something else. The Hartmanns’ separate departure suggestion and the concept she relayed both pressed me toward leaving. I observed no coordination.
 
 [The Threat Report](/hawaii-courts/the-threat-report/) examines her handling and the records needed to identify the person within the prosecution who originated the concept, its form and any terms, and her advice.
 
@@ -177,7 +177,7 @@ The later events below shaped my reporting choices. Their sources are identified
 
 **Spring 2021 FBI contact:** I submitted an online FBI report and later met with the FBI in Mokuleia about earlier threats, what I described at the time as witness-tampering concerns, and law-enforcement integrity. Federal-intake records could establish what was reported and how it was handled.
 
-**HPD officer change:** I recall that an HPD officer was later “cycled out” or replaced. Assignment records could establish what changed and why.
+**HPD officer change:** An HPD officer was later “cycled out” or replaced. Assignment records can establish what changed and why.
 
 <span id="malama-market-citations"></span>
 
@@ -242,8 +242,8 @@ The table brings together the events, their sources, and the records needed to e
 | Spring 2021 | FBI online report and later in-person FBI contact in Mokuleia regarding earlier threats I had reported, what I described as witness-tampering concerns, and law-enforcement integrity context; an HPD officer was later "cycled out" or replaced; just after the FBI contact, an officer in one HPD cruiser repeatedly pinned parking tickets on my truck at Malama Market in Haleʻiwa, and another HPD cruiser accelerated up to me in the parking lot; I experienced the repeated ticketing and the other cruiser’s approach as intimidation | Firsthand account plus federal/HPD record-locator question | FBI contact records, intake or agent notes, correspondence, case or referral records, HPD CAD/dispatch logs, event numbers, unit IDs, officer assignment records, citation records, bodycam, or in-car video if obtained | What was reported, what federal intake occurred, what "cycled out" meant operationally, what explains the repeated ticketing and the other cruiser’s approach just after the FBI contact, whether those incidents were routine or connected, and whether any later actor knew of the contact | FBI records, FOIA/Privacy Act responses, HPD CAD/dispatch logs, shift or assignment records, event and citation records, bodycam or in-car video, contemporaneous notes, witness records |
 | 2021-2022 | Stonefish Grill drug-distribution reports; Starbucks physical assault; vehicle intimidation and vehicle-threat incidents at Malama Marketplace, Breakers/North Shore Marketplace, and Waialua Beach Road; September 12, 2022 PaaLaa Road report in which the same witness accelerated from behind, crossed the double yellow line toward me, narrowly missed me, returned to the travel lane, and raced off; July 24, 2022 cease-and-desist email; September 16, 2022 TRO submission; September 19-22, 2022 harassment and the alleged deceptive reversal of service status: Shatoo told me service had occurred; Brandt later represented otherwise; HPD safety advice to avoid PaaLaa Road; HPD investigated the Starbucks assault and referred it to prosecutors; no prosecution of the defendant resulted from my reports | Firsthand account plus HPD report existence where available | HPD reports including 22-353421 and 22-365099 if produced, TRO-service records, emails, photos, dispatch/CAD records, bodycam, in-car video, and any surveillance video if preserved | Completeness of investigation, reasons for the charging outcomes, TRO-service handling, whether encounters were routine/coincidental or threatening, and what records show about intake and closure | HPD records, TRO-service records, dispatch/CAD logs, 911 audio, bodycam, in-car video, surveillance video, witness interviews, emails, photos, report files, closure notes |
 | Shortly before the December 2, 2022 hearing | "Federal buddy" statement | Firsthand account | Witnesses or contemporaneous notes if obtained | What the statement meant and whether an actual relationship existed | Witness interviews, communications records, contemporaneous notes |
-| Undated; recalled as after September 12, 2022 | An HPD detective said, in substance, that I had been paid roughly $200 under the table and would not pay tax on it; the man I reported had never paid me | Firsthand recollection; earlier-case influence is inference | No independent call record identified; contact notes or logs if obtained | Date, detective, report assignment, who said I had been paid, any earlier-case access or prejudice, and effect on handling | Report 22-353421 as a starting locator, linked reports, investigator contact and assignment notes, debt correspondence, supervisory reviews, any retained phone or database-query logs, expungement certificate and court orders |
-| Before the December 2022 hearing; precise date not identified | An HPD desk sergeant first acknowledged something in my report, then suggested possible contrary information; no actual contrary report or witness was identified in the exchange | Firsthand recollection; acknowledgment of potentially criminal conduct is my understanding | Police intake or supervisor records and any retained recording if obtained | Whether the suggestion referred to an actual account, what it contradicted, and what displaced the initially acknowledged concern | Report 22-353421 and supplements, CAD/RMS history, supervisor notes, witness statements, station recording or bodycam if retained |
+| Undated; recalled as after September 12, 2022 | An HPD detective said, in substance, that I had been paid roughly $200 under the table and would not pay tax on it; the man I reported had never paid me | Firsthand account of what I heard; earlier-case influence is inference | No independent call record identified; contact notes or logs if obtained | Date, detective, report assignment, who said I had been paid, any earlier-case access or prejudice, and effect on handling | Report 22-353421 as a starting locator, linked reports, investigator contact and assignment notes, debt correspondence, supervisory reviews, any retained phone or database-query logs, expungement certificate and court orders |
+| Before the December 2022 hearing; precise date not identified | An HPD desk sergeant first acknowledged something in my report, then suggested possible contrary information; no actual contrary report or witness was identified in the exchange | Firsthand account of what I heard; acknowledgment of potentially criminal conduct is my understanding | Police intake or supervisor records and any retained recording if obtained | Whether the suggestion referred to an actual account, what it contradicted, and what displaced the initially acknowledged concern | Report 22-353421 and supplements, CAD/RMS history, supervisor notes, witness statements, station recording or bodycam if retained |
 | December 2, 2022 | The [wider hearing account](/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) covers my interrupted harassment evidence; [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) holds the separate courtroom sequence | Firsthand account plus sealed-record-dependent evidence | Complete audio can test presentation and interruptions; court file can show submissions, exhibits, and findings | Treatment of my evidence of stalking, assault, and vehicle attacks; visual signal, line of sight, and participant understanding | Complete audio, petition, declarations, exhibit history, rulings, findings, and eyewitness review |
 | After 2022 | Brandt prevented another officer from receiving my earlier Hartmann-threat report; separate from the September 20, 2022 response | Firsthand account | Police intake and assignment records if obtained | What was reported, who was present, what Brandt did, and what records were created or omitted | CAD/dispatch, officer assignments, intake records, officer notes, retained bodycam, supervisor and complaint records |
 | After 2022, immediately after Brandt blocked intake of the Hartmann death-threat report | An HPD officer said that an unnamed public figure’s circle was allowed to make murder threats | Firsthand account | Any logs, bodycam, witnesses, or contemporaneous notes if obtained | What the officer said and what response followed | Witness interviews, bodycam, dispatch records, report-intake records, internal-affairs files |

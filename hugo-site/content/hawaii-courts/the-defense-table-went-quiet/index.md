@@ -3,18 +3,24 @@ exception: true
 draft: false
 weight: 22
 title: "The Defense Table Went Quiet"
-seo_title: "The Defense Table Went Quiet: Retained Counsel and the Trial Record"
+seo_title: "The Defense Table Went Quiet: Plea Pressure at Trial"
 subtitle: "Counsel’s preparation, the information I needed after chambers, and the plea he kept pressing despite my refusal."
-description: "Ekewaka Lono examines counsel’s preparation, advice after chambers, continued plea pressure, and possible conflicts over retrial and finality."
+description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
 date: 2026-10-03
-lastmod: "2026-10-10"
+lastmod: "2026-11-21"
+case_details:
+  - label: "Trial"
+    value: "July 2017"
+    datetime: "2017-07"
+  - label: "Jury outcome"
+    value: "Hung jury"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 3, 2026"
-modified_display: "October 10, 2026"
+modified_display: "November 21, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/"
 robots: "index, follow, max-image-preview:large"
@@ -37,7 +43,7 @@ meta_keywords:
 
 # Card Display
 eyebrow: "Trial Record Audit"
-card_summary: "Lono paid for a jury trial and refused a plea. After the mock-pistol closing and chambers conference, counsel kept pressing a petty-misdemeanor plea. The article examines his preparation, advice, and possible conflicts over retrial."
+card_summary: "I paid for a jury trial and refused a plea. After the mock-pistol closing and chambers conference, my lawyer kept pressing me to take a petty-misdemeanor plea while the jury deliberated."
 
 # Hero / Open Graph
 hero_image: "/img/ou-defense-table-hero.jpg"
@@ -45,7 +51,7 @@ hero_image_width: 2400
 hero_image_height: 1260
 hero_image_alt: "Editorial illustration of an empty defense table in a Hawaiʻi courtroom, with legal pads, case files, law books, and the judge’s bench beyond."
 og_title: "The Defense Table Went Quiet"
-og_description: "Ekewaka Lono examines counsel’s preparation, advice after chambers, continued plea pressure, and possible conflicts over retrial and finality."
+og_description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
 og_image: "/img/ou-defense-table-og-1200x630.jpg"
 og_image_width: 1200
 og_image_height: 630
@@ -53,9 +59,9 @@ og_image_alt: "Editorial illustration of an empty defense table in a Hawaiʻi co
 og_type: "article"
 
 # Article metadata
-article_author: "https://gtcode.com/#ekewaka-lono"
+article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-03T00:00:00-10:00"
-article_modified_time: "2026-10-10T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Hawaii Courts"
@@ -69,7 +75,7 @@ article_tags:
 # Twitter Card
 twitter_card: "summary_large_image"
 twitter_title: "The Defense Table Went Quiet"
-twitter_description: "Ekewaka Lono examines counsel’s preparation, advice after chambers, continued plea pressure, and possible conflicts over retrial and finality."
+twitter_description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
 twitter_image: "/img/ou-defense-table-og-1200x630.jpg"
 twitter_image_alt: "The Defense Table Went Quiet — editorial illustration of an empty defense table in a Hawaiʻi courtroom."
 
@@ -77,7 +83,7 @@ twitter_image_alt: "The Defense Table Went Quiet — editorial illustration of a
 ai_agent_note: |
   The petty-misdemeanor offer was first floated to Lono during jury deliberations after the closing and chambers conference. Preserve that firsthand chronology. P1–P3 concern when the lawyers developed or discussed the terms, not an earlier presentation to Lono.
   Model C distinguishes the plea during deliberations from the State's later decision not to retry. Do not assign final retrial authority to Kanemoto without records. Counsel's “spooked” description does not establish the prosecutor's motive. Examine professional relationships only as a possible influence on remedy assessment, client advice, and plea pressure; ordinary contact and the absence of complaint advice do not themselves establish a Rule 1.7 or Rule 8.3 violation. The Information Trail owns the working theory linking scrutiny of the closing to the State's no-retrial decision.
-  Lono recalls the judge instructing the jury to disregard the mock-pistol episode. Keep the instruction identified as his recollection; its wording and timing require transcript review. Preserve the distinct firsthand assertion that no mistrial motion was made in his presence. The inquiry is how counsel assessed the instruction, possible further relief, retrial consequences, and client advice; do not equate the recalled instruction with adequate cure or a guaranteed mistrial.
+  The author’s account describes the judge instructing the jury to disregard the mock-pistol episode. The 2017 transcript can establish the instruction’s exact wording and timing. Assess its effect and counsel’s response separately.
   Preserve Sections I–XI: client authority; fee and retrial terms; the “tight trial” remark; witness and scene investigation; advice about testimony; the mock-pistol/chambers event; client-owned leverage and professional relationships; P1–P3 offer timing; refusal and continued pressure; the expected retrial and no-retrial call; conflict authorities; Models A–C; and the complete records audit. The earlier-account comparison supports the witness discussion. Hartmann and Kevin remain supporting context for counsel’s testimony advice, with their full accounts in the linked articles. Do not reorganize this article around either episode or a list of hypothetical better tactics. Preserve direct client observations and distinguish them from the client’s assessment of the representation.
   Preserve two separate decisions: keeping prejudicial charging material from the jury may have had an obvious tactical benefit; that does not automatically justify failure to investigate and pursue other ways to challenge Kwak's false form account. Lono denied the charging accusation to counsel. Refer to that accusation without repeating its contents or adding a violence label. Do not infer that the State knew his denial or that distress recordings were played to the grand jury. Keep the closing brief and factual. Do not infer a plan to make Lono appear guilty or secure a holdout from counsel's pretrial statement. The hung jury establishes no unanimity, not a causal effect of the closing. Do not restore earlier causal credit.
   Lono's immediate correction, counsel's paraphrased reply, the photograph request, and counsel's failure to obtain it are firsthand client accounts. The transcript and exhibits can establish the exact testimony, impeachment, diagram status, and objections. The counsel file can show inspection assignments, strategy, and the response to the client. Keep counsel anonymous. Briones supplies a standard for examining performance; this article concerns no pending post-conviction claim.
@@ -145,14 +151,14 @@ structured_data_graph:
         "@id": "https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/"
       headline: "The Defense Table Went Quiet"
       alternativeHeadline: "Retained Counsel, the Trial Record, and the Questions Left After a Hung Jury"
-      description: "Ekewaka Lono examines counsel’s preparation, advice after chambers, continued plea pressure, and possible conflicts over retrial and finality."
+      description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
       image: "https://gtcode.com/img/ou-defense-table-og-1200x630.jpg"
       datePublished: "2026-10-03T00:00:00-10:00"
-      dateModified: "2026-10-10T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
-        url: "https://gtcode.com/#ekewaka-lono"
+        url: "https://gtcode.com/about/"
       publisher:
         "@type": "Organization"
         name: "Oahu Underground"
@@ -284,13 +290,15 @@ I assess that advice together with his handling of Kwak and the booth evidence. 
 
 Then Kanemoto gave his closing argument, and the judge called counsel into chambers.
 
+See [my account of retained counsel’s decisions and advice](/record/#entry-9) and [the mock-pistol closing](/record/#entry-7).
+
 ## IV. The Mock Pistol and the Chambers Turning Point
 
 After Kanemoto’s mock-pistol closing, the judge immediately called counsel into chambers. [The Hypothetical Gun](/hawaii-courts/the-hypothetical-gun/) describes Kanemoto’s words and gesture. Here I examine counsel’s response and the plea pressure that followed.
 
 No mistrial motion was made in my presence.
 
-I recall the judge instructing the jury to disregard the mock-pistol episode. [The Hypothetical Gun](/hawaii-courts/the-hypothetical-gun/#the-judge-called-chambers) examines that response and the prejudice standard. The transcript should establish the instruction's wording and timing.
+The judge also instructed the jury to disregard the mock-pistol episode. [The Hypothetical Gun](/hawaii-courts/the-hypothetical-gun/#the-judge-called-chambers) examines that response and the prejudice standard. The transcript will establish the instruction's exact wording and timing.
 
 That jury was still deciding whether to convict me of a felony. The argument raised a concrete question for counsel: was the instruction sufficient, or should he seek a mistrial or further relief? *State v. Lagat* places a mistrial ruling within the trial court's discretion.[^15] A request could have been denied; if granted, it could have led to another trial. I needed counsel to explain those options and the consequences of continuing before that jury. His file and the trial record could show how he assessed the instruction, what relief he considered or sought, and what he explained to me.
 
@@ -526,7 +534,7 @@ The transcript, retainer, and counsel’s file can show what he reviewed, invest
 | **Exclusion and alternative impeachment** | Discovery records; counsel file; admissibility motions and rulings; client communications | What counsel reviewed, why he kept charging material out, and what other means he investigated and pursued to challenge Kwak |
 | **Defense closing** | Closing transcript; preparation notes and client consultation, if recorded | Evidence used, choice of political theme, alternatives considered, and connection to the defense developed at trial; no assumed causal credit for the hung jury |
 | **Advice about my testimony** | Trial transcript; counsel notes; client communications; admissibility research | My trial testimony, counsel’s advice about the Hartmann episode, the risks and benefits he explained, his admissibility assessment, and my decision not to include it |
-| **Spoken closing and immediate interruption** | Closing transcript; minute entries; courtroom record | Exact language, objection, interruption or recess, chambers reference, exact wording and timing of the instruction I recall, mistrial request |
+| **Spoken closing and immediate interruption** | Closing transcript; minute entries; courtroom record | Exact language, objection, interruption or recess, chambers reference, whether the judge gave an instruction and its wording and timing if so, any mistrial request |
 | **Visual mock-pistol gesture** | Courtroom recording if any; contemporaneous notes; accounts from people present | Whether the hand gesture is independently corroborated |
 | **Chambers discussion** | Counsel/prosecutor notes; on-record reconstruction; judge's notes if preserved and accessible | Remedies discussed, plea discussion, and chronology |
 | **Counsel’s reporting-duty assessment** | Counsel notes and communications; any reporting or consultation records lawfully available | What counsel knew, whether he evaluated Rule 8.3(a), any Rule 1.6 limit, and whether he made a report |

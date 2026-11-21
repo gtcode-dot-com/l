@@ -23,7 +23,7 @@
 
       <div class="article-meta">
         {{ with $active.Params.author }}
-          <span>By {{ . }}</span>
+          <span>By {{ partial "author/byline.html" $active }}</span>
           {{ if or (not $active.Date.IsZero) $active.Params.source_url $active.Params.feed }}<span>&bull;</span>{{ end }}
         {{ end }}
         {{ if not $active.Date.IsZero }}
