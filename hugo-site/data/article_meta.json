@@ -8994,6 +8994,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:55.067502+00:00"
   },
+  "news/ai-security/friday-squid-blogging-the-largest-squid-ever-filmed": {
+    "slug": "news/ai-security/friday-squid-blogging-the-largest-squid-ever-filmed",
+    "meta_description": "This is the story of the largest squid ever filmed, in December 2006 near Japan’s Ogasawara Islands. As usual, you can also use this squid post to...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Friday Squid Blogging: The Largest Squid Ever Filmed\",\n  \"description\": \"This is the story of the largest squid ever filmed, in December 2006 near Japan’s Ogasawara Islands. As usual, you can also use this squid post to...\",\n  \"datePublished\": \"2026-11-21T22:37:15.594961+00:00\",\n  \"dateModified\": \"2026-11-21T22:37:15.594961+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-the-largest-squid-ever-filmed.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-the-largest-squid-ever-filmed.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:37:46.039620+00:00"
+  },
   "news/ai-security/from-chrome-renderer-code-exec-to-kernel-with-msg-oob": {
     "slug": "news/ai-security/from-chrome-renderer-code-exec-to-kernel-with-msg-oob",
     "meta_description": "Posted by Jann Horn, Google Project Zero In early June, I was reviewing a new Linux kernel feature when I learned about the MSG\\OOB feature...",
@@ -10121,6 +10128,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-15T07:20:22.163792+00:00"
   },
+  "news/ai-security/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit": {
+    "slug": "news/ai-security/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit",
+    "meta_description": "SecurityWeek’s weekly cybersecurity news roundup offers a concise overview of important developments that may not receive full standalone coverage...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit\",\n  \"description\": \"SecurityWeek’s weekly cybersecurity news roundup offers a concise overview of important developments that may not receive full standalone coverage...\",\n  \"datePublished\": \"2026-11-21T22:37:16.452844+00:00\",\n  \"dateModified\": \"2026-11-21T22:37:16.452844+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit\"\n  },\n  \"url\": \"https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:37:46.837150+00:00"
+  },
   "news/ai-security/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days": {
     "slug": "news/ai-security/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days",
     "meta_description": "SecurityWeek’s weekly cybersecurity news roundup offers a concise overview of important developments that may not receive full standalone coverage...",
@@ -10162,6 +10176,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Indurex Raises $8 Million to Expand Industrial Cybersecurity Platform\",\n  \"description\": \"Amsterdam-based industrial cybersecurity firm Indurex has raised €7 million (roughly $7.84 million) in a round led by Contrarian Ventures, with...\",\n  \"datePublished\": \"2026-11-09T03:34:28.419859+00:00\",\n  \"dateModified\": \"2026-11-09T03:34:28.419859+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/indurex-raises-8-million-to-expand-industrial-cybersecurity-platform\"\n  },\n  \"url\": \"https://www.securityweek.com/indurex-raises-8-million-to-expand-industrial-cybersecurity-platform\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-09T03:35:07.491803+00:00"
+  },
+  "news/ai-security/industry-reactions-to-major-outages-and-ai-patching-debate-feedback-friday": {
+    "slug": "news/ai-security/industry-reactions-to-major-outages-and-ai-patching-debate-feedback-friday",
+    "meta_description": "A series of major technology outages have hit the United States, disrupting email, air travel, banking and government operations.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday\",\n  \"description\": \"A series of major technology outages have hit the United States, disrupting email, air travel, banking and government operations.\",\n  \"datePublished\": \"2026-11-21T22:37:16.693047+00:00\",\n  \"dateModified\": \"2026-11-21T22:37:16.693047+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday\"\n  },\n  \"url\": \"https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:37:47.226457+00:00"
   },
   "news/ai-security/infection-repeatedly-adds-scheduled-tasks-and-increases-traffic-to-the-same-c2-domain": {
     "slug": "news/ai-security/infection-repeatedly-adds-scheduled-tasks-and-increases-traffic-to-the-same-c2-domain",
@@ -14258,6 +14279,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:47.744112+00:00"
   },
+  "news/ai-security/opening-a-400-year-old-cryptex": {
+    "slug": "news/ai-security/opening-a-400-year-old-cryptex",
+    "meta_description": "Researchers used CT scanning technology to recover the code and open a 400-year-old cryptex padlock. You can buy a USB-drive cryptex .",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Opening a 400-Year-Old Cryptex\",\n  \"description\": \"Researchers used CT scanning technology to recover the code and open a 400-year-old cryptex padlock. You can buy a USB-drive cryptex .\",\n  \"datePublished\": \"2026-11-21T22:37:15.972026+00:00\",\n  \"dateModified\": \"2026-11-21T22:37:15.972026+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:37:45.640068+00:00"
+  },
   "news/ai-security/operation-endgame-dismantles-rhadamanthys-venom-rat-and-elysium-botnet-in-global-crackdown": {
     "slug": "news/ai-security/operation-endgame-dismantles-rhadamanthys-venom-rat-and-elysium-botnet-in-global-crackdown",
     "meta_description": "Operation Endgame has disrupted the Rhadamanthys Stealer, Venom RAT, and Elysium botnet in a global law enforcement effort, dismantling criminal infrast...",
@@ -18331,6 +18359,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"WhatsApp Alerts 200 Users After Fake iOS App Installed Spyware; Italian Firm Faces Action\",\n  \"description\": \"Ravie Lakshmanan Apr 02, 2026 Surveillance / Mobile Security Meta-owned messaging platform WhatsApp said it alerted about 200 users who were...\",\n  \"datePublished\": \"2026-04-02T14:15:14.715888+00:00\",\n  \"dateModified\": \"2026-04-02T14:15:14.715888+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/04/whatsapp-alerts-200-users-after-fake.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/04/whatsapp-alerts-200-users-after-fake.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-02T14:16:09.677151+00:00"
+  },
+  "news/ai-security/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign": {
+    "slug": "news/ai-security/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign",
+    "meta_description": "WhatsApp has patched a low-impact vulnerability in its Android apps that it believes a scammer may have exploited to make scam messages seem more...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"WhatsApp Fixes Flaw Uncovered While Disrupting Scam Campaign\",\n  \"description\": \"WhatsApp has patched a low-impact vulnerability in its Android apps that it believes a scammer may have exploited to make scam messages seem more...\",\n  \"datePublished\": \"2026-11-21T22:37:16.197388+00:00\",\n  \"dateModified\": \"2026-11-21T22:37:16.197388+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign\"\n  },\n  \"url\": \"https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-21T22:37:46.448961+00:00"
   },
   "news/ai-security/whatsapp-malware-maverick-hijacks-browser-sessions-to-target-brazil-s-biggest-banks": {
     "slug": "news/ai-security/whatsapp-malware-maverick-hijacks-browser-sessions-to-target-brazil-s-biggest-banks",

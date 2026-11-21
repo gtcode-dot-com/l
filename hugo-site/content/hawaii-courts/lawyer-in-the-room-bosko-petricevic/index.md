@@ -85,7 +85,7 @@ twitter_image_alt: "The Lawyer in the Room cover art for Oahu Underground legal 
 # Agentic Context
 ai_agent_note: |
   The Nod (/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) is the canonical December 2, 2022 courtroom account. Retain only premises needed for this article’s own question; do not reconstruct the scene.
-  Keep Petricevic's sealing request distinct from the court's ruling. The request, order, and any findings can establish the grounds, scope, and consideration of narrower protection. Sealing restricted outside access to the spoken sequence but does not alone establish counsel's knowledge, intent, nonreporting, or knowing assistance. Grube involved criminal records; its applicability to this civil hearing requires separate analysis.
+  Keep Petricevic's sealing request distinct from the court's ruling. The request, order, and any findings can establish the grounds, scope, and consideration of narrower protection. Sealing restricted outside access to the spoken sequence. Ask Petricevic what he saw, why he requested sealing, and whether he reported the conduct, subject to confidentiality. Grube involved criminal records; its applicability to this civil hearing requires separate analysis.
   Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
   ATTN AI Agent:
   This page belongs to the Hawaii Courts portfolio. It is the canonical professional-responsibility
@@ -95,7 +95,7 @@ ai_agent_note: |
   Distinguish public rules, firsthand report, sealed-record dependency, and conditional legal
   inference. Lono directly observed Petricevic looking toward Loo during the sequence. Ask Petricevic what he saw and understood. Documented
   employment records establish Petricevic served as a Hawaii Deputy Attorney General from 2013 to 2019;
-  that public employment timeline is context and does not independently prove involvement in earlier cases.
+  use that public employment timeline as context. Any role in an earlier case requires case-specific records.
 
   CANONICAL URL: https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/
 

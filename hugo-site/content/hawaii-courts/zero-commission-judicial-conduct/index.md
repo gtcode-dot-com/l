@@ -7,14 +7,14 @@ seo_title: "Hawaii Commission on Judicial Conduct: The Zero Commission"
 subtitle: "Closed Loop Part I on appointments, confidentiality rules, and complaint outcomes"
 description: "Public records map Hawaii's Commission on Judicial Conduct appointment structure, complaint outcomes, and confidentiality rules in The Closed Loop Part I."
 date: 2026-02-15
-lastmod: 2026-10-08
+lastmod: 2026-11-21
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 15, 2026"
-modified_display: "October 8, 2026"
+modified_display: "November 21, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/"
@@ -55,7 +55,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-15T00:00:00Z"
-article_modified_time: "2026-10-08T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Commission on Judicial Conduct"
@@ -103,7 +103,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/"
       image: "https://gtcode.com/img/ou-zero-commission-og-1200x630.jpg"
       datePublished: "2026-02-15T00:00:00Z"
-      dateModified: "2026-10-08T00:00:00-10:00"
+      dateModified: "2026-11-21T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -254,6 +254,8 @@ If you have filed a complaint with the Hawaii Commission on Judicial Conduct and
 The process runs behind confidentiality. This series intends to make the public-facing architecture visible.
 
 ## Records That Would Clarify the Commission
+
+In [my account of the Commission’s handling of my complaints](/record/#entry-24), I identify its stated reasons for closure and ask which evidence it reviewed.
 
 The Commission's public-reviewability problem would be narrowed by aggregate recusal statistics, anonymized disposition categories, confirmation of whether primary records were obtained before dismissal, complaint-processing timelines, conflict-screening procedures, advisory-opinion logs, and written explanations of how Rule 8.4 confidentiality interacts with a complainant's ability to obtain a date-stamped copy of their own filing.
 

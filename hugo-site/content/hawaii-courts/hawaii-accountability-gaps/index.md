@@ -6,7 +6,7 @@ title: "Hawaii Accountability Gaps: Case File Guide"
 subtitle: "A guide to the event accounts and the records needed to review them"
 description: "A short guide to the primary event accounts, counsel questions, police records, and judicial-oversight files in the Hawaii Courts archive."
 date: 2025-08-13
-lastmod: "2026-10-09"
+lastmod: "2026-11-21"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
@@ -15,7 +15,7 @@ portfolio_index: "/hawaii-courts/"
 homepage_exclude: true
 seo_title: "Hawaii Accountability Gaps: Case File Guide"
 published_display: "August 13, 2025"
-modified_display: "October 9, 2026"
+modified_display: "November 21, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/hawaii-accountability-gaps/"
@@ -43,7 +43,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2025-08-13T00:00:00Z"
-article_modified_time: "2026-10-09T00:00:00-10:00"
+article_modified_time: "2026-11-21T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Institutional Accountability"
@@ -81,7 +81,7 @@ structured_data_graph:
   description: "A short guide to the primary event accounts, counsel questions, police records, and judicial-oversight files in the Hawaii Courts archive."
   image: "https://gtcode.com/img/ou-investigations-index-og-1200x630.jpg"
   datePublished: "2025-08-13T00:00:00Z"
-  dateModified: "2026-10-09T00:00:00-10:00"
+  dateModified: "2026-11-21T00:00:00-10:00"
   author:
     "@type": "Person"
     name: "Ekewaka Lono"
@@ -103,6 +103,8 @@ structured_data_graph:
 This page is a guide to the case files. Each event has a primary article with its account, sources, and unanswered questions. The legal and theory articles use those accounts for specific questions; repeating an event elsewhere does not add corroboration.
 
 ## The Sequence and the Record Left Behind
+
+Read [The Record’s 25 firsthand entries and complaint outcomes](/record/) alongside this guide.
 
 | Subject | Primary article | Records that could answer the questions |
 | --- | --- | --- |
