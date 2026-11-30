@@ -272,6 +272,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-23T17:58:45.538338+00:00"
   },
+  "news/ai-research/agentic-system-personalizes-physical-controls-to-help-users-dj-their-art": {
+    "slug": "news/ai-research/agentic-system-personalizes-physical-controls-to-help-users-dj-their-art",
+    "meta_description": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Agentic system personalizes physical controls to help users “DJ their art”\",\n  \"description\": \"“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a...\",\n  \"datePublished\": \"2026-11-30T04:18:43.246477+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:43.246477+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124\"\n  },\n  \"url\": \"https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:15.820630+00:00"
+  },
   "news/ai-research/agi-is-not-multimodal": {
     "slug": "news/ai-research/agi-is-not-multimodal",
     "meta_description": "> \"In projecting language back as the model for thought, we lose sight of the tacit embodied understanding that undergirds our intelligence.",
@@ -299,6 +306,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI-assisted learning platform helps robots reason beyond literal commands\",\n  \"description\": \"The new approach, known as FLEX, could lead to more intuitive, interactive household and assistive robots. Humans are intuitive by nature.\",\n  \"datePublished\": \"2026-11-12T21:38:04.453056+00:00\",\n  \"dateModified\": \"2026-11-12T21:38:04.453056+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109\"\n  },\n  \"url\": \"https://news.mit.edu/2026/ai-assisted-learning-platform-helps-robots-reason-beyond-literal-commands-1109\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-12T21:38:33.055317+00:00"
+  },
+  "news/ai-research/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-with-less-expense": {
+    "slug": "news/ai-research/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-with-less-expense",
+    "meta_description": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI-driven technique could help engineers design analog chips faster and with less expense\",\n  \"description\": \"The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.\",\n  \"datePublished\": \"2026-11-30T04:18:43.813469+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:43.813469+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123\"\n  },\n  \"url\": \"https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:16.265477+00:00"
   },
   "news/ai-research/ai-evals-are-becoming-the-new-compute-bottleneck": {
     "slug": "news/ai-research/ai-evals-are-becoming-the-new-compute-bottleneck",
@@ -1119,6 +1133,13 @@
     "agent_callout": "",
     "generated_at": "2026-02-25T05:17:22.291103+00:00"
   },
+  "news/ai-research/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
+    "slug": "news/ai-research/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+    "meta_description": "November 23, 2026 Science Sergey Shirobokov, Ben Jaderberg and Ryan Babbush Copied How using agent teams and formal verification can improve...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Finding faster quantum algorithms with agents and formal verification\",\n  \"description\": \"November 23, 2026 Science Sergey Shirobokov, Ben Jaderberg and Ryan Babbush Copied How using agent teams and formal verification can improve...\",\n  \"datePublished\": \"2026-11-30T04:18:45.436846+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:45.436846+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification\"\n  },\n  \"url\": \"https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:14.532928+00:00"
+  },
   "news/ai-research/fine-tuning-a-350m-model-for-better-structured-outputs-in-100-grpo-steps": {
     "slug": "news/ai-research/fine-tuning-a-350m-model-for-better-structured-outputs-in-100-grpo-steps",
     "meta_description": "This guide is a fully public, inexpensive recipe for making a small model substantially better at structured-output compliance. We fine-tune LFM2.",
@@ -1167,6 +1188,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"From MIT to IBM, expediting AI and quantum deployment\",\n  \"description\": \"The experience of transitioning from research based in theory to focusing on real-world application can vary significantly for different...\",\n  \"datePublished\": \"2026-10-02T01:11:54.927043+00:00\",\n  \"dateModified\": \"2026-10-02T01:11:54.927043+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/from-mit-to-ibm-expediting-ai-and-quantum-deployment-0902\"\n  },\n  \"url\": \"https://news.mit.edu/2026/from-mit-to-ibm-expediting-ai-and-quantum-deployment-0902\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-02T01:13:01.996223+00:00"
+  },
+  "news/ai-research/from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for-google-antigravity": {
+    "slug": "news/ai-research/from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for-google-antigravity",
+    "meta_description": "November 25, 2026 Science Robert Brunck, Stefan Ganscha, Swaroop Guntupalli, Dariusz Lasecki, Gabriella Marfani, Jack Mason, Hussain Masoom, Rose...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity\",\n  \"description\": \"November 25, 2026 Science Robert Brunck, Stefan Ganscha, Swaroop Guntupalli, Dariusz Lasecki, Gabriella Marfani, Jack Mason, Hussain Masoom, Rose...\",\n  \"datePublished\": \"2026-11-30T04:18:44.542348+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:44.542348+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity\"\n  },\n  \"url\": \"https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:15.360423+00:00"
   },
   "news/ai-research/games-people-and-machines-play-untangling-strategic-reasoning-to-advance-ai": {
     "slug": "news/ai-research/games-people-and-machines-play-untangling-strategic-reasoning-to-advance-ai",
@@ -2581,6 +2609,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mamba Explained\",\n  \"description\": \"The State Space Model taking on Transformers Right now, AI is eating the world. And by AI, I mean Transformers. Practically all the big...\",\n  \"datePublished\": \"2026-02-25T05:16:57.900789+00:00\",\n  \"dateModified\": \"2026-02-25T05:16:57.900789+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thegradient.pub/mamba-explained\"\n  },\n  \"url\": \"https://thegradient.pub/mamba-explained\"\n}",
     "agent_callout": "",
     "generated_at": "2026-02-25T05:17:21.867040+00:00"
+  },
+  "news/ai-research/many-languages-one-common-neural-code": {
+    "slug": "news/ai-research/many-languages-one-common-neural-code",
+    "meta_description": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Many languages, one common neural code\",\n  \"description\": \"Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.\",\n  \"datePublished\": \"2026-11-30T04:18:43.574273+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:43.574273+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/many-languages-one-common-neural-code-1123\"\n  },\n  \"url\": \"https://news.mit.edu/2026/many-languages-one-common-neural-code-1123\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:14.982966+00:00"
   },
   "news/ai-research/measure-by-measure-studying-society-accurately": {
     "slug": "news/ai-research/measure-by-measure-studying-society-accurately",
@@ -8084,6 +8119,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-30T14:16:08.329491+00:00"
   },
+  "news/ai-security/european-commission-confirms-ai-assisted-cyberattack-disrupted-services": {
+    "slug": "news/ai-security/european-commission-confirms-ai-assisted-cyberattack-disrupted-services",
+    "meta_description": "The European Commission has confirmed falling victim to an AI-assisted cyberattack that disrupted several of its services.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"European Commission Confirms AI-Assisted Cyberattack Disrupted Services\",\n  \"description\": \"The European Commission has confirmed falling victim to an AI-assisted cyberattack that disrupted several of its services.\",\n  \"datePublished\": \"2026-11-30T04:18:25.460766+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:25.460766+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services\"\n  },\n  \"url\": \"https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:12.525643+00:00"
+  },
   "news/ai-security/europol-arrests-34-black-axe-members-in-spain-over-eur5-9m-fraud-and-organized-crime": {
     "slug": "news/ai-security/europol-arrests-34-black-axe-members-in-spain-over-eur5-9m-fraud-and-organized-crime",
     "meta_description": "Jan 10, 2026 Ravie Lakshmanan Cybercrime / Financial Crime Europol on Friday announced the arrest of 34 individuals in Spain who are alleged to be...",
@@ -11801,6 +11843,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-21T00:32:04.457862+00:00"
   },
+  "news/ai-security/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak": {
+    "slug": "news/ai-security/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak",
+    "meta_description": "JPMorgan Chase, Visa and Mastercard have disclosed incidents involving outside service providers after the N0n extortion group claimed it stole...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"JPMorgan, Visa, Mastercard Cite Third-Party Incidents Amid Data Leak\",\n  \"description\": \"JPMorgan Chase, Visa and Mastercard have disclosed incidents involving outside service providers after the N0n extortion group claimed it stole...\",\n  \"datePublished\": \"2026-11-30T04:18:26.238609+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:26.238609+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak\"\n  },\n  \"url\": \"https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:13.790413+00:00"
+  },
   "news/ai-security/kadnap-malware-infects-14000-edge-devices-to-power-stealth-proxy-botnet": {
     "slug": "news/ai-security/kadnap-malware-infects-14000-edge-devices-to-power-stealth-proxy-botnet",
     "meta_description": "Cybersecurity researchers have discovered a new malware called KadNap that's primarily targeting Asus routers to enlist them into a botnet for...",
@@ -13270,6 +13319,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mythos Changed the Math on Vulnerability Discovery. Most Teams Aren't Ready for the Remediation Side\",\n  \"description\": \"Anthropic’s Claude Mythos Preview has dominated security discussions since its April 7 announcement. Early reporting describes a powerful...\",\n  \"datePublished\": \"2026-04-27T12:15:13.380708+00:00\",\n  \"dateModified\": \"2026-04-27T12:15:13.380708+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/04/mythos-changed-math-on-vulnerability.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/04/mythos-changed-math-on-vulnerability.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-27T12:16:08.121863+00:00"
+  },
+  "news/ai-security/n-able-blames-service-disruption-on-cyberattack": {
+    "slug": "news/ai-security/n-able-blames-service-disruption-on-cyberattack",
+    "meta_description": "N-able Mail Assure and SpamExperts Hosted Cloud services experienced a days-long disruption across all regions after hackers compromised one of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"N-able Blames Service Disruption on Cyberattack\",\n  \"description\": \"N-able Mail Assure and SpamExperts Hosted Cloud services experienced a days-long disruption across all regions after hackers compromised one of...\",\n  \"datePublished\": \"2026-11-30T04:18:25.979015+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:25.979015+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack\"\n  },\n  \"url\": \"https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:13.306424+00:00"
   },
   "news/ai-security/n-able-issues-n-central-hotfix-2-as-attackers-reach-managed-systems-and-persist": {
     "slug": "news/ai-security/n-able-issues-n-central-hotfix-2-as-attackers-reach-managed-systems-and-persist",
@@ -15259,6 +15315,13 @@
     "agent_callout": "",
     "generated_at": "2025-11-13T00:28:17.019299+00:00"
   },
+  "news/ai-security/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce": {
+    "slug": "news/ai-security/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce",
+    "meta_description": "Fresh security updates for the Ruby programming language resolve seven vulnerabilities in its regular expression engine and in the case conversion...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE\",\n  \"description\": \"Fresh security updates for the Ruby programming language resolve seven vulnerabilities in its regular expression engine and in the case conversion...\",\n  \"datePublished\": \"2026-11-30T04:18:25.730754+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:25.730754+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce\"\n  },\n  \"url\": \"https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:14.169994+00:00"
+  },
   "news/ai-security/rubygems-suspends-new-signups-after-hundreds-of-malicious-packages-are-uploaded": {
     "slug": "news/ai-security/rubygems-suspends-new-signups-after-hundreds-of-malicious-packages-are-uploaded",
     "meta_description": "Ravie Lakshmanan May 12, 2026 Supply Chain Attack / Software Security RubyGems , the standard package manager for the Ruby programming language,...",
@@ -15405,6 +15468,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"SAP-Related npm Packages Compromised in Credential-Stealing Supply Chain Attack\",\n  \"description\": \"Ravie Lakshmanan Apr 29, 2026 Supply Chain Attack / Malware Cybersecurity researchers are sounding the alarm about a new supply chain attack...\",\n  \"datePublished\": \"2026-04-29T18:15:16.246103+00:00\",\n  \"dateModified\": \"2026-04-29T18:15:16.246103+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/04/sap-npm-packages-compromised-by-mini.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/04/sap-npm-packages-compromised-by-mini.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-29T18:16:22.173819+00:00"
+  },
+  "news/ai-security/sbc-medical-group-data-breach-impacts-over-2-million": {
+    "slug": "news/ai-security/sbc-medical-group-data-breach-impacts-over-2-million",
+    "meta_description": "California-based SBC Medical Group Holdings Incorporated (NASDAQ: SBC) has disclosed a data breach impacting over 2 million individuals in Japan.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"SBC Medical Group Data Breach Impacts Over 2 Million\",\n  \"description\": \"California-based SBC Medical Group Holdings Incorporated (NASDAQ: SBC) has disclosed a data breach impacting over 2 million individuals in Japan.\",\n  \"datePublished\": \"2026-11-30T04:18:25.194955+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:25.194955+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million\"\n  },\n  \"url\": \"https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:12.940291+00:00"
   },
   "news/ai-security/scam-usps-and-e-z-pass-texts-and-websites": {
     "slug": "news/ai-security/scam-usps-and-e-z-pass-texts-and-websites",
@@ -19158,6 +19228,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-05T01:07:22.019289+00:00"
   },
+  "news/comp-journalism/an-open-laptop-a-crowded-orange-line-train-and-a-tipster": {
+    "slug": "news/comp-journalism/an-open-laptop-a-crowded-orange-line-train-and-a-tipster",
+    "meta_description": "Is “seen on the Orange Line” the new “overheard on the Acela”? ProPublica reported on potential plans to overhaul the Smithsonian on Monday.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"An open laptop, a crowded Orange Line train, and a tipster\",\n  \"description\": \"Is “seen on the Orange Line” the new “overheard on the Acela”? ProPublica reported on potential plans to overhaul the Smithsonian on Monday.\",\n  \"datePublished\": \"2026-11-30T04:19:02.768592+00:00\",\n  \"dateModified\": \"2026-11-30T04:19:02.768592+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/11/an-open-laptop-a-crowded-orange-line-train-and-a-tipster\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/11/an-open-laptop-a-crowded-orange-line-train-and-a-tipster\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:17.106158+00:00"
+  },
   "news/comp-journalism/analysing-footage-of-minneapolis-ice-shooting": {
     "slug": "news/comp-journalism/analysing-footage-of-minneapolis-ice-shooting",
     "meta_description": "To stay up to date on our latest investigations, join Bellingcat’s WhatsApp channel here On Jan. 7 Renee Good, a 37-year-old mother of three, was...",
@@ -19724,6 +19801,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Columbia Journalism School will pause its M.A. program (and launch an online degree)\",\n  \"description\": \"The Columbia Journalism School will pause admissions for its Master of Arts program, dean Jelani Cobb announced on Thursday.\",\n  \"datePublished\": \"2026-10-08T22:04:31.489357+00:00\",\n  \"dateModified\": \"2026-10-08T22:04:31.489357+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/10/columbia-journalism-school-will-temporarily-pause-its-m-a-program-and-launch-an-online-degree\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/10/columbia-journalism-school-will-temporarily-pause-its-m-a-program-and-launch-an-online-degree\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-08T22:04:42.940693+00:00"
+  },
+  "news/comp-journalism/confident-kids-cautious-elders-what-we-get-wrong-and-right-about-who-really-understands-social-media-algorithms": {
+    "slug": "news/comp-journalism/confident-kids-cautious-elders-what-we-get-wrong-and-right-about-who-really-understands-social-media-algorithms",
+    "meta_description": "Ask a 19-year-old how TikTok decides what to show them, and you’ll likely get a fast, confident answer about watch time, likes, and how “the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Confident kids, cautious elders: What we get wrong (and right) about who really understands social media algorithms\",\n  \"description\": \"Ask a 19-year-old how TikTok decides what to show them, and you’ll likely get a fast, confident answer about watch time, likes, and how “the...\",\n  \"datePublished\": \"2026-11-30T04:19:02.065901+00:00\",\n  \"dateModified\": \"2026-11-30T04:19:02.065901+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/11/confident-kids-cautious-elders-what-we-get-wrong-and-right-about-who-really-understands-social-media-algorithms\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/11/confident-kids-cautious-elders-what-we-get-wrong-and-right-about-who-really-understands-social-media-algorithms\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:17.890587+00:00"
   },
   "news/comp-journalism/convenings-for-ceos-will-help-semafor-reach-a-second-profitable-year": {
     "slug": "news/comp-journalism/convenings-for-ceos-will-help-semafor-reach-a-second-profitable-year",
@@ -21433,6 +21517,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:17.928517+00:00"
   },
+  "news/comp-journalism/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say": {
+    "slug": "news/comp-journalism/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say",
+    "meta_description": "This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here . Illustration by Lauren Bolger...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say\",\n  \"description\": \"This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here . Illustration by Lauren Bolger...\",\n  \"datePublished\": \"2026-11-30T04:19:03.728388+00:00\",\n  \"dateModified\": \"2026-11-30T04:19:03.728388+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say\"\n  },\n  \"url\": \"https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:18.247715+00:00"
+  },
   "news/comp-journalism/kyiv-independent-sees-future-beyond-ukraine-in-age-of-confrontation": {
     "slug": "news/comp-journalism/kyiv-independent-sees-future-beyond-ukraine-in-age-of-confrontation",
     "meta_description": "The Kyiv Independent by Bogdana Ferguson Five years after launch, the Kyiv Independent continues to prove that there is journalistic opportunity...",
@@ -22321,6 +22412,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Newsletters, live coverage, a one-time magazine: The World Cup is becoming a testbed for journalism experiments\",\n  \"description\": \"The FIFA World Cup, which begins on June 11, is by many measures the biggest World Cup in history : 48 teams will compete in 104 matches across...\",\n  \"datePublished\": \"2026-05-14T20:40:44.339551+00:00\",\n  \"dateModified\": \"2026-05-14T20:40:44.339551+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/05/newsletters-live-coverage-a-one-time-magazine-the-world-cup-is-becoming-a-testbed-for-journalism-experiments\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/05/newsletters-live-coverage-a-one-time-magazine-the-world-cup-is-becoming-a-testbed-for-journalism-experiments\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-14T20:40:59.639169+00:00"
+  },
+  "news/comp-journalism/newsletters-obits-and-the-worlds-longest-yard-sale-how-some-local-news-sites-saw-their-traffic-spike": {
+    "slug": "news/comp-journalism/newsletters-obits-and-the-worlds-longest-yard-sale-how-some-local-news-sites-saw-their-traffic-spike",
+    "meta_description": "It’s time for our latest look at which newsrooms are having success increasing their web traffic . We bring you four of these each quarter,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Newsletters, obits, and the world’s longest yard sale: How some local news sites saw their traffic spike\",\n  \"description\": \"It’s time for our latest look at which newsrooms are having success increasing their web traffic . We bring you four of these each quarter,...\",\n  \"datePublished\": \"2026-11-30T04:19:02.425496+00:00\",\n  \"dateModified\": \"2026-11-30T04:19:02.425496+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/11/newsletters-obits-and-the-worlds-longest-yard-sale-how-some-local-news-sites-saw-their-traffic-spike\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/11/newsletters-obits-and-the-worlds-longest-yard-sale-how-some-local-news-sites-saw-their-traffic-spike\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:16.675368+00:00"
   },
   "news/comp-journalism/newsmatch-will-shift-from-a-year-end-campaign-to-a-year-round-model": {
     "slug": "news/comp-journalism/newsmatch-will-shift-from-a-year-end-campaign-to-a-year-round-model",
@@ -23616,6 +23714,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The use of AI chatbots for news is on the rise — but not everywhere\",\n  \"description\": \"This year’s Digital News Report marked a notable milestone: for the first time, social and video networks overtook news publishers as a source of...\",\n  \"datePublished\": \"2026-06-23T17:58:32.203974+00:00\",\n  \"dateModified\": \"2026-06-23T17:58:32.203974+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/06/the-use-of-ai-chatbots-for-news-is-on-the-rise-but-not-everywhere\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/06/the-use-of-ai-chatbots-for-news-is-on-the-rise-but-not-everywhere\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-23T17:58:46.161763+00:00"
+  },
+  "news/comp-journalism/the-wall-street-journal-joins-a-growing-list-of-publishers-disallowing-bots-by-default": {
+    "slug": "news/comp-journalism/the-wall-street-journal-joins-a-growing-list-of-publishers-disallowing-bots-by-default",
+    "meta_description": "One of the world’s largest business publishers is shutting the door on unwelcome bots. In May, Dow Jones overhauled its bot strategy and now...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The Wall Street Journal joins a growing list of publishers disallowing bots by default\",\n  \"description\": \"One of the world’s largest business publishers is shutting the door on unwelcome bots. In May, Dow Jones overhauled its bot strategy and now...\",\n  \"datePublished\": \"2026-11-30T04:19:01.681797+00:00\",\n  \"dateModified\": \"2026-11-30T04:19:01.681797+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-11-30T04:19:17.524277+00:00"
   },
   "news/comp-journalism/the-wall-street-journals-new-ai-tool-doppler-forecasts-the-issues-that-will-shape-the-midterm-elections": {
     "slug": "news/comp-journalism/the-wall-street-journals-new-ai-tool-doppler-forecasts-the-issues-that-will-shape-the-midterm-elections",

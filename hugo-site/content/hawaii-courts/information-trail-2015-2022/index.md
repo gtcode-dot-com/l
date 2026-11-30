@@ -387,7 +387,7 @@ Different episodes may fit different explanations, including causes outside thes
 
 ---
 
-## Part V — The Records to Obtain First {#part-v--research-agenda-ranked-by-information-gain}
+## Part V — The Colonoscopy Report {#part-v--research-agenda-ranked-by-information-gain}
 
 An unrecovered communication proves neither transmission nor independence. Its evidentiary value depends on whether the relevant repository was identified, the record was retained, access was possible, and the search was complete.
 
