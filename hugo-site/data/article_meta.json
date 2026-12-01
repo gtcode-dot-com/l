@@ -692,6 +692,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-08T05:23:50.225826+00:00"
   },
+  "news/ai-research/building-on-nemotron-3-5-parse-open-data-fine-tuning-and-faster-inference": {
+    "slug": "news/ai-research/building-on-nemotron-3-5-parse-open-data-fine-tuning-and-faster-inference",
+    "meta_description": "We recently released NVIDIA Nemotron 3.5 Parse , a compact document model that turns page images into structured data for retrieval-augmented...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference\",\n  \"description\": \"We recently released NVIDIA Nemotron 3.5 Parse , a compact document model that turns page images into structured data for retrieval-augmented...\",\n  \"datePublished\": \"2026-12-01T21:40:06.845654+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:06.845654+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin\"\n  },\n  \"url\": \"https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:35.250356+00:00"
+  },
   "news/ai-research/can-ai-help-predict-which-heart-failure-patients-will-worsen-within-a-year": {
     "slug": "news/ai-research/can-ai-help-predict-which-heart-failure-patients-will-worsen-within-a-year",
     "meta_description": "Characterized by weakened or damaged heart musculature, heart failure results in the gradual buildup of fluid in a patient’s lungs, legs, feet,...",
@@ -2449,6 +2456,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-27T04:23:25.293283+00:00"
   },
+  "news/ai-research/introducing-the-llama-cpp-benchmark-dashboard-for-amd-ryzen-and-radeon": {
+    "slug": "news/ai-research/introducing-the-llama-cpp-benchmark-dashboard-for-amd-ryzen-and-radeon",
+    "meta_description": "The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon\",\n  \"description\": \"The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across...\",\n  \"datePublished\": \"2026-12-01T21:40:06.363682+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:06.363682+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ggml-org/llamacpp-amd-bench\"\n  },\n  \"url\": \"https://huggingface.co/blog/ggml-org/llamacpp-amd-bench\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:35.648905+00:00"
+  },
   "news/ai-research/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model": {
     "slug": "news/ai-research/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model",
     "meta_description": "WeatherNext 3's biggest leap forward is what it learns from. Most AI weather models, including WeatherNext 2, are trained on data from numerical...",
@@ -3793,12 +3807,26 @@
     "agent_callout": "",
     "generated_at": "2026-03-23T05:48:41.857642+00:00"
   },
+  "news/ai-research/swarms-flocks-gangs-how-to-build-train-and-evaluate-multi-agent-systems": {
+    "slug": "news/ai-research/swarms-flocks-gangs-how-to-build-train-and-evaluate-multi-agent-systems",
+    "meta_description": "Part 1: Understanding swarms and training to communicate This is an aspirational blog series for aspirational readers. We (us, the community, you)...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems\",\n  \"description\": \"Part 1: Understanding swarms and training to communicate This is an aspirational blog series for aspirational readers. We (us, the community, you)...\",\n  \"datePublished\": \"2026-12-01T21:40:07.443468+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:07.443468+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/training-swarms\"\n  },\n  \"url\": \"https://huggingface.co/blog/training-swarms\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:36.775187+00:00"
+  },
   "news/ai-research/system-helps-humans-predict-when-self-driving-cars-will-make-mistakes": {
     "slug": "news/ai-research/system-helps-humans-predict-when-self-driving-cars-will-make-mistakes",
     "meta_description": "Self-driving cars are often controlled by deep learning models that sometimes fail in unexpected situations. For instance, the car might...",
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"System helps humans predict when self-driving cars will make mistakes\",\n  \"description\": \"Self-driving cars are often controlled by deep learning models that sometimes fail in unexpected situations. For instance, the car might...\",\n  \"datePublished\": \"2026-10-02T01:11:55.193923+00:00\",\n  \"dateModified\": \"2026-10-02T01:11:55.193923+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/system-helps-humans-predict-when-self-driving-cars-will-make-mistakes-0902\"\n  },\n  \"url\": \"https://news.mit.edu/2026/system-helps-humans-predict-when-self-driving-cars-will-make-mistakes-0902\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-02T01:13:01.174685+00:00"
+  },
+  "news/ai-research/taking-trainium3-to-the-track-generating-videos-with-ltx-2-5": {
+    "slug": "news/ai-research/taking-trainium3-to-the-track-generating-videos-with-ltx-2-5",
+    "meta_description": "Thanks to our partnership with AWS, we were lucky enough to get access to a Trainium3 machine ( trn3.48xlarge , 64 NeuronCores) for a month.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Taking Trainium3 to the Track: Generating Videos with LTX-2.5\",\n  \"description\": \"Thanks to our partnership with AWS, we were lucky enough to get access to a Trainium3 machine ( trn3.48xlarge , 64 NeuronCores) for a month.\",\n  \"datePublished\": \"2026-12-01T21:40:05.921170+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:05.921170+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/video-trainium3\"\n  },\n  \"url\": \"https://huggingface.co/blog/video-trainium3\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:36.032144+00:00"
   },
   "news/ai-research/teaching-ai-agents-to-ask-better-questions-by-playing-battleship": {
     "slug": "news/ai-research/teaching-ai-agents-to-ask-better-questions-by-playing-battleship",
@@ -4360,6 +4388,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-12T21:34:37.782335+00:00"
   },
+  "news/ai-research/where-scientists-draw-the-line-on-ai-agents": {
+    "slug": "news/ai-research/where-scientists-draw-the-line-on-ai-agents",
+    "meta_description": "📄 Tech Report [](https://www.datocms-assets.com/64837/1795122303-responsible-featured-51.png) Delegating research tasks to AI does not remove...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Where scientists draw the line on AI agents\",\n  \"description\": \"📄 Tech Report [](https://www.datocms-assets.com/64837/1795122303-responsible-featured-51.png) Delegating research tasks to AI does not remove...\",\n  \"datePublished\": \"2026-12-01T21:40:07.963089+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:07.963089+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents\"\n  },\n  \"url\": \"https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:36.410512+00:00"
+  },
   "news/ai-research/which-tokens-does-a-hybrid-model-predict-better": {
     "slug": "news/ai-research/which-tokens-does-a-hybrid-model-predict-better",
     "meta_description": "📄 Tech report: &lt;https://arxiv.org/abs/2606.20936&gt; [](https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/5-hA9oXDA...",
@@ -4800,6 +4835,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A Record-Breaking Patch Tuesday for June 2026\",\n  \"description\": \"Microsoft today released software updates to plug nearly 200 security holes across its Windows operating systems and supported software, a record...\",\n  \"datePublished\": \"2026-06-11T01:52:43.849067+00:00\",\n  \"dateModified\": \"2026-06-11T01:52:43.849067+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/06/a-record-breaking-patch-tuesday-for-june-2026\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/06/a-record-breaking-patch-tuesday-for-june-2026\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-11T01:53:39.398881+00:00"
+  },
+  "news/ai-security/a-single-malicious-webpage-let-researchers-hijack-meta-muse-and-access-private-chats": {
+    "slug": "news/ai-security/a-single-malicious-webpage-let-researchers-hijack-meta-muse-and-access-private-chats",
+    "meta_description": "Swati Khandelwal Nov 21, 2026 Vulnerability / Artificial Intelligence A malicious webpage could extract a Meta Muse user's private conversations...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats\",\n  \"description\": \"Swati Khandelwal Nov 21, 2026 Vulnerability / Artificial Intelligence A malicious webpage could extract a Meta Muse user's private conversations...\",\n  \"datePublished\": \"2026-12-01T21:39:50.006530+00:00\",\n  \"dateModified\": \"2026-12-01T21:39:50.006530+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:32.892694+00:00"
   },
   "news/ai-security/a-taxonomy-of-cognitive-security": {
     "slug": "news/ai-security/a-taxonomy-of-cognitive-security",
@@ -9218,6 +9260,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-04T08:16:06.557632+00:00"
   },
+  "news/ai-security/gnupg-warns-critical-gpgme-flaw-could-expose-app-data-via-malicious-openpgp-keys": {
+    "slug": "news/ai-security/gnupg-warns-critical-gpgme-flaw-could-expose-app-data-via-malicious-openpgp-keys",
+    "meta_description": "Ravie Lakshmanan Nov 21, 2026 Vulnerability / Software Security A malicious OpenPGP key with an unusually long user ID can trigger a critical...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys\",\n  \"description\": \"Ravie Lakshmanan Nov 21, 2026 Vulnerability / Software Security A malicious OpenPGP key with an unusually long user ID can trigger a critical...\",\n  \"datePublished\": \"2026-12-01T21:39:50.376154+00:00\",\n  \"dateModified\": \"2026-12-01T21:39:50.376154+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:32.508695+00:00"
+  },
   "news/ai-security/go-fuzzing-was-missing-half-the-toolkit-we-forked-the-toolchain-to-fix-it": {
     "slug": "news/ai-security/go-fuzzing-was-missing-half-the-toolkit-we-forked-the-toolchain-to-fix-it",
     "meta_description": "Go’s native fuzzing is useful, but it stands far behind state-of-the-art tooling that the Rust, C, and C++ ecosystems offer with LibAFL and AFL++.",
@@ -10709,6 +10758,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-15T06:54:55.163499+00:00"
   },
+  "news/ai-security/isc-stormcast-for-friday-november-20th-2026-https-isc-sans-edu-podcastdetail-10188-fri-nov-20th": {
+    "slug": "news/ai-security/isc-stormcast-for-friday-november-20th-2026-https-isc-sans-edu-podcastdetail-10188-fri-nov-20th",
+    "meta_description": "ISC Stormcast For Friday, November 20th, 2026 &lt;https://isc.sans.edu/podcastdetail/10188&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Friday, November 20th, 2026 https://isc.sans.edu/podcastdetail/10188, (Fri, Nov 20th)\",\n  \"description\": \"ISC Stormcast For Friday, November 20th, 2026 &lt;https://isc.sans.edu/podcastdetail/10188&gt;\",\n  \"datePublished\": \"2026-12-01T21:39:47.813840+00:00\",\n  \"dateModified\": \"2026-12-01T21:39:47.813840+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33538\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33538\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:34.912666+00:00"
+  },
   "news/ai-security/isc-stormcast-for-friday-november-6th-2026-https-isc-sans-edu-podcastdetail-10168-fri-nov-6th": {
     "slug": "news/ai-security/isc-stormcast-for-friday-november-6th-2026-https-isc-sans-edu-podcastdetail-10168-fri-nov-6th",
     "meta_description": "ISC Stormcast For Friday, November 6th, 2026 &lt;https://isc.sans.edu/podcastdetail/10168&gt;",
@@ -11163,6 +11219,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Thursday, November 12th, 2026 https://isc.sans.edu/podcastdetail/10176, (Thu, Nov 12th)\",\n  \"description\": \"ISC Stormcast For Thursday, November 12th, 2026 &lt;https://isc.sans.edu/podcastdetail/10176&gt;\",\n  \"datePublished\": \"2026-11-15T06:49:05.181597+00:00\",\n  \"dateModified\": \"2026-11-15T06:49:05.181597+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33512\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33512\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-15T06:49:37.687941+00:00"
+  },
+  "news/ai-security/isc-stormcast-for-thursday-november-19th-2026-https-isc-sans-edu-podcastdetail-10186-thu-nov-19th": {
+    "slug": "news/ai-security/isc-stormcast-for-thursday-november-19th-2026-https-isc-sans-edu-podcastdetail-10186-thu-nov-19th",
+    "meta_description": "ISC Stormcast For Thursday, November 19th, 2026 &lt;https://isc.sans.edu/podcastdetail/10186&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Thursday, November 19th, 2026 https://isc.sans.edu/podcastdetail/10186, (Thu, Nov 19th)\",\n  \"description\": \"ISC Stormcast For Thursday, November 19th, 2026 &lt;https://isc.sans.edu/podcastdetail/10186&gt;\",\n  \"datePublished\": \"2026-12-01T21:39:48.586761+00:00\",\n  \"dateModified\": \"2026-12-01T21:39:48.586761+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33536\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33536\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:34.568655+00:00"
   },
   "news/ai-security/isc-stormcast-for-thursday-november-5th-2026-https-isc-sans-edu-podcastdetail-10166-thu-nov-5th": {
     "slug": "news/ai-security/isc-stormcast-for-thursday-november-5th-2026-https-isc-sans-edu-podcastdetail-10166-thu-nov-5th",
@@ -17163,6 +17226,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-09T23:27:44.807277+00:00"
   },
+  "news/ai-security/treat-your-honeypot-analysis-like-code-git-pull-requests-and-a-human-gate-for-ai-guest-diary-wed-nov-18th": {
+    "slug": "news/ai-security/treat-your-honeypot-analysis-like-code-git-pull-requests-and-a-human-gate-for-ai-guest-diary-wed-nov-18th",
+    "meta_description": "This is a Guest Diary by Kevin Truong, an ISC intern as part of the SANS.edu [BACS program] Introduction When conducting analysis of honeypot...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Treat Your Honeypot Analysis Like Code: Git, Pull Requests and a Human Gate for AI &#x5b;Guest Diary&#x5d;, (Wed, Nov 18th)\",\n  \"description\": \"This is a Guest Diary by Kevin Truong, an ISC intern as part of the SANS.edu [BACS program] Introduction When conducting analysis of honeypot...\",\n  \"datePublished\": \"2026-12-01T21:39:49.344713+00:00\",\n  \"dateModified\": \"2026-12-01T21:39:49.344713+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33534\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33534\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:33.230072+00:00"
+  },
   "news/ai-security/trellix-confirms-source-code-breach-with-unauthorized-repository-access": {
     "slug": "news/ai-security/trellix-confirms-source-code-breach-with-unauthorized-repository-access",
     "meta_description": "Ravie Lakshmanan May 02, 2026 Data Breach / Enterprise Security Cybersecurity company Trellix has announced that it suffered a breach that enabled...",
@@ -20873,6 +20943,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-17T22:04:29.803159+00:00"
   },
+  "news/comp-journalism/government-backs-bill-to-stop-slapps-silencing-journalism": {
+    "slug": "news/comp-journalism/government-backs-bill-to-stop-slapps-silencing-journalism",
+    "meta_description": "A Bill to stop the use of “lawfare” to intimidate and silence whistleblowers and journalists has been backed by the Government.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Government backs bill to stop SLAPPs silencing journalism\",\n  \"description\": \"A Bill to stop the use of “lawfare” to intimidate and silence whistleblowers and journalists has been backed by the Government.\",\n  \"datePublished\": \"2026-12-01T21:40:22.938138+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:22.938138+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/media_law/government-backs-bill-to-stop-slapps-silencing-journalism\"\n  },\n  \"url\": \"https://pressgazette.co.uk/media_law/government-backs-bill-to-stop-slapps-silencing-journalism\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:37.945297+00:00"
+  },
   "news/comp-journalism/government-names-50-local-news-publishers-receiving-share-of-ps6m-grant": {
     "slug": "news/comp-journalism/government-names-50-local-news-publishers-receiving-share-of-ps6m-grant",
     "meta_description": "February 2026 editions of Social Spider newspapers Waltham Forest Echo, Enfield Dispatch, Barnet Post and Newham Voices, which received funding...",
@@ -22315,6 +22392,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-27T03:44:15.804151+00:00"
   },
+  "news/comp-journalism/news-diary-30-november-6-december-bbc-funding-hearing-scotland-budget-supreme-court-challenge-to-private-school-fees": {
+    "slug": "news/comp-journalism/news-diary-30-november-6-december-bbc-funding-hearing-scotland-budget-supreme-court-challenge-to-private-school-fees",
+    "meta_description": "Monday (November 30): Andy Burnham faces first grilling by Liaison Committee of senior MPs; Matt Brittin gives evidence at Public Accounts...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"News diary 30 November – 6 December: BBC funding hearing, Scotland Budget, Supreme Court challenge to private school fees\",\n  \"description\": \"Monday (November 30): Andy Burnham faces first grilling by Liaison Committee of senior MPs; Matt Brittin gives evidence at Public Accounts...\",\n  \"datePublished\": \"2026-12-01T21:40:22.069922+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:22.069922+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/news-diary-30-november-6-december-bbc-funding-hearing-scotland-budget-supreme-court-challenge-to-private-school-fees\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/news-diary-30-november-6-december-bbc-funding-hearing-scotland-budget-supreme-court-challenge-to-private-school-fees\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:38.587983+00:00"
+  },
   "news/comp-journalism/news-diary-4-10-may-met-gala-david-attenborough-turns-100-and-the-baftas": {
     "slug": "news/comp-journalism/news-diary-4-10-may-met-gala-david-attenborough-turns-100-and-the-baftas",
     "meta_description": "London, 6th of September 2016. David Attenborough arrives to the UKTC LIve event at the BFI Southbank, London. Picture: Shutterstock/Dom Zara The...",
@@ -22861,6 +22945,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-24T04:49:41.766558+00:00"
   },
+  "news/comp-journalism/publishers-need-to-fight-back-following-launch-of-muse-and-dots": {
+    "slug": "news/comp-journalism/publishers-need-to-fight-back-following-launch-of-muse-and-dots",
+    "meta_description": "Meta and OpenAI have this week rolled out AI personal assistants (Muse and Dots) which extract value from journalism whilst giving media owners...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Publishers need to fight back following launch of Muse and Dots\",\n  \"description\": \"Meta and OpenAI have this week rolled out AI personal assistants (Muse and Dots) which extract value from journalism whilst giving media owners...\",\n  \"datePublished\": \"2026-12-01T21:40:25.200585+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:25.200585+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/comment-analysis/publishers-need-to-fight-back-following-launch-of-muse-and-dots\"\n  },\n  \"url\": \"https://pressgazette.co.uk/comment-analysis/publishers-need-to-fight-back-following-launch-of-muse-and-dots\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:38.273236+00:00"
+  },
   "news/comp-journalism/publishers-pressure-meta-to-nix-new-terms-that-would-let-the-company-scrape-their-websites": {
     "slug": "news/comp-journalism/publishers-pressure-meta-to-nix-new-terms-that-would-let-the-company-scrape-their-websites",
     "meta_description": "The largest news publishing trade association in the United States is calling on Meta CEO Mark Zuckerberg to suspend the implementation of the...",
@@ -23070,6 +23161,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"‘Rock’ of US Sun Paul Vale dies aged 50\",\n  \"description\": \"Paul Vale. Picture: Submitted US Sun managing editor Paul Vale has died aged 50 after being diagnosed with cancer three years ago.\",\n  \"datePublished\": \"2026-10-04T03:32:44.752878+00:00\",\n  \"dateModified\": \"2026-10-04T03:32:44.752878+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/the-wire/obituaries/rock-of-us-sun-paul-vale-dies-aged-50-tributes\"\n  },\n  \"url\": \"https://pressgazette.co.uk/the-wire/obituaries/rock-of-us-sun-paul-vale-dies-aged-50-tributes\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-04T03:33:04.066556+00:00"
+  },
+  "news/comp-journalism/row-over-influencers-at-number-10-comes-as-publishers-embrace-social-video": {
+    "slug": "news/comp-journalism/row-over-influencers-at-number-10-comes-as-publishers-embrace-social-video",
+    "meta_description": "Right to left: Luke Hamnett dances at No. 10, Max Balaegde salutes outside No. 10 door, and Hamnett interviews UK Prime Minister Andy Burnham...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Row over influencers at Number 10 comes as publishers embrace social video\",\n  \"description\": \"Right to left: Luke Hamnett dances at No. 10, Max Balaegde salutes outside No. 10 door, and Hamnett interviews UK Prime Minister Andy Burnham...\",\n  \"datePublished\": \"2026-12-01T21:40:26.409230+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:26.409230+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/social_media/row-over-influencers-at-number-10-comes-as-publishers-embrace-social-video\"\n  },\n  \"url\": \"https://pressgazette.co.uk/social_media/row-over-influencers-at-number-10-comes-as-publishers-embrace-social-video\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:37.621529+00:00"
   },
   "news/comp-journalism/rusbridger-says-report-shows-gb-news-now-reform-tv": {
     "slug": "news/comp-journalism/rusbridger-says-report-shows-gb-news-now-reform-tv",
@@ -24274,6 +24372,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"What I’ve learned: NCTJ chief executive Joanne Forbes\",\n  \"description\": \"Joanne Forbes. Picture: Submitted The NCTJ is a £2m a year turnover charity supporting training for some 1,400 student journalists last year.\",\n  \"datePublished\": \"2026-09-17T06:20:14.947530+00:00\",\n  \"dateModified\": \"2026-09-17T06:20:14.947530+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news-leaders/what-ive-learned-with-nctj-chief-executive-joanne-forbes\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news-leaders/what-ive-learned-with-nctj-chief-executive-joanne-forbes\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-17T06:20:28.488027+00:00"
+  },
+  "news/comp-journalism/what-ive-learned-reach-wales-editor-in-chief-david-james-on-post-paywall-progress": {
+    "slug": "news/comp-journalism/what-ive-learned-reach-wales-editor-in-chief-david-james-on-post-paywall-progress",
+    "meta_description": "The response to Wales Online’s paid premium content “has been better than we could have hoped”, says David James, editor of Wales Online.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"What I’ve learned: Reach Wales’ editor-in-chief David James on post-paywall progress\",\n  \"description\": \"The response to Wales Online’s paid premium content “has been better than we could have hoped”, says David James, editor of Wales Online.\",\n  \"datePublished\": \"2026-12-01T21:40:23.819023+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:23.819023+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/paywalls/what-ive-learned-reach-wales-editor-in-chief-david-james-on-post-paywall-progress\"\n  },\n  \"url\": \"https://pressgazette.co.uk/paywalls/what-ive-learned-reach-wales-editor-in-chief-david-james-on-post-paywall-progress\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-01T21:40:37.201111+00:00"
   },
   "news/comp-journalism/what-ive-learned-science-writer-deborah-cohen-says-arseholes-keep-her-motivated": {
     "slug": "news/comp-journalism/what-ive-learned-science-writer-deborah-cohen-says-arseholes-keep-her-motivated",
