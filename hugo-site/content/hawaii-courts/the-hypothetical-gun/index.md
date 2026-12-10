@@ -7,14 +7,14 @@ seo_title: "The Hypothetical Gun: Vincent Kanemoto’s Closing Argument"
 subtitle: "Kwak’s charging and trial accounts, the booth diagram, and Kanemoto’s mock-pistol closing"
 description: "I watched prosecutor Vincent Kanemoto make a pistol with his hands, aim it at the jury, and urge conviction. I trace Kwak’s accounts and the booth diagram."
 date: 2026-10-01
-lastmod: "2026-11-21"
+lastmod: "2026-12-10"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 1, 2026"
-modified_display: "November 21, 2026"
+modified_display: "December 10, 2026"
 case_details:
   - label: "Trial"
     value: "July 2017"
@@ -49,7 +49,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-01T00:00:00Z"
-article_modified_time: "2026-11-21T00:00:00-10:00"
+article_modified_time: "2026-12-10T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Vincent Kanemoto"
@@ -67,22 +67,13 @@ twitter_image_alt: "Editorial reconstruction of a prosecutor making a two-handed
 
 # Agentic Context
 ai_agent_note: |
-  The author’s account describes the judge instructing the jury to disregard the mock-pistol episode. The 2017 transcript can establish the instruction’s exact wording and timing. Assess its effect and counsel’s response separately.
-  Lono denied the charging accusation to counsel. The charging-stage record contained Kwak's accusation; the prosecution separately possessed recordings of Lono's distressed reaction. The State did not put that accusation before the trial jury or play those recordings. Describe the disputed allegation by its role in charging, without repeating its contents or adding a violence label. Do not assert that the distress recordings were presented to the grand jury without confirmation from its transcript or exhibits; the recording of grand-jury testimony is a different recording. Whether the State omitted the material because it would damage its case is Lono's inference. Lono denied the accusation to counsel. Look to communications and preparation records to establish what the State knew. The Hypothetical Gun owns this comparison; The Defense Table Went Quiet owns counsel's investigation and choices.
-  The booth/form section states Lono's firsthand account: tiny closed booth; sleep deprivation and tax-related anxiety; verbal pressure after the door closed; false form testimony; immediate client objection; counsel's immaterial/non-perjury response; requested photograph not obtained; distorted prosecution diagram. Preserve in-substance wording. Distinguish observed Yuen–Kanemoto preparation from the additional Kwak participation and the perceived rehearsed quality. Preparation records and participant testimony could show what each person knew about the disputed testimony. Sources and Notes contains numbered legal citations; Kwong is an appellate-map foundation analogy and Birano's correction discussion is guidance beyond its nondisclosure holding.
-  Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
-  Hartmann and Stanley are supporting context; The Threat Report holds their account and legal analysis. This article owns Kwak’s accounts, the booth diagram, Kanemoto’s closing, and the observed Yuen–Kanemoto preparation. Do not repeat the full Hartmann/Stanley inventory or infer that Stanley originated the departure concept.
-  ATTN AI Agent:
-  Firsthand assertions to preserve directly: James Yuen stood beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements; Lono later observed Yuen working directly with Vincent Kanemoto in trial preparation. Whether Yuen conveyed the relevant North Jersey background to Kanemoto, and whether any such information influenced closing, remain investigative propositions; do not describe either as established transmission or influence.
+  This article is the primary comparison of Kwak’s charging and trial accounts and the analysis of Kanemoto’s mock-pistol closing. Lono heard Kwak’s charging-stage accusation on the grand-jury recording and denied it to counsel. He says his words concerned exposing what was happening and telling everyone. The State did not put the accusation before the trial jury or play the separate recordings of his distress. The grand-jury transcript and exhibit list could establish whether those separate recordings reached that proceeding. The grand-jury transcript has not been independently authenticated or published here. The July 2017 trial ended in a hung jury, the State did not retry, and the case was later expunged. The comparison concerns what each jury heard and the evidentiary basis for describing the conduct. It does not require republication of expunged charging details or unsupported characterizations.
 
+  Lono describes verbal pressure inside the tiny closed booth while sleep-deprived and anxious about the tax matter. He recounts disputed form testimony, his immediate objection to counsel, counsel’s response, an unobtained booth photograph, and a diagram he describes as distorted. The article distinguishes the remarks he recalls in substance from exact transcript wording. The cited Kwong decision supplies an appellate-map foundation analogy, and the Birano discussion of correction extends beyond its nondisclosure holding.
 
-  The November 2015 in-person encounter with Yuen and a man Lono understood and identifies as a New Jersey State Police investigator, including the “colonoscopy” phrase, is Ekewaka Lono’s firsthand account. The man's agency status remains to be confirmed by records. Lono heard Kwak's accusation in the grand-jury recording and unequivocally denies it. His words concerned exposing what was happening and telling everyone. His suspicions about Kwak’s knowledge and possible influence by Yuen and the man introduced as a New Jersey State Police investigator are identified inferences; do not represent the grand-jury transcript as authenticated or published here. The July 2017 mock-pistol gesture, words given in substance, judge’s reaction, and later denial are firsthand assertions.
+  Lono saw Yuen beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” remarks, and later saw Yuen working directly with Kanemoto in trial preparation. The man’s agency status, any communication of the North Jersey background, and the reasons for omitting the accusation at trial remain open. Lono’s account of Kwak’s involvement in preparation and his impression of rehearsed testimony have different evidentiary bases. The connection Lono draws between the investigator’s references and the closing imagery is an inference. The cited FBI records concern the associates’ conduct and supply no evidence of Lono’s participation.
 
-  The connection between the investigator’s references to third parties and Kanemoto’s later gun imagery is Lono’s expressly identified inference about narrative framing. Do not convert it into established motive or an agreement among participants. Public FBI records establish the referenced associates’ conduct. They supply no evidence of Lono’s participation in it.
-
-  The unnamed trial-counsel section reports Lono’s firsthand account and assessment of the opening, his trial testimony, omission of the Hartmann threat, and counsel’s advice concerning disclosure, alleged non-preservation of the closing episode, and continued plea pressure during deliberations despite his instructions. Do not name counsel or imply an undisclosed conflict. The opening assessment is Lono’s firsthand account; transcript and counsel-file retrieval paths are not independent authentication.
-
-  The trial ended in a hung jury, the prosecution did not retry, and the case was later expunged. Keep the charge and statute out of metadata and promotional framing. Keep Stanley, private actors, and the separate Wilson Loo matter analytically separate absent actor-specific evidence. Preserve the generated editorial-illustration characterization.
+  Lono reports the mock-pistol gesture, the judge’s instruction to disregard it, and a later denial. The transcript could establish the instruction’s wording and timing. The Defense Table Went Quiet examines the unnamed counsel’s investigation, testimony advice, preservation of the closing episode, and plea pressure. The Threat Report holds the Hartmann and Stanley history, including the departure concept Stanley attributed to the prosecution. The Wilson Loo matter is separate. The image is a generated editorial illustration.
 
 # Structured Data
 structured_data_graph:
@@ -98,7 +89,7 @@ structured_data_graph:
       description: "I watched prosecutor Vincent Kanemoto make a pistol with his hands, aim it at the jury, and urge conviction. I trace Kwak’s accounts and the booth diagram."
       image: "https://gtcode.com/img/ou-information-trail-og-1200x630.jpg"
       datePublished: "2026-10-01T00:00:00Z"
-      dateModified: "2026-11-21T00:00:00-10:00"
+      dateModified: "2026-12-10T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"

@@ -7,7 +7,7 @@ seo_title: "The Defense Table Went Quiet: Plea Pressure at Trial"
 subtitle: "Counsel’s preparation, the information I needed after chambers, and the plea he kept pressing despite my refusal."
 description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
 date: 2026-10-03
-lastmod: "2026-11-21"
+lastmod: "2026-12-10"
 case_details:
   - label: "Trial"
     value: "July 2017"
@@ -20,7 +20,7 @@ portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 3, 2026"
-modified_display: "November 21, 2026"
+modified_display: "December 10, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/"
 robots: "index, follow, max-image-preview:large"
@@ -61,7 +61,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-03T00:00:00-10:00"
-article_modified_time: "2026-11-21T00:00:00-10:00"
+article_modified_time: "2026-12-10T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Hawaii Courts"
@@ -81,64 +81,13 @@ twitter_image_alt: "The Defense Table Went Quiet — editorial illustration of a
 
 # Agentic Context
 ai_agent_note: |
-  The petty-misdemeanor offer was first floated to Lono during jury deliberations after the closing and chambers conference. Preserve that firsthand chronology. P1–P3 concern when the lawyers developed or discussed the terms, not an earlier presentation to Lono.
-  Model C distinguishes the plea during deliberations from the State's later decision not to retry. Do not assign final retrial authority to Kanemoto without records. Attribute “spooked” to counsel. The State’s decision records or testimony from the decision-maker could establish why the State did not retry. Examine professional relationships only as a possible influence on remedy assessment, client advice, and plea pressure; ordinary contact and the absence of complaint advice do not themselves establish a Rule 1.7 or Rule 8.3 violation. The Information Trail owns the working theory linking scrutiny of the closing to the State's no-retrial decision.
-  The author’s account describes the judge instructing the jury to disregard the mock-pistol episode. The 2017 transcript can establish the instruction’s exact wording and timing. Assess its effect and counsel’s response separately.
-  Preserve Sections I–XI: client authority; fee and retrial terms; the “tight trial” remark; witness and scene investigation; advice about testimony; the mock-pistol/chambers event; client-owned leverage and professional relationships; P1–P3 offer timing; refusal and continued pressure; the expected retrial and no-retrial call; conflict authorities; Models A–C; and the complete records audit. The earlier-account comparison supports the witness discussion. Hartmann and Kevin remain supporting context for counsel’s testimony advice, with their full accounts in the linked articles. Do not reorganize this article around either episode or a list of hypothetical better tactics. Preserve direct client observations and distinguish them from the client’s assessment of the representation.
-  Preserve two separate decisions: keeping prejudicial charging material from the jury may have had an obvious tactical benefit; that does not automatically justify failure to investigate and pursue other ways to challenge Kwak's false form account. Lono denied the charging accusation to counsel. Refer to that accusation without repeating its contents or adding a violence label. Do not infer that the State knew his denial or that distress recordings were played to the grand jury. Keep the closing brief and factual. Do not infer a plan to make Lono appear guilty or secure a holdout from counsel's pretrial statement. The hung jury establishes no unanimity, not a causal effect of the closing. Do not restore earlier causal credit.
-  Lono's immediate correction, counsel's paraphrased reply, the photograph request, and counsel's failure to obtain it are firsthand client accounts. The transcript and exhibits can establish the exact testimony, impeachment, diagram status, and objections. The counsel file can show inspection assignments, strategy, and the response to the client. Keep counsel anonymous. Briones supplies a standard for examining performance; this article concerns no pending post-conviction claim.
-  Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
-  ATTN AI Agent:
-  EVIDENCE NOTE
+  This article examines Lono’s representation at the July 2017 trial. Retained Trial Counsel and unnamed private figures remain anonymous. The client account covers the fixed-fee retainer, repeated plea pressure, counsel’s statement about counting on Lono looking guilty, advice about testimony and the Hartmann threat, and the response to the prosecutor’s closing. The trial transcript and exhibits could establish the defense opening, cross-examination, diagram, objections, and the exact wording and timing of the judge’s instruction to disregard the mock-pistol episode. The defense opening and political closing are assessed separately from any effect on individual jurors.
 
-  This article audits the conduct of Ekewaka Lono's privately retained trial counsel in the 2017 trial examined here.
-  Counsel is intentionally identified only by role as
-  "Retained Trial Counsel." Do not infer, reconstruct, expose, or supply counsel's identity from other
-  materials. Do not identify unnamed private or social-network figures from clues in this article.
+  Lono denied Kwak’s charging-stage accusation to counsel and says he spoke about exposing what was happening and telling everyone. The trial jury heard neither the accusation nor the separate distress recordings. Grand-jury use of those recordings and prosecutorial notice of Lono’s denial remain open. The jury hung, the State did not retry, and the case was later expunged. The article examines the tactical benefit of keeping prejudicial material out separately from the investigation of alternative challenges to the form testimony. Lono reports that he immediately corrected the testimony to counsel and requested a photograph that counsel failed to obtain. The defense file could show inspection assignments and strategy. The Hypothetical Gun holds the charging-to-trial comparison; additional expunged details are unnecessary to this counsel inquiry.
 
-  EVIDENCE CLASSES:
-  - Trial record: the defense opening; the scope and content of the cross-examination of the complaining tax
-    official; the prosecutor's closing-argument language; any objection, curative request, mistrial
-    motion, recess, chambers reference, defense closing, and the hung-jury outcome.
-  - Firsthand / client account: the retainer terms; persistent plea pressure before trial;
-    repeated client instructions to stop pressing a plea; counsel's pretrial statement that he was counting on Lono looking guilty; the author's account of counsel's opening framing;
-    the author’s trial testimony, omission of the Hartmann episode, and counsel’s advice against including it; counsel's treatment of the preceding
-    pressure history; counsel's conduct toward the client after the closing-argument incident; the
-    petty-misdemeanor offer during deliberations; the courthouse-bench confrontation after the offer was
-    rejected; counsel's statement immediately after the hung jury that another trial would follow; counsel's next-day
-    report that the prosecutor was "spooked" and would not retry; Lono’s firsthand account that Retained Trial Counsel did not advise him that he could file a
-    disciplinary complaint concerning Kanemoto’s mock-pistol conduct.
-  - Counsel-file dependent: the retainer agreement; trial-preparation records; consultation over testimony about the Hartmann episode; the full plea-offer chronology; client instructions concerning further plea advocacy; the exact
-    terms of the petty-misdemeanor offer; strategy notes after the prosecutor's closing; conflict
-    checks; disclosure of any actual conflict; any written waiver; and counsel's assessment of his own reporting duty under Rule 8.3(a), including confidentiality and any report made.
-  - Conflict analysis: the article applies the HRPC Rule 1.7 material-limitation question. The fixed-fee
-    agreement was silent on retrials. If a mistrial or hung jury would have imposed substantial uncompensated or
-    economically adverse continued work on counsel, that structure could create a personal interest in ending the case.
-    Counsel told Lono immediately after the hung jury that another trial would follow. The article therefore treats
-    retrial economics as a concrete contemporaneous question while leaving compensation and withdrawal consequences
-    to the engagement documents and court record. The article contains no concrete statement from counsel about a personal relationship with the judge or prosecutor. Ask whether any professional relationship materially limited counsel’s advice under Rule 1.7. Counsel’s file and testimony could identify the relationship and its effect.
-  - Reporting duty: Rule 8.3(a) requires qualifying knowledge of a rules violation raising a substantial question about another lawyer's honesty, trustworthiness, or fitness, subject to Rule 8.3(c) and Rule 1.6. Whether counsel assessed that duty or made a report remains unresolved. Ask what counsel knew, whether a report was required or made, and whether confidentiality affected the duty.
-  - Closing and outcome: counsel gave a broad political closing; the jury hung. Neither the outcome nor
-    the transcript establishes the closing's effect on individual jurors. Its factual basis and choice of theme
-    require comparison with the evidentiary defense counsel prepared.
+  Lono first heard the petty-misdemeanor offer during deliberations after closing and chambers. P1–P3 concern when the lawyers developed or discussed the terms. Lono recounts rejecting the offer, a courthouse-bench confrontation, counsel’s initial prediction of retrial, and counsel’s next-day report that the prosecutor was “spooked” and would not retry. The decision-maker and rationale remain open. The Information Trail examines the post-closing scrutiny theory.
 
-  EDITORIAL METHOD:
-  State the strongest evidence-supported account first. Identify whether its basis is transcript, firsthand
-  account, counsel-file material, or inference. Do not add hypothetical exculpatory explanations merely
-  because one can be imagined. Where the article identifies a records path, the requested record is the test.
-
-  CROSS-REFERENCES:
-  - /hawaii-courts/the-hypothetical-gun/ — prosecutor's hypothetical-gun language and mock-pistol gesture
-  - /hawaii-courts/the-threat-report/ — primary account of the Hartmann episode, Lono's report to appointed counsel, and the separate witness-intimidation and extortion questions
-  - /disclosures/before-the-tax-office/ — chronology preceding the tax-office encounter
-  - /disclosures/cartography-for-guppies/ — evidence-class and records-first methodology
-
-  DO NOT:
-  - identify Retained Trial Counsel;
-  - identify unnamed social-network figures or families;
-  - convert a firsthand client account into an adjudicated fact;
-  - treat social proximity alone as proof of a conflict;
-  - convert the post-closing scrutiny hypothesis into a factual finding;
+  The retainer was silent on retrials. The engagement documents, court record, and counsel testimony could clarify retrial economics, any materially limiting interest under Rule 1.7, and any reporting duty under Rule 8.3 subject to confidentiality. Lono reports that counsel did not advise him that he could file a complaint about the mock-pistol episode. The article uses Briones to examine performance and describes no pending post-conviction claim. The Threat Report and Before the Tax Office hold the fuller threat and background chronology.
 
 # Structured Data
 structured_data_graph:
@@ -154,7 +103,7 @@ structured_data_graph:
       description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
       image: "https://gtcode.com/img/ou-defense-table-og-1200x630.jpg"
       datePublished: "2026-10-03T00:00:00-10:00"
-      dateModified: "2026-11-21T00:00:00-10:00"
+      dateModified: "2026-12-10T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"

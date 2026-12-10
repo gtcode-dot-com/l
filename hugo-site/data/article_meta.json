@@ -426,6 +426,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:13.819591+00:00"
   },
+  "news/ai-research/an-indic-voice-agent-with-cuga": {
+    "slug": "news/ai-research/an-indic-voice-agent-with-cuga",
+    "meta_description": "Most useful knowledge is written and digitized in English. Most of the people who need it speak, and think, in their own regional languages like...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"An Indic Voice Agent with CUGA\",\n  \"description\": \"Most useful knowledge is written and digitized in English. Most of the people who need it speak, and think, in their own regional languages like...\",\n  \"datePublished\": \"2026-12-10T21:24:16.771850+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:16.771850+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:45.957116+00:00"
+  },
   "news/ai-research/anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july-2026-incident": {
     "slug": "news/ai-research/anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july-2026-incident",
     "meta_description": "A companion technical writeup to our incident disclosure . This post walks through how the intrusion actually worked: the two initial-access...",
@@ -516,6 +523,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"At MIT, a continued commitment to understanding intelligence\",\n  \"description\": \"The MIT Siegel Family Quest for Intelligence (SQI), a research unit in the MIT Schwarzman College of Computing, brings together researchers from...\",\n  \"datePublished\": \"2026-01-14T22:15:26.722012+00:00\",\n  \"dateModified\": \"2026-01-14T22:15:26.722012+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/continued-commitment-to-understanding-intelligence-0114\"\n  },\n  \"url\": \"https://news.mit.edu/2026/continued-commitment-to-understanding-intelligence-0114\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:58.752107+00:00"
+  },
+  "news/ai-research/at-mit-dario-gil-sm-00-phd-03-says-we-are-in-the-middle-of-a-computing-revolution": {
+    "slug": "news/ai-research/at-mit-dario-gil-sm-00-phd-03-says-we-are-in-the-middle-of-a-computing-revolution",
+    "meta_description": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”\",\n  \"description\": \"The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.\",\n  \"datePublished\": \"2026-12-10T21:24:18.797044+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:18.797044+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130\"\n  },\n  \"url\": \"https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:45.541696+00:00"
   },
   "news/ai-research/augmenting-citizen-science-with-computer-vision-for-fish-monitoring": {
     "slug": "news/ai-research/augmenting-citizen-science-with-computer-vision-for-fish-monitoring",
@@ -1560,6 +1574,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-09T23:40:47.326381+00:00"
   },
+  "news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000": {
+    "slug": "news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000",
+    "meta_description": "Inkling 2 Mini came out last week and sets a new state of the art for local AI and smaller open-source models. With ~26B total parameters (3B...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000\",\n  \"description\": \"Inkling 2 Mini came out last week and sets a new state of the art for local AI and smaller open-source models. With ~26B total parameters (3B...\",\n  \"datePublished\": \"2026-12-10T21:24:17.385327+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:17.385327+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/inkling-2-mini-inference-hillclimb\"\n  },\n  \"url\": \"https://huggingface.co/blog/inkling-2-mini-inference-hillclimb\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:44.789484+00:00"
+  },
   "news/ai-research/hiro-acev2-simulating-extreme-weather-at-3-km-resolution-for-a-fraction-of-the-cost": {
     "slug": "news/ai-research/hiro-acev2-simulating-extreme-weather-at-3-km-resolution-for-a-fraction-of-the-cost",
     "meta_description": "🤗 Models | 📄 Paper | 📓 Tutorial notebooks | 🌎 Demo [](https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Y8t8GnfI2lUa40...",
@@ -1706,6 +1727,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How the metaverse can transform education\",\n  \"description\": \"Digital technologies have transformed education over the last two decades. I’m only in my 50s, but when I went to school the most technologically...\",\n  \"datePublished\": \"2025-11-12T22:51:26.357549+00:00\",\n  \"dateModified\": \"2025-11-12T22:51:26.357549+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://about.fb.com/news/2023/04/how-the-metaverse-can-transform-education\"\n  },\n  \"url\": \"https://about.fb.com/news/2023/04/how-the-metaverse-can-transform-education\"\n}",
     "agent_callout": "",
     "generated_at": "2025-11-13T00:30:05.715334+00:00"
+  },
+  "news/ai-research/how-to-build-and-maintain-an-agentic-evaluation": {
+    "slug": "news/ai-research/how-to-build-and-maintain-an-agentic-evaluation",
+    "meta_description": "AI evaluations help shape which systems people build, adopt, and trust. An evaluation gives a system tasks, checks its answers or actions, and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How to build and maintain an agentic evaluation\",\n  \"description\": \"AI evaluations help shape which systems people build, adopt, and trust. An evaluation gives a system tasks, checks its answers or actions, and...\",\n  \"datePublished\": \"2026-12-10T21:24:18.121259+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:18.121259+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/agentic-evals\"\n  },\n  \"url\": \"https://huggingface.co/blog/agentic-evals\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:45.166449+00:00"
   },
   "news/ai-research/how-to-build-scalable-web-apps-with-openai-s-privacy-filter": {
     "slug": "news/ai-research/how-to-build-scalable-web-apps-with-openai-s-privacy-filter",
@@ -2161,6 +2189,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development\",\n  \"description\": \"Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support...\",\n  \"datePublished\": \"2026-11-16T17:56:35.466816+00:00\",\n  \"dateModified\": \"2026-11-16T17:56:35.466816+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://importai.substack.com/p/import-ai-481-ai-sub-contractors\"\n  },\n  \"url\": \"https://importai.substack.com/p/import-ai-481-ai-sub-contractors\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-16T17:56:58.471947+00:00"
+  },
+  "news/ai-research/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-lab-s-ai-science-benchmark": {
+    "slug": "news/ai-research/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-lab-s-ai-science-benchmark",
+    "meta_description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Chinese researchers...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark\",\n  \"description\": \"Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Chinese researchers...\",\n  \"datePublished\": \"2026-12-10T21:24:18.500509+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:18.500509+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks\"\n  },\n  \"url\": \"https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:46.315090+00:00"
   },
   "news/ai-research/importai-449-llms-training-other-llms-72b-distributed-training-run-computer-vision-is-harder-than-generative-text": {
     "slug": "news/ai-research/importai-449-llms-training-other-llms-72b-distributed-training-run-computer-vision-is-harder-than-generative-text",
@@ -5228,6 +5263,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-23T04:03:05.341769+00:00"
   },
+  "news/ai-security/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day": {
+    "slug": "news/ai-security/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day",
+    "meta_description": "Amazon says autonomous AI agents run by a China-linked threat actor found and exploited a zero-day vulnerability in MONAI Label, an open source...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day\",\n  \"description\": \"Amazon says autonomous AI agents run by a China-linked threat actor found and exploited a zero-day vulnerability in MONAI Label, an open source...\",\n  \"datePublished\": \"2026-12-10T21:24:01.663195+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:01.663195+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day\"\n  },\n  \"url\": \"https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:44.310581+00:00"
+  },
   "news/ai-security/amazon-exposes-years-long-gru-cyber-campaign-targeting-energy-and-cloud-infrastructure": {
     "slug": "news/ai-security/amazon-exposes-years-long-gru-cyber-campaign-targeting-energy-and-cloud-infrastructure",
     "meta_description": "Dec 16, 2025 Ravie Lakshmanan Cloud Security / Vulnerability Amazon's threat intelligence team has disclosed details of a \"years-long\" Russian...",
@@ -5822,6 +5864,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Attacker Targets 60,000 GitHub Repositories in Credential Theft Campaign\",\n  \"description\": \"An attacker has tested stolen access to more than 60,000 GitHub repositories and inserted credential-stealing code in thousands of them, several...\",\n  \"datePublished\": \"2026-11-15T06:22:23.082914+00:00\",\n  \"dateModified\": \"2026-11-15T06:22:23.082914+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/attacker-targets-60000-github-repositories-in-credential-theft-campaign\"\n  },\n  \"url\": \"https://www.securityweek.com/attacker-targets-60000-github-repositories-in-credential-theft-campaign\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-15T06:22:50.951779+00:00"
+  },
+  "news/ai-security/attackers-ai-agents-found-a-zero-day-in-medical-imaging-software-and-gained-root-access": {
+    "slug": "news/ai-security/attackers-ai-agents-found-a-zero-day-in-medical-imaging-software-and-gained-root-access",
+    "meta_description": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label , an open-source medical imaging server,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access\",\n  \"description\": \"Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label , an open-source medical imaging server,...\",\n  \"datePublished\": \"2026-12-10T21:24:00.018095+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:00.018095+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:43.425222+00:00"
   },
   "news/ai-security/attackers-bypass-wafs-to-exploit-oracle-peoplesoft-flaw-and-deploy-web-shells": {
     "slug": "news/ai-security/attackers-bypass-wafs-to-exploit-oracle-peoplesoft-flaw-and-deploy-web-shells",
@@ -7642,6 +7691,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CTM360 Exposes a Global WhatsApp Hijacking Campaign: HackOnChat\",\n  \"description\": \"Nov 20, 2025 The Hacker News Online Fraud / Web Security CTM360 has identified a rapidly expanding WhatsApp account-hacking campaign targeting...\",\n  \"datePublished\": \"2025-11-21T00:00:08.414956+00:00\",\n  \"dateModified\": \"2025-11-21T00:00:08.414956+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/11/ctm360-exposes-global-whatsapp.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/11/ctm360-exposes-global-whatsapp.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:19.028606+00:00"
+  },
+  "news/ai-security/cto-of-ransomwarehelp-indicted-for-wire-fraud": {
+    "slug": "news/ai-security/cto-of-ransomwarehelp-indicted-for-wire-fraud",
+    "meta_description": "The chief technology officer and co-founder of ransomwarehelp.com , a six year old Florida business that claimed to use “advanced cryptographic...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CTO of ‘RansomwareHelp’ Indicted for Wire Fraud\",\n  \"description\": \"The chief technology officer and co-founder of ransomwarehelp.com , a six year old Florida business that claimed to use “advanced cryptographic...\",\n  \"datePublished\": \"2026-12-10T21:24:01.300438+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:01.300438+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:43.927302+00:00"
   },
   "news/ai-security/curl-patches-http-2-upload-flaw-after-poc-demonstrates-client-side-code-execution": {
     "slug": "news/ai-security/curl-patches-http-2-upload-flaw-after-poc-demonstrates-client-side-code-execution",
@@ -9707,6 +9763,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network\",\n  \"description\": \"Ravie Lakshmanan Nov 20, 2026 Vulnerability / Network Security Threat actors have been observed exploiting a recently disclosed critical security...\",\n  \"datePublished\": \"2026-11-21T22:27:10.417245+00:00\",\n  \"dateModified\": \"2026-11-21T22:27:10.417245+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-21T22:27:41.734280+00:00"
+  },
+  "news/ai-security/hackers-exploit-critical-vmware-cisco-and-apache-flaws-as-espionage-attacks-emerge": {
+    "slug": "news/ai-security/hackers-exploit-critical-vmware-cisco-and-apache-flaws-as-espionage-attacks-emerge",
+    "meta_description": "Ravie Lakshmanan Nov 21, 2026 Vulnerability / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge\",\n  \"description\": \"Ravie Lakshmanan Nov 21, 2026 Vulnerability / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added...\",\n  \"datePublished\": \"2026-12-10T21:24:00.837641+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:00.837641+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:43.023844+00:00"
   },
   "news/ai-security/hackers-exploit-cve-2025-32975-cvss-10-0-to-hijack-unpatched-quest-kace-sma-systems": {
     "slug": "news/ai-security/hackers-exploit-cve-2025-32975-cvss-10-0-to-hijack-unpatched-quest-kace-sma-systems",
@@ -15987,6 +16050,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-05T01:06:32.591855+00:00"
   },
+  "news/ai-security/signal-blocks-ai-agents-from-reading-private-chats-via-screenshots-on-android-and-ios": {
+    "slug": "news/ai-security/signal-blocks-ai-agents-from-reading-private-chats-via-screenshots-on-android-and-ios",
+    "meta_description": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS\",\n  \"description\": \"Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on...\",\n  \"datePublished\": \"2026-12-10T21:24:00.462361+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:00.462361+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:42.655826+00:00"
+  },
   "news/ai-security/signal-vulnerability-lets-malicious-callers-block-hang-ups": {
     "slug": "news/ai-security/signal-vulnerability-lets-malicious-callers-block-hang-ups",
     "meta_description": "Signal has resolved a critical-severity vulnerability that could allow a malicious caller to keep audio and video tracks enabled even after the...",
@@ -21377,6 +21447,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-13T03:11:35.539287+00:00"
   },
+  "news/comp-journalism/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents": {
+    "slug": "news/comp-journalism/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents",
+    "meta_description": "The idea of newsrooms run by AI agents might be a nightmare for many journalists. But these newsrooms are no longer hypotheticals.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Inside the rise of AI-native newsrooms run by autonomous agents\",\n  \"description\": \"The idea of newsrooms run by AI agents might be a nightmare for many journalists. But these newsrooms are no longer hypotheticals.\",\n  \"datePublished\": \"2026-12-10T21:24:36.517636+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:36.517636+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:46.672763+00:00"
+  },
   "news/comp-journalism/inside-the-secretive-contradictory-world-of-campaign-ads-funded-by-ai-super-pacs": {
     "slug": "news/comp-journalism/inside-the-secretive-contradictory-world-of-campaign-ads-funded-by-ai-super-pacs",
     "meta_description": "Sign up here to receive Bellingcat’s biggest investigations by email as soon as they are published . Become a member and support our work here .",
@@ -21776,6 +21853,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:11.463866+00:00"
   },
+  "news/comp-journalism/long-form-reporting-title-dispatch-launches-broadsheet-newspaper": {
+    "slug": "news/comp-journalism/long-form-reporting-title-dispatch-launches-broadsheet-newspaper",
+    "meta_description": "Long-form investigations title Dispatch is expanding into print with the launch of a broadsheet edition on newsprint. The UK-based title was...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Long-form reporting title Dispatch launches broadsheet newspaper\",\n  \"description\": \"Long-form investigations title Dispatch is expanding into print with the launch of a broadsheet edition on newsprint. The UK-based title was...\",\n  \"datePublished\": \"2026-12-10T21:24:33.593770+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:33.593770+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/publishers/digital-journalism/long-form-reporting-title-dispatch-launches-broadsheet-newspaper\"\n  },\n  \"url\": \"https://pressgazette.co.uk/publishers/digital-journalism/long-form-reporting-title-dispatch-launches-broadsheet-newspaper\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:47.055596+00:00"
+  },
   "news/comp-journalism/longtime-big-issue-deputy-becomes-editor": {
     "slug": "news/comp-journalism/longtime-big-issue-deputy-becomes-editor",
     "meta_description": "Steven MacKenzie. Picture: The Big Issue Weekly street newspaper Big Issue has promoted deputy editor Steven MacKenzie to editor.",
@@ -21789,6 +21873,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Made in the USA: How American-Built Weapons Have Wrought Destruction in Gaza\",\n  \"description\": \"To stay up to date on our latest investigations, join Bellingcat’s WhatsApp channel here On the night of Jan. 7 this year, three 250-pound bombs...\",\n  \"datePublished\": \"2026-03-03T00:17:57.496355+00:00\",\n  \"dateModified\": \"2026-03-03T00:17:57.496355+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/news/2026/02/04/made-in-the-usa-how-american-built-weapons-have-wrought-destruction-in-gaza\"\n  },\n  \"url\": \"https://www.bellingcat.com/news/2026/02/04/made-in-the-usa-how-american-built-weapons-have-wrought-destruction-in-gaza\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-05T01:07:24.749999+00:00"
+  },
+  "news/comp-journalism/made-night-shifts-a-joy-ex-daily-mail-night-news-editor-pat-mullarkey-dies-aged-97": {
+    "slug": "news/comp-journalism/made-night-shifts-a-joy-ex-daily-mail-night-news-editor-pat-mullarkey-dies-aged-97",
+    "meta_description": "This image shows signs of AI manipulation and/or human editing Pat Mullarkey. Picture: Submitted Pat Mullarkey, former deputy night news editor of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Made night shifts a ‘joy’: Ex-Daily Mail night news editor Pat Mullarkey dies aged 97\",\n  \"description\": \"This image shows signs of AI manipulation and/or human editing Pat Mullarkey. Picture: Submitted Pat Mullarkey, former deputy night news editor of...\",\n  \"datePublished\": \"2026-12-10T21:24:34.773288+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:34.773288+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/the-wire/obituaries/made-night-shifts-a-joy-ex-daily-mail-night-news-editor-pat-mullarkey-dies-aged-97\"\n  },\n  \"url\": \"https://pressgazette.co.uk/the-wire/obituaries/made-night-shifts-a-joy-ex-daily-mail-night-news-editor-pat-mullarkey-dies-aged-97\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:47.547597+00:00"
   },
   "news/comp-journalism/mag-giant-hearst-uk-returns-to-revenue-growth-after-three-years-of-decline": {
     "slug": "news/comp-journalism/mag-giant-hearst-uk-returns-to-revenue-growth-after-three-years-of-decline",
@@ -22146,6 +22237,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Named: 50 ‘experts’ and linked brands publishers should treat with caution\",\n  \"description\": \"Press Gazette today names more than 50 apparently fake experts who have offered commentary to the British press in recent years and featured more...\",\n  \"datePublished\": \"2026-01-09T16:15:43.567029+00:00\",\n  \"dateModified\": \"2026-01-09T16:15:43.567029+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/named-50-experts-and-linked-brands-publishers-should-treat-with-caution\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/named-50-experts-and-linked-brands-publishers-should-treat-with-caution\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:25.966368+00:00"
+  },
+  "news/comp-journalism/named-and-remembered-113-uk-based-journalists-killed-doing-their-job-since-1945": {
+    "slug": "news/comp-journalism/named-and-remembered-113-uk-based-journalists-killed-doing-their-job-since-1945",
+    "meta_description": "Some of the journalists killed while doing their job. From top left: Martin O’Hagan, Lyra Mckee, Georgi Markov, Farzad Bazoft, Marie Colvin, John...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Named and remembered: 113 UK-based journalists killed doing their job since 1945\",\n  \"description\": \"Some of the journalists killed while doing their job. From top left: Martin O’Hagan, Lyra Mckee, Georgi Markov, Farzad Bazoft, Marie Colvin, John...\",\n  \"datePublished\": \"2026-12-10T21:24:31.599717+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:31.599717+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/uk-journalists-killed-since-1945\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/uk-journalists-killed-since-1945\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:48.306266+00:00"
   },
   "news/comp-journalism/national-newspaper-editors-unite-to-demand-anti-slapp-law": {
     "slug": "news/comp-journalism/national-newspaper-editors-unite-to-demand-anti-slapp-law",
@@ -22797,6 +22895,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Poster Boy: Sanctioned Kinahan Cartel Lieutenant Found Playing Padel in Dubai\",\n  \"description\": \"This article is the result of a collaboration with The Sunday Times. You can find their corresponding piece here . Every Friday evening, the...\",\n  \"datePublished\": \"2026-06-27T23:03:04.896279+00:00\",\n  \"dateModified\": \"2026-06-27T23:03:04.896279+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/news/2026/06/27/poster-boy-sanctioned-kinahan-cartel-lieutenant-found-playing-padel-in-dubai\"\n  },\n  \"url\": \"https://www.bellingcat.com/news/2026/06/27/poster-boy-sanctioned-kinahan-cartel-lieutenant-found-playing-padel-in-dubai\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-27T23:03:14.046758+00:00"
+  },
+  "news/comp-journalism/ppa-names-faversham-house-ceo-as-new-chair": {
+    "slug": "news/comp-journalism/ppa-names-faversham-house-ceo-as-new-chair",
+    "meta_description": "The Professional Publishers Association has named Amanda Barnes, chief executive of independent media group Faversham House, as its new chair.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"PPA names Faversham House CEO as new chair\",\n  \"description\": \"The Professional Publishers Association has named Amanda Barnes, chief executive of independent media group Faversham House, as its new chair.\",\n  \"datePublished\": \"2026-12-10T21:24:32.352248+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:32.352248+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/the-wire/ppa-names-faversham-house-ceo-as-new-chair\"\n  },\n  \"url\": \"https://pressgazette.co.uk/the-wire/ppa-names-faversham-house-ceo-as-new-chair\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-10T21:24:47.919652+00:00"
   },
   "news/comp-journalism/pr-agency-linked-to-fake-forbes-websites-posts-articles-to-help-us-visa-applications": {
     "slug": "news/comp-journalism/pr-agency-linked-to-fake-forbes-websites-posts-articles-to-help-us-visa-applications",

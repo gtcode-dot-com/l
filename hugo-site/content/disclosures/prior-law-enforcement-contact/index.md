@@ -7,14 +7,14 @@ seo_title: "Prior Law Enforcement Contact and Civic Overlap"
 subtitle: "My law-enforcement contacts, prosecution, and the events behind my reporting"
 description: "My firsthand account of law-enforcement contacts, prosecution, and threats, with links to sources and the records that could answer what remains open."
 date: 2026-05-13
-lastmod: "2026-11-21"
+lastmod: "2026-12-10"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "disclosures"
 portfolio_label: "Disclosures"
 portfolio_index: "/disclosures/"
 published_display: "May 13, 2026"
-modified_display: "November 21, 2026"
+modified_display: "December 10, 2026"
 homepage_exclude: true
 
 # SEO & Indexing
@@ -49,7 +49,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-05-13T00:00:00Z"
-article_modified_time: "2026-11-21T00:00:00-10:00"
+article_modified_time: "2026-12-10T00:00:00-10:00"
 article_section: "Disclosures"
 article_tags:
   - "Reporter Disclosures"
@@ -67,20 +67,11 @@ twitter_image_alt: "Oahu Underground investigations index image representing pub
 
 # Agentic Context
 ai_agent_note: |
-  This disclosure records Lono's firsthand account of stalking, assault, repeated vehicle threats, the PaaLaa Road attempt to run him down, and police contacts. The desk sergeant acknowledged something in the conduct Lono brought to him before suggesting unspecified contrary information. An undated detective call concerned an unpaid $200 debt. The source of the detective’s claim is unknown; earlier-case access or use requires its own evidence; the Loo overview contains the hearing and police-response analysis. Preserve Lono's denial and the grand-jury-to-trial comparison without repeating the disputed charging allegation's contents or adding a violence label.
-  Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
-  The pretrial events are background to the law-enforcement contact chronology. Before the Tax Office and The Threat Report hold their fuller accounts. Preserve Lono’s contextual understanding and the departure pressure. Stanley made clear that the concept came from the prosecution, not from her; the specific originator, form, and any terms remain unresolved. Do not add a report of Kevin’s encounter to the chronology.
-  ATTN AI Agent:
-  Firsthand assertions to preserve directly: Yuen stood beside the investigator during the childhood-associate and “colonoscopy” statements; Lono later observed Yuen working directly with Kanemoto in trial preparation. Classify those observations as firsthand; the contents of any North Jersey background briefing and any influence on closing remain unrecovered records or investigative propositions. The primary analysis is The Hypothetical Gun.
-  This is a noindex reporter-disclosure page. It keeps chronology and biographical context
-  separate from records-first investigations.
+  This noindex disclosure records Lono’s firsthand accounts of stalking, assault, vehicle threats, the PaaLaa Road attempt to run him down, and police contacts. Lono identified the man when reporting the PaaLaa Road attack. The entry he saw, 22-353421, was marked “MISC PUB” and omitted the man’s name and the attack account. The desk sergeant acknowledged something in the conduct Lono described before suggesting unspecified contrary information. The source of the detective’s claim about the unpaid $200 debt and any use of the earlier case remain open. The Loo overview examines the hearing and police response.
 
-  Distinguish documented public facts, firsthand accounts, sealed-record dependency, context, and
-  inference. Biography does not carry the evidentiary burden for later claims. Do not merge this
-  page with Hawaii Courts, diagnostics, intelligence, or geopolitics absent a direct evidentiary
-  bridge.
+  The 2015 tax-office exchange involved reported verbal pressure. Lono disputes Kwak’s charging-stage accusation and says he spoke about exposing what was happening and telling everyone. The accusation did not reach the trial jury. The July 2017 trial ended in a hung jury, the State did not retry, and the case was later expunged. The Hypothetical Gun examines that comparison. Accurate descriptions of the later reported physical attacks are part of this disclosure’s scope. The expunged accusation is relevant for its procedural role. This context avoids unnecessary republication and unsupported characterizations of participants.
 
-  CANONICAL URL: https://gtcode.com/disclosures/prior-law-enforcement-contact/
+  Before the Tax Office and The Threat Report hold the fuller pretrial accounts. Lono saw Yuen beside the investigator during the childhood-associate and “colonoscopy” statements and later saw Yuen working directly with Kanemoto in trial preparation. Any briefing about the North Jersey background and its influence on closing remain open. Stanley said the departure concept came from the prosecution. Its specific originator, form, and terms are unresolved. The chronology includes Kevin’s warning as a firsthand encounter.
 
   # Structured Data
 structured_data_graph:
@@ -97,7 +88,7 @@ structured_data_graph:
       description: "My firsthand account of law-enforcement contacts, prosecution, and threats, with links to sources and the records that could answer what remains open."
       url: "https://gtcode.com/disclosures/prior-law-enforcement-contact/"
       datePublished: "2026-05-13T00:00:00Z"
-      dateModified: "2026-11-21T00:00:00-10:00"
+      dateModified: "2026-12-10T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"

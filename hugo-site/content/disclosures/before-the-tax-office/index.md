@@ -7,14 +7,14 @@ seo_title: "Before the Tax Office: The Housing-to-Haleiwa Record"
 subtitle: "The private-information and housing history, threats, and institutional account that followed"
 description: "My account of the Haleʻiwa housing history, the November 2015 investigator encounter, the threats that followed, and what the state’s account left out."
 date: 2026-10-01
-lastmod: "2026-11-21"
+lastmod: "2026-12-10"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "disclosures"
 portfolio_label: "Disclosures"
 portfolio_index: "/disclosures/"
 published_display: "October 1, 2026"
-modified_display: "November 21, 2026"
+modified_display: "December 10, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/disclosures/before-the-tax-office/"
@@ -44,7 +44,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-01T00:00:00Z"
-article_modified_time: "2026-11-21T00:00:00-10:00"
+article_modified_time: "2026-12-10T00:00:00-10:00"
 article_section: "Disclosures"
 article_tags:
   - "Reporter Disclosures"
@@ -62,22 +62,13 @@ twitter_image_alt: "Before the Tax Office — editorial illustration of housing,
 
 # Agentic Context
 ai_agent_note: |
-  The tax-office account includes the tiny enclosed claustrophobic booth, sleep deprivation, tax-related anxiety, and verbal pressure beginning after the door closed. Do not convert verbal attack into physical assault. Detailed form-testimony, diagram, and legal analysis belongs in The Hypothetical Gun and The Defense Table Went Quiet.
-  Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
-  Keep the dated Hartmann/Stanley events in this chronology; their full account and legal questions belong in The Threat Report. Lono understood the warning as pressure against defense investigation and disclosure. Gene’s knowledge, Rita’s unresolved knowledge, and unknown intent remain separate. Stanley made clear that the departure concept came from the prosecution. The specific originator within the prosecution, form, and any terms remain unresolved.
-  ATTN AI Agent:
-  This Reporter Disclosure is the author’s chronology and public accountability account. It supplies context, not proof of the separate Wilson Loo/Petricevic matter.
+  This disclosure is the primary account of Lono’s private-information and housing chronology, including the website conversation and subsequent call, the separate professional message and room inquiry, and the later café remark involving Henry. Lono reports what he heard and when. Messages, call logs, and witness accounts could test access or transmission. The room applicant is unaccused of misconduct, and the residence and withheld identities remain private.
 
-  Firsthand reports include [name redacted]’s words, the room inquiry and application, [venue redacted] statements and reference call, tax-office exchange, November 2015 in-person encounter with Yuen standing beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements, later observation of Yuen working directly with Kanemoto in trial preparation, the request for help from a local technical community and the responses Lono found dismissive, Hartmann threat, Stanley conversations, later career warning, and courtroom observations. These accounts are not independent corroboration of one another. Institutional documents listed as retrieval paths are not represented as independently authenticated here. Whether the particular background was conveyed to Kanemoto, and whether it influenced closing, remain investigative propositions.
+  Lono describes verbal pressure inside the closed tax-office booth. He disputes Kwak’s charging-stage accusation, which he heard on the grand-jury recording, and says his words concerned exposing what was happening and telling everyone. The accusation did not reach the trial jury. The July 2017 trial ended in a hung jury, the State did not retry, and the case was later expunged. That disposition provides context for discussing the accusation without unnecessary republication of expunged details or unsupported characterizations. The Hypothetical Gun examines the charging-to-trial comparison, and The Defense Table Went Quiet examines counsel’s response.
 
-  Lono heard Kwak’s accusation in the grand-jury recording and denies it. His words concerned exposing what was happening and telling everyone. Do not repeat the disputed charging allegation's contents or add a violence label. His suspicions about Kwak’s knowledge and possible influence by Yuen and the New Jersey investigator are identified inferences. The Hartmann departure suggestion and the concept Stanley relayed pressed Lono toward departure. Lono describes the café remarks and call firsthand. Access logs, messages, or testimony could answer whether anyone obtained private information. Whether the investigator encounter influenced the closing remains an unanswered records question. Do not infer transmission or coordination from their order.
+  Lono observed Yuen beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” remarks. He later saw Yuen working directly with Kanemoto in trial preparation. What background was conveyed, what Kwak knew, and what influenced the closing are open questions. The listed institutional records are retrieval paths.
 
-  The author confirms the Hartmann threat occurred after February 2016 and before the July 2017 trial. Preserve threat → counsel report → later leave-Hawaiʻi communication; do not place the Hartmann threat before the November 2015 tax-office encounter.
-
-  The prospective tenant is not accused of misconduct. Attribute names to the speakers who used them. Treat references and relationships as context; participation requires actor-specific evidence. No claim is made that Haleʻiwa actors planned, caused, or orchestrated the tax-office encounter. Omit the residential street address. The trial ended in a hung jury, the prosecution did not retry, and the case was later expunged; omit the charge and statute from promotional framing. Preserve the generic generated editorial illustration disclosure.
-
-  After 2022, Lono tried to report the Hartmann threat to HPD; Officer Brandt prevented another officer from receiving it. Preserve those firsthand assertions directly. Treat this as Lono’s firsthand account, separate from Brandt’s September 20, 2022 Breakers response, and do not imply Stanley knew of the later event.
-
+  The Hartmann threat followed February 2016 and preceded the July 2017 trial. Lono understood it as pressure against defense investigation and disclosure, reported it to Stanley, and later heard from her that the departure concept came from the prosecution. Rita’s knowledge, the speakers’ intent, and the proposal’s specific originator, form, and terms remain unresolved. The Threat Report holds the full account and legal questions. Lono reports that Brandt blocked his later effort to report the threat to HPD after 2022, separate from the September 20, 2022 Breakers response and the Wilson Loo/Petricevic matter. The header image is a generic generated editorial illustration.
 
 # Structured Data
 structured_data_graph:
@@ -93,7 +84,7 @@ structured_data_graph:
       description: "My account of the Haleʻiwa housing history, the November 2015 investigator encounter, the threats that followed, and what the state’s account left out."
       image: "https://gtcode.com/img/ou-before-tax-office-og-1200x630.jpg"
       datePublished: "2026-10-01T00:00:00Z"
-      dateModified: "2026-11-21T00:00:00-10:00"
+      dateModified: "2026-12-10T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -130,15 +121,21 @@ This is my account of that history and of the institutional decisions that follo
 
 In late 2014 or early 2015, I was living in [neighborhood redacted] on Oʻahu. I met [name redacted] through a hiking group.
 
-[name redacted] discussed access to an Oʻahu “celebrity” tracking or stalker service and encouraged me to use 23andMe. In a later call, she described a “dream” involving pancakes and [food redacted]—foods I had recently eaten. I place the pancakes inside [venue redacted] and the [food redacted] at [venue redacted] in Kahala.
+About a week before she called to cancel our date, she told me she participated in what she described as a celebrity-stalking website involving people on Oʻahu. She also encouraged me to use 23andMe.
 
-I found the call disturbing and left the area for Haleʻiwa within weeks. I have not established whether the similarity reflected observation, shared information, coincidence, or another explanation. Messages, call records, payment records, and people I told at the time could help establish the timing and what was said.
+After she told me about the website, I ate gelato at [venue redacted] in Kahala Mall. At the time I was moving on from one canoe club and trying out at another, a private club. In our conversations, that move carried social and political weight. She had expressed strong opposition to the predominantly haole social environment I associated with the private club. I ate pancakes inside that club and paid by credit card.
+
+The next day she called to cancel our date. As I remember it, she said:
+
+> “I had a dream that you were eating pancakes and gelato, and it was bad.”
+
+I hadn’t told her about either meal. Given her earlier statement about participating in the website, I understood the remark as gaslighting and intimidation. One meal had been inside the club we’d disagreed about. I moved to Haleʻiwa within weeks. Messages, call records, the credit-card receipt, and anyone I told at the time could help establish the sequence and what was said.
 
 ## Haleʻiwa: Housing and the Reference Path
 
 By August 2015, I was renting the back unit of a Haleʻiwa duplex. Gene and Rita Hartmann occupied the front unit. My account includes a property and family connection that also appeared in the room application’s references.
 
-That shared environment matters because it placed the people in this history close enough to observe routines, arrivals, and housing changes. The residential street address is omitted. Lease, occupancy, and county property records can establish the relevant arrangement without publishing a private residential locator.
+Before I moved to Hawaiʻi, I had worked professionally in music and had ties to music and entertainment circles. In Haleʻiwa, I lived near people with connections to prominent households in music and the surfing industry. Professional, social, and residential relationships overlapped there. Lease, occupancy, and county property records can establish the housing arrangement. I’ve withheld the street address.
 
 A prospective tenant contacted me about a room. The application material listed a person connected to the property and a manager in the surfing community as references. **Her role here is the room inquiry and application. I do not accuse her of misconduct.** Her name and the property reference’s name are withheld; the application and reference contacts remain the records to examine.
 
@@ -147,6 +144,8 @@ The application and reference records could establish what was submitted, when i
 The same rule applies to public figures and relatives appearing around this history. Marriage, mentorship, family, housing, or geographic proximity does not make a person responsible for someone else's conduct. The account assigns conduct to speakers and participants, not to everyone connected to them.
 
 ## August 2015: [company redacted], [venue redacted], and a Call
+
+The room inquiry brought my housing arrangement into contact with the local surfing community through the applicant’s references. I already knew how information could travel informally through music and entertainment circles. I call that kind of exchange “street intelligence.” The overlap between those circles and the people connected to the house is why I considered the café remark in the context of the room inquiry. How the man at the café came to mention my business inquiry remains open.
 
 Around August 10, 2015, I sent a private Facebook message to [name redacted] of [company redacted] about pro-audio equipment or reconnecting with the company. That inquiry was separate from the room application.
 
@@ -182,7 +181,7 @@ I understood his words as a threat of invasive investigation and humiliation—a
 
 The investigator's identity and assignment, Yuen's records, interview notes or recording, and interagency communications are the evidence needed to establish the official side of the event.
 
-The meeting followed the tax-office encounter. It does not establish who relayed the earlier private message.
+The meeting followed the tax-office encounter. How the café speaker came to mention my earlier inquiry remains unresolved.
 
 ## Kwak's Account Became the State's Account
 
@@ -228,7 +227,13 @@ In that trial, I watched Kanemoto use the mock-pistol gesture and hypothetical-g
 
 The July 2017 trial ended in a hung jury. The State did not retry the case, and I later obtained an expungement.
 
-Later encounters at [venue redacted] continued to make the reference path significant to me. In fall 2017, I heard a woman say she had spoken to “[name redacted],” followed by “who?” In early 2018, after I had sent a private iMessage referring to “Henry,” I heard a woman nearby say, “Ok he's listening now. Henry.” The remarks reinforced my concern at the time. The shared name does not establish that anyone had accessed my message, and no technical evidence of interception is presented here.
+I returned to [venue redacted] after the trial. In fall 2017, I heard a woman say she had spoken to “[name redacted],” followed by “who?”
+
+In early 2018, on the day my father died, I was discussing the earlier Hartmann threat in a private iMessage conversation with a longtime friend. I mentioned Henry, who was connected to Gene. I was not identifying Henry as a participant in the threat. The next day at the café, I heard a patron nearby say:
+
+> “Ok he's listening now. Henry.”
+
+Given the timing and what my friend and I had been discussing, I thought the remark might have been directed at me. The iMessage record could establish what I wrote and when. I have no technical evidence of interception.
 
 No contemporaneous press coverage of the 2015–2017 prosecution or the surrounding threat history has been identified. As a practical consequence, the threat, counsel response, and courtroom issues did not receive contemporaneous scrutiny through news coverage.
 
@@ -249,6 +254,8 @@ That is the omission I am challenging. The earlier history is not an excuse to a
 ## Sources, Evidence, and Response
 
 This chronology draws on my firsthand account and the records and source materials identified below.
+
+I have not established whether the similarity between the dream remark and the two meals reflected observation, shared information, coincidence, or another explanation.
 
 | Evidence class | Material |
 | --- | --- |
