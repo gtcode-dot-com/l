@@ -559,6 +559,13 @@
     "agent_callout": "",
     "generated_at": "2025-11-13T00:30:14.318018+00:00"
   },
+  "news/ai-research/autofa-towards-targeted-ai-improvement": {
+    "slug": "news/ai-research/autofa-towards-targeted-ai-improvement",
+    "meta_description": "An evaluation score tells us how often a model fails, but not how or why . A failed task looks the same in aggregate metrics whether the model...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AutoFA: Towards Targeted AI Improvement\",\n  \"description\": \"An evaluation score tells us how often a model fails, but not how or why . A failed task looks the same in aggregate metrics whether the model...\",\n  \"datePublished\": \"2026-12-11T05:13:44.471555+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:44.471555+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/nvidia/autofa\"\n  },\n  \"url\": \"https://huggingface.co/blog/nvidia/autofa\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:14.812612+00:00"
+  },
   "news/ai-research/autosynthdata-generating-training-data-for-enterprise-agents": {
     "slug": "news/ai-research/autosynthdata-generating-training-data-for-enterprise-agents",
     "meta_description": "[](https://cdn-uploads.huggingface.co/production/uploads/68642da9885da181fde1ad70/mlI168havBLGXY2qbd4ud.png) Enterprises need agents that work...",
@@ -1020,6 +1027,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Ecom-RLVE: Adaptive Verifiable Environments for E-Commerce Conversational Agents\",\n  \"description\": \"> TL;DR > — We extend the RLVE framework from single-turn reasoning puzzles to > multi-turn, tool-augmented e-commerce conversations > .\",\n  \"datePublished\": \"2026-04-17T14:15:48.124504+00:00\",\n  \"dateModified\": \"2026-04-17T14:15:48.124504+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ecom-rlve\"\n  },\n  \"url\": \"https://huggingface.co/blog/ecom-rlve\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-17T14:16:26.724138+00:00"
+  },
+  "news/ai-research/edge-ai-in-wonderland": {
+    "slug": "news/ai-research/edge-ai-in-wonderland",
+    "meta_description": "If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML!). And if you ask me why, the answer is...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Edge AI in wonderland\",\n  \"description\": \"If you know me, you probably already know how passionate I am about edge AI (and, of course, tinyML!). And if you ask me why, the answer is...\",\n  \"datePublished\": \"2026-12-11T05:13:45.002372+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:45.002372+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/Arm/edge-ai-in-wonderland\"\n  },\n  \"url\": \"https://huggingface.co/blog/Arm/edge-ai-in-wonderland\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:13.579118+00:00"
   },
   "news/ai-research/egyptian-and-nigerian-english-join-the-open-asr-leaderboard": {
     "slug": "news/ai-research/egyptian-and-nigerian-english-join-the-open-asr-leaderboard",
@@ -1503,6 +1517,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Granite 4.2 LLMs: How They're Built\",\n  \"description\": \"A technical walkthrough of how we built the Granite 4.2 reasoning model family. Authors: Granite Team, IBM --- TL;DR: Granite 4.\",\n  \"datePublished\": \"2026-09-29T00:31:13.822965+00:00\",\n  \"dateModified\": \"2026-09-29T00:31:13.822965+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-granite/granite-4-2\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-granite/granite-4-2\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-29T00:32:01.498934+00:00"
+  },
+  "news/ai-research/granite-docling-v2-compact-vision-language-models-for-end-to-end-document-conversion": {
+    "slug": "news/ai-research/granite-docling-v2-compact-vision-language-models-for-end-to-end-document-conversion",
+    "meta_description": "[](https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ovpGAmfIvfg7za3z1pD-.png) Documents are more than text.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion\",\n  \"description\": \"[](https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/ovpGAmfIvfg7za3z1pD-.png) Documents are more than text.\",\n  \"datePublished\": \"2026-12-11T05:13:43.994967+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:43.994967+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:13.043368+00:00"
   },
   "news/ai-research/granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-32k-context-best-sub-100m-retrieval-quality": {
     "slug": "news/ai-research/granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-32k-context-best-sub-100m-retrieval-quality",
@@ -2224,6 +2245,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark\",\n  \"description\": \"Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Chinese researchers...\",\n  \"datePublished\": \"2026-12-10T21:24:18.500509+00:00\",\n  \"dateModified\": \"2026-12-10T21:24:18.500509+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks\"\n  },\n  \"url\": \"https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-10T21:24:46.315090+00:00"
+  },
+  "news/ai-research/import-ai-483-google-s-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method": {
+    "slug": "news/ai-research/import-ai-483-google-s-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method",
+    "meta_description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. WorldLeague says powerful...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method\",\n  \"description\": \"Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. WorldLeague says powerful...\",\n  \"datePublished\": \"2026-12-11T05:13:45.315579+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:45.315579+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://importai.substack.com/p/import-ai-483-googles-self-healing\"\n  },\n  \"url\": \"https://importai.substack.com/p/import-ai-483-googles-self-healing\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:14.412080+00:00"
   },
   "news/ai-research/importai-449-llms-training-other-llms-72b-distributed-training-run-computer-vision-is-harder-than-generative-text": {
     "slug": "news/ai-research/importai-449-llms-training-other-llms-72b-distributed-training-run-computer-vision-is-harder-than-generative-text",
@@ -3806,6 +3834,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"State of Open Models: Summer 2026 Observations\",\n  \"description\": \"In the AI world, time feels compressed. A few months after our spring report in our biannual analysis worked through the ecosystem, there are...\",\n  \"datePublished\": \"2026-09-27T18:35:54.434472+00:00\",\n  \"dateModified\": \"2026-09-27T18:35:54.434472+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/state-of-open-models-summer-2026\"\n  },\n  \"url\": \"https://huggingface.co/blog/state-of-open-models-summer-2026\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-27T18:36:41.074979+00:00"
+  },
+  "news/ai-research/state-of-open-source-on-hugging-face-fall-2026": {
+    "slug": "news/ai-research/state-of-open-source-on-hugging-face-fall-2026",
+    "meta_description": "This post examines the open source AI landscape overall and highlights changes since Summer 2026. Our regular State of Open Source required...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"State of Open Source on Hugging Face: Fall 2026\",\n  \"description\": \"This post examines the open source AI landscape overall and highlights changes since Summer 2026. Our regular State of Open Source required...\",\n  \"datePublished\": \"2026-12-11T05:13:43.474934+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:43.474934+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026\"\n  },\n  \"url\": \"https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:13.954541+00:00"
   },
   "news/ai-research/state-of-open-source-on-hugging-face-spring-2026": {
     "slug": "news/ai-research/state-of-open-source-on-hugging-face-spring-2026",
@@ -8958,6 +8993,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Friday Squid Blogging: Giant Squid Eating a Diamondback Squid\",\n  \"description\": \"I have no context for this video —it’s from Reddit—but one of the commenters adds some context: > Hey everyone, squid biologist here!\",\n  \"datePublished\": \"2025-12-15T12:03:11.069398+00:00\",\n  \"dateModified\": \"2025-12-15T12:03:11.069398+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2025/12/friday-squid-blogging-giant-squid-eating-a-diamondback-squid.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2025/12/friday-squid-blogging-giant-squid-eating-a-diamondback-squid.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:29.360283+00:00"
+  },
+  "news/ai-security/friday-squid-blogging-giant-squid-in-newfoundland": {
+    "slug": "news/ai-security/friday-squid-blogging-giant-squid-in-newfoundland",
+    "meta_description": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Friday Squid Blogging: Giant Squid in Newfoundland\",\n  \"description\": \"The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t...\",\n  \"datePublished\": \"2026-12-11T05:13:22.996380+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:22.996380+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:12.154210+00:00"
   },
   "news/ai-security/friday-squid-blogging-giant-squid-in-the-star-trek-universe": {
     "slug": "news/ai-security/friday-squid-blogging-giant-squid-in-the-star-trek-universe",
@@ -15203,6 +15245,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T04:42:49.975932+00:00"
   },
+  "news/ai-security/recent-outages-have-economic-causes": {
+    "slug": "news/ai-security/recent-outages-have-economic-causes",
+    "meta_description": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Recent Outages Have Economic Causes\",\n  \"description\": \"This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .\",\n  \"datePublished\": \"2026-12-11T05:13:23.523559+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:23.523559+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:12.615136+00:00"
+  },
   "news/ai-security/recent-unrealircd-vulnerability-exploited-in-attacks": {
     "slug": "news/ai-security/recent-unrealircd-vulnerability-exploited-in-attacks",
     "meta_description": "Threat actors started exploiting a high-severity vulnerability in the open source Internet Relay Chat (IRC) server UnrealIRCd one day after public...",
@@ -16470,6 +16519,13 @@
     "agent_callout": "",
     "generated_at": "2025-11-13T00:28:01.226029+00:00"
   },
+  "news/ai-security/switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-operators": {
+    "slug": "news/ai-security/switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-operators",
+    "meta_description": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators\",\n  \"description\": \"Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the...\",\n  \"datePublished\": \"2026-12-11T05:13:21.511342+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:21.511342+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:11.691093+00:00"
+  },
   "news/ai-security/systembc-c2-server-reveals-1570-victims-in-the-gentlemen-ransomware-operation": {
     "slug": "news/ai-security/systembc-c2-server-reveals-1570-victims-in-the-gentlemen-ransomware-operation",
     "meta_description": "Threat actors associated with The Gentlemen ransomware‑as‑a‑service (RaaS) operation have been observed attempting to deploy a known proxy malware...",
@@ -17008,6 +17064,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Threat Intelligence Alone Won't Close the Exploitation Gap\",\n  \"description\": \"The Hacker News Sep 16, 2026 Threat Intelligence / Security Validation A leaked credential shows up in a criminal marketplace, or a vulnerability...\",\n  \"datePublished\": \"2026-10-02T01:11:32.493487+00:00\",\n  \"dateModified\": \"2026-10-02T01:11:32.493487+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/09/threat-intelligence-alone-wont-close.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/09/threat-intelligence-alone-wont-close.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-02T01:12:58.571529+00:00"
+  },
+  "news/ai-security/threatsday-10m-nginx-services-at-risk-250-malicious-extensions-ai-server-hijacking-17-more-stories": {
+    "slug": "news/ai-security/threatsday-10m-nginx-services-at-risk-250-malicious-extensions-ai-server-hijacking-17-more-stories",
+    "meta_description": "Ravie Lakshmanan Nov 26, 2026 Hacking News / Cybersecurity News A website can look perfectly fine to the person running it.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories\",\n  \"description\": \"Ravie Lakshmanan Nov 26, 2026 Hacking News / Cybersecurity News A website can look perfectly fine to the person running it.\",\n  \"datePublished\": \"2026-12-11T05:13:22.520389+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:22.520389+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:11.254396+00:00"
   },
   "news/ai-security/threatsday-59-linux-kernel-bugs-falcon-spyware-gsocket-backdoors-17-more-stories": {
     "slug": "news/ai-security/threatsday-59-linux-kernel-bugs-falcon-spyware-gsocket-backdoors-17-more-stories",
@@ -17799,6 +17862,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Unpatched AhsayCBS Vulnerabilities Exploited in the Wild\",\n  \"description\": \"The flaws, CVE-2026-105133 and CVE-2026-105134, allow attackers to bypass authentication and inject OS commands. By Ionut Arghire | October 9,...\",\n  \"datePublished\": \"2026-10-10T20:20:44.009536+00:00\",\n  \"dateModified\": \"2026-10-10T20:20:44.009536+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/unpatched-ahsaycbs-vulnerabilities-exploited-in-the-wild\"\n  },\n  \"url\": \"https://www.securityweek.com/unpatched-ahsaycbs-vulnerabilities-exploited-in-the-wild\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-10T20:21:28.191159+00:00"
+  },
+  "news/ai-security/unpatched-cacti-zero-day-enables-rce-in-just-four-http-requests-via-guest-access": {
+    "slug": "news/ai-security/unpatched-cacti-zero-day-enables-rce-in-just-four-http-requests-via-guest-access",
+    "meta_description": "Details have emerged about a new zero-day vulnerability in Cacti , an open-source network monitoring tool, that could be exploited to achieve...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access\",\n  \"description\": \"Details have emerged about a new zero-day vulnerability in Cacti , an open-source network monitoring tool, that could be exploited to achieve...\",\n  \"datePublished\": \"2026-12-11T05:13:22.054849+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:22.054849+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:10.917839+00:00"
   },
   "news/ai-security/unpatched-critical-lmcache-flaw-lets-unauthenticated-attackers-run-code-remotely": {
     "slug": "news/ai-security/unpatched-critical-lmcache-flaw-lets-unauthenticated-attackers-run-code-remotely",
@@ -21944,6 +22014,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-02T02:40:27.934782+00:00"
   },
+  "news/comp-journalism/louise-jury-whip-smart-culture-journalist-with-little-time-for-egoistic-male-celebrities": {
+    "slug": "news/comp-journalism/louise-jury-whip-smart-culture-journalist-with-little-time-for-egoistic-male-celebrities",
+    "meta_description": "Arts and culture journalist Louise Jury has died aged 60 from glioblastoma, a rare and aggressive form of brain cancer. Jury grew up in Somerset,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Louise Jury: ‘Whip smart’ culture journalist with ‘little time for egoistic male celebrities’\",\n  \"description\": \"Arts and culture journalist Louise Jury has died aged 60 from glioblastoma, a rare and aggressive form of brain cancer. Jury grew up in Somerset,...\",\n  \"datePublished\": \"2026-12-11T05:14:01.039290+00:00\",\n  \"dateModified\": \"2026-12-11T05:14:01.039290+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/the-wire/obituaries/louise-jury-whip-smart-culture-journalist-with-little-time-for-egoistic-male-celebrities\"\n  },\n  \"url\": \"https://pressgazette.co.uk/the-wire/obituaries/louise-jury-whip-smart-culture-journalist-with-little-time-for-egoistic-male-celebrities\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:16.385671+00:00"
+  },
   "news/comp-journalism/made-in-the-usa-how-american-built-weapons-have-wrought-destruction-in-gaza": {
     "slug": "news/comp-journalism/made-in-the-usa-how-american-built-weapons-have-wrought-destruction-in-gaza",
     "meta_description": "To stay up to date on our latest investigations, join Bellingcat’s WhatsApp channel here On the night of Jan. 7 this year, three 250-pound bombs...",
@@ -22223,6 +22300,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mirror publisher seeks legal disclosures to prove 61 hacking claims are out of time\",\n  \"description\": \"Daily Mirror front page on 28 November 2023 Mirror publisher Reach is hoping that 61 outstanding privacy claims relating to allegations of illegal...\",\n  \"datePublished\": \"2026-01-09T14:15:43.017311+00:00\",\n  \"dateModified\": \"2026-01-09T14:15:43.017311+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/media_law/mirror-publisher-seeks-legal-disclosures-to-prove-61-hacking-claims-are-out-of-time\"\n  },\n  \"url\": \"https://pressgazette.co.uk/media_law/mirror-publisher-seeks-legal-disclosures-to-prove-61-hacking-claims-are-out-of-time\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:15.449897+00:00"
+  },
+  "news/comp-journalism/misan-harriman-coverage-times-and-mail-cleared-by-ipso-but-express-in-accuracy-breach": {
+    "slug": "news/comp-journalism/misan-harriman-coverage-times-and-mail-cleared-by-ipso-but-express-in-accuracy-breach",
+    "meta_description": "Image verified as human made Misan Harriman speaking at a vigil for Jason Arday organised by Stand Up to Racism in Trafalgar Square, London on 17...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Misan Harriman coverage: Times and Mail cleared by IPSO but Express in accuracy breach\",\n  \"description\": \"Image verified as human made Misan Harriman speaking at a vigil for Jason Arday organised by Stand Up to Racism in Trafalgar Square, London on 17...\",\n  \"datePublished\": \"2026-12-11T05:14:01.941150+00:00\",\n  \"dateModified\": \"2026-12-11T05:14:01.941150+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/the-wire/newspaper-corrections-media-mistakes-errors-legal/misan-harriman-coverage-times-and-mail-cleared-by-ipso-but-express-in-accuracy-breach\"\n  },\n  \"url\": \"https://pressgazette.co.uk/the-wire/newspaper-corrections-media-mistakes-errors-legal/misan-harriman-coverage-times-and-mail-cleared-by-ipso-but-express-in-accuracy-breach\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:15.650151+00:00"
   },
   "news/comp-journalism/misinformation-accompanies-us-expansion-of-boosters": {
     "slug": "news/comp-journalism/misinformation-accompanies-us-expansion-of-boosters",
@@ -22756,6 +22840,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-08T08:37:40.561021+00:00"
   },
+  "news/comp-journalism/observer-and-channel-4-defend-decision-to-platform-huw-edwards": {
+    "slug": "news/comp-journalism/observer-and-channel-4-defend-decision-to-platform-huw-edwards",
+    "meta_description": "Update (2/12/26): Channel 4’s chief executive announced the decision to pull the documentary “Huw Edwards – Guilty” two hours before broadcast.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Observer and Channel 4 defend decision to platform Huw Edwards\",\n  \"description\": \"Update (2/12/26): Channel 4’s chief executive announced the decision to pull the documentary “Huw Edwards – Guilty” two hours before broadcast.\",\n  \"datePublished\": \"2026-12-11T05:14:04.611864+00:00\",\n  \"dateModified\": \"2026-12-11T05:14:04.611864+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/observer-and-channel-4-defend-decision-to-platform-huw-edwards\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/observer-and-channel-4-defend-decision-to-platform-huw-edwards\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:16.755513+00:00"
+  },
   "news/comp-journalism/observer-boss-says-title-on-plan-after-nine-months-at-tortoise": {
     "slug": "news/comp-journalism/observer-boss-says-title-on-plan-after-nine-months-at-tortoise",
     "meta_description": "The Observer’s new app promo. Picture: The Observer The Observer could not be in a “better, more positive position” to head into its first full...",
@@ -23113,6 +23204,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-02T02:40:52.179643+00:00"
   },
+  "news/comp-journalism/publisher-coalition-urges-tech-giant-ai-assistants-to-respect-blocks": {
+    "slug": "news/comp-journalism/publisher-coalition-urges-tech-giant-ai-assistants-to-respect-blocks",
+    "meta_description": "Five tech giants have been told by a major publishing coalition that crawlers for their AI assistants must respect bot blocks when they are...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Publisher coalition urges tech giant AI assistants to respect blocks\",\n  \"description\": \"Five tech giants have been told by a major publishing coalition that crawlers for their AI assistants must respect bot blocks when they are...\",\n  \"datePublished\": \"2026-12-11T05:13:59.743375+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:59.743375+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/platforms/publisher-coalition-urges-tech-giant-ai-assistants-to-respect-blocks\"\n  },\n  \"url\": \"https://pressgazette.co.uk/platforms/publisher-coalition-urges-tech-giant-ai-assistants-to-respect-blocks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:16.017618+00:00"
+  },
   "news/comp-journalism/publishers-at-press-gazette-us-conference-agree-blocking-is-best-strategy-for-bots": {
     "slug": "news/comp-journalism/publishers-at-press-gazette-us-conference-agree-blocking-is-best-strategy-for-bots",
     "meta_description": "Roundtable at Media Strategy Network USA event on 12 March. Picture: Nick Starichenko/Press Gazette Publishers should block AI training bots from...",
@@ -23301,6 +23399,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Research shows journalists rarely name weapons systems used in explosive attacks\",\n  \"description\": \"Launching a missile from a Heimars rocket launcher. Picture: Shutterstock/Anelo Journalists rarely name the explosive weapon used when reporting...\",\n  \"datePublished\": \"2026-01-27T10:15:41.765324+00:00\",\n  \"dateModified\": \"2026-01-27T10:15:41.765324+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/research-shows-journalists-rarely-name-weapons-systems-used-in-explosive-attacks\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/research-shows-journalists-rarely-name-weapons-systems-used-in-explosive-attacks\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:12.822908+00:00"
+  },
+  "news/comp-journalism/reuters-com-now-has-nearly-250000-paying-readers": {
+    "slug": "news/comp-journalism/reuters-com-now-has-nearly-250000-paying-readers",
+    "meta_description": "Image verified as human made Managing director of Reuters Professional Josh London speaking at Press Gazette’s Media Strategy Network USA event.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Reuters.com now has nearly 250,000 paying readers\",\n  \"description\": \"Image verified as human made Managing director of Reuters Professional Josh London speaking at Press Gazette’s Media Strategy Network USA event.\",\n  \"datePublished\": \"2026-12-11T05:14:03.141407+00:00\",\n  \"dateModified\": \"2026-12-11T05:14:03.141407+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/paywalls/reuters-com-now-has-nearly-250000-paying-readers\"\n  },\n  \"url\": \"https://pressgazette.co.uk/paywalls/reuters-com-now-has-nearly-250000-paying-readers\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T05:14:15.222537+00:00"
   },
   "news/comp-journalism/reuters-replaces-getty-as-agency-partner-for-70-year-itn-news-archive": {
     "slug": "news/comp-journalism/reuters-replaces-getty-as-agency-partner-for-70-year-itn-news-archive",
