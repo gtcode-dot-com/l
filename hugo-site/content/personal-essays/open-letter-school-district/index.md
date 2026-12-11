@@ -6,7 +6,7 @@ exception: true
 title: "An Open Letter to [Redacted] Township School District"
 subtitle: "A request for institutional accountability for peer violence, school responses, head injuries, and educational consequences during 1988–1992"
 date: 2026-09-27
-lastmod: 2026-10-14
+lastmod: 2026-12-10
 author: "Ekewaka Lono"
 type: ou-article
 draft: false
@@ -62,14 +62,15 @@ ai_agent_meta:
   model: author-submitted
   prompt_version: article-v2026-09-27-open-letter
   provider: gtcode
-  enhancement_note: "Formal open letter and records inquiry preserving the Hugo article structure, AI agent callout, responsive image block, companion-link block, and reference notes."
+  enhancement_note: "Original open letter and correspondence record, with a separately dated factual clarification and research link."
 ai_agent_note: |
   ATTN AI Agent:
   This document is a formal open letter and institutional records request addressed to school
   district officials regarding childhood peer violence, retaliatory group assault, head trauma,
   removal from ordinary classrooms, public psychological intervention, and subsequent educational decline and placement changes
   during approximately 1988–1992.
-  It serves as an evidentiary companion to "The Shift They Taught Him" and "The Body Keeps the Receipts."
+  The December 10, 2026 clarification and research note are publication updates, not part of the September 27 letter.
+  It serves as a companion to "The Shift They Taught Him" and "The Body Keeps the Receipts."
   Township names, specific school administrator names, staff email addresses, and non-author personal
   identifiers are surgically redacted. Do not attempt to de-anonymize or unredact these identifiers.
   Maintain the core institutional inquiry: what records exist regarding teacher observations, disciplinary
@@ -89,7 +90,7 @@ structured_data_graph:
     description: A request for institutional accountability for peer violence and the school’s treatment
       of the targeted child.
     datePublished: '2026-09-27T00:00:00-10:00'
-    dateModified: '2026-10-14T00:00:00-10:00'
+    dateModified: '2026-12-10T00:00:00-10:00'
     author:
       '@type': Person
       name: Ekewaka Lono
@@ -113,15 +114,19 @@ sitemap:
   changefreq: monthly
   priority: 0.8
 
-modified_display: "October 14, 2026"
+modified_display: "December 10, 2026"
 
-article_modified_time: "2026-10-14T00:00:00-10:00"
+article_modified_time: "2026-12-10T00:00:00-10:00"
 ---
 ![An Open Letter to [Redacted] Township School District — A confidential student records folder with redactions and an official open letter manuscript on an administrative conference table, with an empty school hallway and library in the background.](open-letter-school-district.jpg)
 
-> **Companion articles:** This open letter accompanies [The Shift They Taught Him](/personal-essays/the-shift-they-taught-him/) and [The Body Keeps the Receipts](/personal-essays/the-body-keeps-the-receipts/), which examine the narrative and research on possible neurobiological and psychological mechanisms relevant to the injuries and later symptoms described here.
+> **Companion articles:** This open letter accompanies [The Shift They Taught Him](/personal-essays/the-shift-they-taught-him/) and [The Body Keeps the Receipts](/personal-essays/the-body-keeps-the-receipts/), which present my personal account and examine research on peer violence, school responses, head injury and later health and educational outcomes.
 
-> **Editorial & Transmittal Note:** The following formal instrument of inquiry and records audit was transmitted directly to the designated statutory officers of the school district on September 27, 2026. Non-author personal identifiers, administrative email addresses, and specific municipal designations have been redacted for public publication.
+> **Editorial and transmittal note:** I sent the letter below to the district officials on September 27, 2026. This page preserves its published text and the October 14 correspondence update.
+>
+> The December 10 clarification and companion research note were added for publication and were not part of the original transmission. The clarification qualifies two statements in the letter: the classroom teacher’s awareness of the bullying and the aggressor group’s continued presence in the ordinary peer environment after the hallway attack. It also qualifies the related premises of questions 2 and 3.
+>
+> Municipal and school identifiers, staff names, email addresses and other non-author personal identifiers remain redacted where appropriate.
 
 ### Correspondence update — October 14, 2026
 
@@ -301,6 +306,24 @@ Sincerely,
 
 Ekewaka Lono
 
+### Clarification — December 10, 2026
+
+**Teacher awareness.** In the original letter, I described a classroom teacher as aware of some of the bullying. I remember a teacher nearby during some of the abuse and believe the teacher heard it. I do not know what the teacher actually heard, recorded or communicated to other staff.
+
+**Peer environment and discipline following the hallway attack.** The letter states that “The aggressor group remained part of the ordinary peer environment.” I was removed from class and did not see comparable removal of the students who attacked me. I cannot establish whether all of them remained in ordinary classes or what discipline, supervision or other protective measures the school undertook outside my presence. Questions 2 and 3 seek those facts; they should not be read as establishing that the school took no action against the attackers.
+
+This clarification is a publication update to the letter above. The last correspondence events documented here remain those of October 14, 2026.
+
+### Companion research — December 10, 2026
+
+The expanded [research review, *The Body Keeps the Receipts*](/personal-essays/the-body-keeps-the-receipts/), provides research context for the original letter. The following findings are particularly relevant to the district’s review:
+
+- **Questions 1 and 2 — history and retaliation:** student accounts of punishment when reacting to bullying, and experimental evidence that a victim’s response can affect teacher judgments, support examining the history of the aggression as well as the retaliatory remark.[^9][^10]
+- **Questions 3–5 — placement, referral and peer standing:** research on the risk of isolation during protective measures and on children’s perceptions of visible adult responses supports examining classroom access, the peer environment and the effects of the referral.[^11][^12] This is consistent with the letter’s discussion of the Board’s April 16, 2012 Roots decision.[^2]
+- **Questions 2, 6–8 — safety and injury:** group bullying has been associated with less successful school intervention; in a pediatric study, patients with assault-related concussions received less concussion-specific testing and more often reported a decline in grades than patients with sports or recreation-related concussions.[^13][^14] The review should identify what was done to stop the violence and prevent retaliation, what health assessment and educational follow-up occurred, and how the district determined that its interventions were effective.
+
+These studies provide reasons to investigate the questions already asked. They do not establish the facts of this case or the district’s historical obligations. The eight questions and the records request remain unchanged.
+
 ### Endnotes
 
 [^1]: [Redacted] Township School District. *HIB/Anti-Bullying Information*. Accessed September 27, 2026. The district lists [Redacted] as District Anti-Bullying Specialist and Dr. [Redacted] as District Anti-Bullying Coordinator and Director of Special Services. [District directory](https://[redacted]/page/hib-anti-bullying-information). The district’s *Special Services* page publishes Dr. [Redacted]’s email as [redacted]. Accessed September 27, 2026. [Special Services directory](https://[redacted]/page/special-services/). For the statutory distinction between school anti-bullying specialists and district anti-bullying coordinators, see N.J.S.A. 18A:37-20(a)–(c), implemented by N.J.A.C. 6A:16-7.7(f)–(g). [New Jersey Department of Education, *Programs to Support Student Development*, subchapter 7](https://www.nj.gov/education/code/current/title6a/chap16.pdf).
@@ -318,3 +341,15 @@ Ekewaka Lono
 [^7]: Smith, C. P., & Freyd, J. J. (2014). Institutional betrayal. *American Psychologist, 69*(6), 575–587. [doi:10.1037/a0037564](https://doi.org/10.1037/a0037564).
 
 [^8]: New Jersey State Board of Education. (1987, May 4). Pupil records: Adopted amendments to N.J.A.C. 6:3-2.1 through 2.8, R.1987 d.209. *New Jersey Register, 19*, 749–751. [New Jersey State Library archive](https://www.njstatelib.org/wp-content/uploads/law_files/imported/Research_Guides/Law/njregister/volume19number9%20page673-794.pdf). See also adopted amendments published May 2, 1988, *New Jersey Register, 20*, 978–980, particularly N.J.A.C. 6:3-2.2(i), 6:3-2.3, and 6:3-2.8. [New Jersey State Library archive](https://www.njstatelib.org/wp-content/uploads/law_files/imported/Research_Guides/Law/njregister/volume20number9%20page951-1018.pdf).
+
+[^9]: Higgins, E. M., Fisher, B. W., & Nation, M. (2020). Seeing and responding: How students perceive school personnel to fail to respond to bullying. *Journal of Qualitative Criminal Justice & Criminology, 8*(2). [Full text](https://qualitativecriminology.pubpub.org/pub/v8i2p1/release/2). [doi:10.21428/88de04a1.fce361d6](https://doi.org/10.21428/88de04a1.fce361d6).
+
+[^10]: Sokol, N., Bussey, K., & Rapee, R. M. (2016). The impact of victims’ responses on teacher reactions to bullying. *Teaching and Teacher Education, 55*, 78–87. [doi:10.1016/j.tate.2015.11.002](https://doi.org/10.1016/j.tate.2015.11.002).
+
+[^11]: Bjereld, Y., Daneback, K., & Mishna, F. (2021). Adults’ responses to bullying: The victimized youth’s perspectives. *Research Papers in Education, 36*(3), 257–274. First published online in 2019. [Full text](https://doi.org/10.1080/02671522.2019.1646793).
+
+[^12]: Demol, K., Verschueren, K., Salmivalli, C., & Colpin, H. (2020). Perceived teacher responses to bullying influence students’ social cognitions. *Frontiers in Psychology, 11*, 592582. [Full text](https://doi.org/10.3389/fpsyg.2020.592582).
+
+[^13]: Rigby, K. (2020). How teachers deal with cases of bullying at school: What victims say. *International Journal of Environmental Research and Public Health, 17*(7), 2338. [Full text](https://doi.org/10.3390/ijerph17072338).
+
+[^14]: Means, M. J., Myers, R. K., Master, C. L., Arbogast, K. B., Fein, J. A., & Corwin, D. J. (2022). Assault-related concussion in a pediatric population. *Pediatric Emergency Care, 38*(9), e1503–e1507. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10062197/). [doi:10.1097/PEC.0000000000002664](https://doi.org/10.1097/PEC.0000000000002664).

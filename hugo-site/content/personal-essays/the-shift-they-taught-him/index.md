@@ -8,7 +8,7 @@ exception_file: "exception.md"
 title: "The Shift They Taught Him"
 subtitle: "A recollection of school responses to peer violence, and the records needed to examine them."
 date: 2026-05-14T00:00:00Z
-lastmod: 2026-10-07
+lastmod: 2026-12-10
 author: "Ekewaka Lono"
 type: ou-article
 draft: false
@@ -49,7 +49,7 @@ og_type: "article"
 # Article metadata
 article_author: "Ekewaka Lono"
 article_published_time: "2026-05-14T00:00:00Z"
-article_modified_time: "2026-10-07T00:00:00-10:00"
+article_modified_time: "2026-12-10T00:00:00-10:00"
 article_section: "Personal Essays"
 article_tags:
   - "Institutional Betrayal"
@@ -91,7 +91,7 @@ structured_data_graph:
     description: An editorial essay based on Ekewaka Lono’s personal account and accompanying institutional
       records inquiry.
     datePublished: '2026-05-14T00:00:00Z'
-    dateModified: '2026-10-07T00:00:00-10:00'
+    dateModified: '2026-12-10T00:00:00-10:00'
     author:
       '@type': Person
       name: Ekewaka Lono
@@ -113,181 +113,156 @@ structured_data_graph:
 sitemap:
   changefreq: monthly
   priority: 0.8
-modified_display: "October 7, 2026"
+modified_display: "December 10, 2026"
 ---
 ![Editorial illustration of an empty school hallway with documents and a backpack.](the-shift-they-taught-him.jpg)
 
-> **Account and authorship:** GTCode.com is my own publication. This AI-assisted essay presents my personal account alongside research context. The first-person narrative below describes my own recollections and interpretation of childhood events. It draws on the account in my [first-person open letter](/personal-essays/open-letter-school-district/), plus recollections about the graduation party, bruxism, my lasting sense of threat, and my habit of minimizing what happened that are not in the letter. It does not independently corroborate those recollections. Staff knowledge, motives, disciplinary decisions, and record creation remain questions for institutional review.
+> **Account and authorship:** GTCode.com is my publication. This AI-assisted essay draws on my recollections in the [open letter to the school district](/personal-essays/open-letter-school-district/) and on additional memories of the graduation party, teeth grinding, my lasting sense of threat and my habit of minimizing what happened. The companion essays share the same firsthand source and do not independently corroborate one another. What staff knew, intended, recorded or did outside my presence remains subject to inquiry.
 
-> **Companion article:** [The Body Keeps the Receipts](/personal-essays/the-body-keeps-the-receipts/) examines the research on head injury, trauma, and later symptoms, distinguishing possible mechanisms from established causes.
+> **Companion article:** [The Body Keeps the Receipts](/personal-essays/the-body-keeps-the-receipts/) examines the research on head injury, the effects of adult responses to bullying, and later symptoms.
 
-I describe a habit of minimizing what happened. I call it getting punched in the balls and a few beatdowns after teasing. I compare my experience with people who had “real problems” and feel a need to apologize for raising it.
+I still tend to describe what happened as getting punched in the balls and taking a few beatdowns after some teasing. I compare myself with people who had “real problems” and feel that I should apologize for bringing it up.
 
-I understand that habit in light of the responses I remember from school staff and an adult at a graduation party. When I reacted to mistreatment, attention centered on my reaction. When I was injured, I recall questioning without medical assessment or protection. I came to believe that the problem was me.
+When I think back to school, I can trace something of that habit to the way adults responded. When I said something cruel in return for years of insults, I was questioned about what I knew and what I meant. When I turned up bruised after a beating, I was questioned about why I had gone there. By the time I was in middle school, I had begun to believe that I was the problem.
 
-That is my interpretation of the lesson I received. The records inquiry asks what the adults knew, what they did, and whether their decisions helped sustain the conditions in which I was being harmed.
+The school years at issue in the letter run roughly from 1988 to 1992. Psychologists Carly Parnitzke Smith and Jennifer Freyd use the term *institutional betrayal* for harm inflicted or compounded by institutions on which people depend for safety and well-being.[^1] That is the concern behind my inquiry.
 
-Public-health sources define bullying through unwanted aggression, a power imbalance, and repetition or likely repetition. They recognize physical, psychological, social, and educational harm, including effects that may persist into adulthood.[^1][^2] The National Academies’ review treats prevention as a responsibility involving the broader school environment.[^3]
+## Fourth and fifth grade
 
----
+I liked robots and computers. In fourth grade, the school identified me for gifted programming. In the same classroom, a boy repeatedly insulted my parents and my family. He told me I would grow up to become a mass murderer.
 
-**Fourth and fifth grade.**
+The routine continued through fifth grade. He would provoke me, watch me get upset and then dismiss what he had said: *I was just kidding. Can’t you take a joke?* My distress became another reason to ridicule me. By fifth grade I was already selling myself short. I had begun to take the way I was treated as evidence of something wrong with me.
 
-I remember enjoying robots and computers and being identified for gifted programming. I also remember a classmate repeatedly insulting my family and telling me that I would grow up to be a mass murderer.
+I remember a teacher nearby during some of it and believe the teacher heard what was happening. I recall no intervention that stopped it. I do not know what the teacher heard, wrote down or told other staff.
 
-The pattern, as I recall it, was provocation followed by dismissal: *I was just kidding — can’t you take a joke?* My distress became material for more ridicule. It continued through fifth grade.
+The boy's father died during this period. I acknowledge that loss. It matters to what I said to him in sixth grade.
 
-I remember a teacher nearby during some of the abuse and believe the teacher heard it. I recall no intervention that stopped the pattern. What the teacher observed, documented, or did outside my presence remains a records question.
+## Sixth grade
 
-School became a place where I expected humiliation. The classmate’s father died during this period. I acknowledge that loss without treating it as a justification for the abuse I experienced.
+I was again in a class with the same boy. When the insults about my family resumed, I told him to “get a new father.” I knew his father was dead. It was a cruel thing to say.
 
----
+I remember the vice principal asking me whether I knew about the death. I denied it. He brought up the fact that we had shared a classroom in fourth grade. I do not remember him giving comparable attention to the abuse that had gone on in that classroom. He had reached into our history to establish what I knew about the boy; I want to know whether he also looked into what the boy had been doing to me.
 
-**Sixth grade.**
+The school could hold me responsible for my words and still recognize that I had been subjected to sustained abuse.
 
-In my account, I was placed in a class with the same student, and the insults resumed. I responded by telling the student to “get a new father.” I knew the father was dead. I recognize that the remark was cruel.
+Soon afterward, a group of students attacked me in the hallway. I understood that they were retaliating for the remark about the boy's father. Afterward the school took me out of regular classes and placed me in the library with another student whom I understood to have behavioral problems. I did not see the attackers taken out of class in the same way. I do not know what disciplinary action, if any, the school took against them.
 
-I remember the vice principal questioning whether I knew about the death and invoking our shared fourth-grade classroom history when I denied knowing. The earlier abuse did not receive comparable attention in that encounter, as I recall it. The district should establish what history staff considered and whether they investigated the ongoing victimization.
+Whatever the school intended by putting me in the library, I was the one who lost my place in the classroom.
 
-Shortly afterward, a group attacked me in the hallway. I understood it as retaliation for the remark. After the attack, I remember being removed from ordinary classroom participation and placed in the library with another student whom I understood to have behavioral problems. I did not see comparable removal of the aggressors. Their discipline, if any, remains unknown to me.
+The school psychologist later came into the cafeteria during lunch and retrieved me in front of my peers. By then I had been questioned, attacked in the hallway and removed from class. Being called out in front of everyone felt like one more public judgment.
 
-The school psychologist later retrieved me from the cafeteria during lunch, in front of my peers. I experienced that public retrieval as another sign that I was the child requiring correction.
+The other students could see who was removed from class and who was called away at lunch. I do not know what they made of it. I want the school to explain why I was put in the library, what the psychologist had been told and what it did to restore my place in the classroom.
 
-The district can answer why the referral occurred that way, what information the psychologist received, and what action addressed the aggression alongside the referral.
+Other children have reported being disciplined for defending themselves.[^2] In an experiment with hypothetical incidents, teachers blamed angry victims more heavily; interviews with bullied children also describe protective separation that turned into isolation.[^3][^4] Research on peer standing and school mental-health stigma helps explain why visible treatment by adults matters.[^5][^6][^7] The companion essay examines these findings in more detail.
 
-I recall suicidal ideation beginning during this sixth-grade period. I describe turning the explanation inward: if every response made matters worse, perhaps something was wrong with me. A meta-analysis found associations between bullying involvement and suicidal ideation and behavior; that finding supplies context without establishing the cause of my experience.[^4]
+I remember suicidal thoughts beginning during sixth grade. The people in charge of the school seemed to see something wrong with me, and I began to see myself that way too.
 
-Smith and Freyd’s institutional-betrayal framework examines failures by institutions on which people depend for safety.[^5] It helps frame the inquiry into the school’s response. The personal account and the institutional records are still needed to establish what happened here.
+Bullying is associated with self-blame and suicidal thoughts and behavior.[^8][^9]
 
----
+The adults decided who stayed in class, who was disciplined and who got help. I depended on them to keep me safe.
 
-**Seventh grade.**
+## Seventh grade
 
-I describe the later beating as a coerced, one-sided assault. I remember the plan being discussed on a school bus loudly enough to be within the driver’s hearing. Whether the driver heard or understood the plan is a records and witness question for the district’s review.
+The next year, a beating was arranged on a school bus. I remember the discussion being loud enough for the driver to hear, although I cannot say whether the driver actually heard or understood it. My peers coerced me into going with another student to the playground of a district elementary school.
 
-I went with another student to a district playground. A peer struck my body and head repeatedly. I recall never fighting back.
+I was struck repeatedly in the head and body. I never fought back. An older student, whom I understood to have more standing in the group, came over and said, “Fight him or fight me.” I refused. I remember him looking at the boy who was hitting me and nodding. The beating went on.
 
-Partway through, an older peer whom I perceived as higher in the group’s hierarchy arrived. I remember the ultimatum: “Fight him or fight me.” I refused. I specifically remember the older peer looking toward the assailant and nodding. The beating continued.
+I remember seeing stars. I came to school the next morning with bruises on my face. A teacher noticed and sent me to the administration. I was chastised for having “attended the fight” and sent back to class. I received no nursing assessment or medical evaluation of the head injuries.
 
-I experienced that arrival and continued violence as group enforcement. The remembered words, nod, and sequence support asking about the older peer’s involvement. They do not establish every participant’s motive.
+I had gone there under coercion and refused to fight. Calling it a fight obscured the one-sided beating. The administration focused on why I had gone there. I was visibly injured.
 
-I remember seeing stars during the blows. The next morning, my face was visibly bruised. A teacher sent me to administration. I recall being chastised for having “attended the fight” and returned to class without a nursing assessment or medical evaluation.
+The violence had moved beyond the sustained insults of one student. The hallway attack involved a group, and an older peer demanded that I fight during the later assault.
 
-For me, that characterization omitted the coercion, my refusal to fight, and the one-sided blows. The district should explain what staff asked, recorded, and communicated, whether my parents were contacted, and what medical or protective steps were taken.
+Current concussion guidance calls for medical assessment and referral when symptoms suggest concussion.[^10][^11] Research links more frequent group bullying with less successful school intervention.[^12]
 
-CDC guidance recognizes concussion as a traumatic brain injury and calls for attention to symptoms after a blow or jolt to the head or body.[^6][^7] Current school materials recommend monitoring and referral when symptoms suggest concussion; pediatric sports guidance likewise emphasizes identification and medical assessment.[^8][^9] These are current clinical sources. The district must identify the procedures in force at the time.
+I was no longer doing as well in school after the beating.
 
-The lack of an examination leaves diagnostic uncertainty. It also leaves an answerable institutional question: why was a visibly injured child returned to class without the assessment I recall needing?
+Children diagnosed with assault-related concussions also reported falling grades more often than those with sports or recreation-related concussions.[^13]
 
----
+Within a year I moved from honors English into general education.
 
-**The middle-school graduation party.**
+## The middle-school graduation party
 
-At a graduation party on an off-duty police officer’s property, I remember a classmate approaching with roughly ten peers behind him. The classmate punched me in the testicles. I collapsed and recall pain with walking for the next day.
+At a graduation party on an off-duty police officer’s property, a classmate came toward me with roughly ten other students behind him. He punched me in the testicles. I collapsed and remember that it hurt to walk the next day.
 
-The officer watched without intervening or arranging medical help. I know of no parent notification, report, referral, complaint, or protective action resulting from the event.
+The officer watched and, to my knowledge, did nothing to stop the assault or arrange medical care. I know of no parent notification, complaint, report or protective action. In response to my later records inquiry, the police department supplied the officer’s death notice but no incident report or record of intervention. The department’s response is not reproduced here.
 
-The department later produced the officer’s death notice but no incident report or record of intervention. The essay does not independently verify that records response. The inquiry asks what was created, retained, searched, or destroyed.
+An officer was present, and I was a child. By then I had already been beaten and sent back to class without medical care. I remember the officer's failure to act as another reason to distrust the adults who were supposed to protect me.
 
-As I experienced it, the officer was both the adult present and a representative of protective authority. The non-response followed the assault and reinforced my distrust of adults charged with protecting me.
+## What stayed with me
 
----
+I remember grinding my teeth beginning the night of the seventh-grade beating or the next night. I have experienced it for more than three decades. I do not know what caused it. The companion research review examines that question and my later hearing symptoms.
 
-**What persisted.**
+I also have a lasting sense of threat. I remember going to school expecting ridicule or violence. I came to distrust the people I might otherwise have turned to for help. That distrust did not end when I left school.
 
-I recall teeth grinding beginning soon after the seventh-grade beating and persisting for more than three decades. Stress and anxiety can contribute to bruxism, including awake bruxism.[^10][^12] Evidence linking sleep bruxism with general anxiety symptoms is mixed.[^11] The reported timing does not establish that the beating caused the grinding.
+Reliable adult support matters to children facing prolonged adversity.[^14] Studies of childhood bullying have found associations with distress and social difficulties in adulthood; adults interviewed by Lidberg and colleagues recalled inadequate help at school and lasting insecurity.[^15][^16][^17][^18] The companion essay also examines research on recovery and supportive relationships.
 
-I also describe a lasting sense of threat. Research on toxic stress explains how prolonged adversity can affect development and stress-response systems, particularly without reliable supportive relationships.[^13][^14] These general mechanisms do not diagnose my nervous system or reconstruct what happened biologically in this case.
+My technical work, musical career and consulting practice are also part of my history. They do not answer the questions about what the adults did when I was a child, or settle the effects those experiences had on my life.
 
-The original ACE study found graded associations between childhood adversity and later health risks.[^15] Its categories do not capture every form of peer violence or institutional failure. Research on bullying separately associates victimization with later mental-health, social, and other difficulties.[^16][^17][^18] Population findings provide context for my reported experience, rather than an individual causal forecast.
+## What I am asking the institutions to do
 
-My grades declined after the beating, and within a year I was moved from honors English into general education. I remember school becoming a place where I braced for ridicule, violence, and disbelief. I believe those experiences damaged my willingness to engage with institutions. The records could help establish the timing of the academic change and whether staff assessed injury, distress, or continuing victimization before changing my placement.
-
----
-
-**What accountability requires.**
-
-The repeated pattern in my account is that adults acted visibly on the targeted child while I saw little protection or consequence for the aggressors. That is the basis for the inquiry. It does not require knowing the adults’ private motives or what every bystander believed.
-
-Current bullying-prevention guidance emphasizes school policies, investigation, documented response, and attention to the wider environment.[^19][^20] Child Welfare Information Gateway describes mandatory reporting as a framework governed by jurisdiction-specific laws.[^21] These sources inform proposed safeguards; they do not establish a particular employee’s historical legal liability.
-
-The district should account for its handling of the bullying, retaliatory hallway attack, library placement, public psychological referral, and later head injuries. The department should account for the officer’s reported non-response and the subsequent records search.
-
-Protection should include action against aggression, discreet support for the targeted child, appropriate medical assessment, parent communication, and documented follow-up. Reporting duties and referral responsibilities should be clear to the adults entrusted with children. Those are proposed safeguards, alongside the request to identify the actual rules then in force.
-
-Institutional-courage research examines transparent and supportive responses to wrongdoing, including in workplace harassment contexts.[^22] Applying it here is an argument for accountability and repair across a different setting.
+I know how I experienced these events. The school and the police department have their own records, or may once have had them. I am asking them to investigate their decisions and the conditions in which I was attending school.
 
 The unanswered questions are concrete:
 
-1. What did staff observe, document, and communicate about the bullying and assaults?
-2. What action addressed the aggressors, the targeted child’s safety, and my visible injuries?
-3. What records concern the officer’s response at the party and any department review?
-4. Which medical, reporting, protective, and retention procedures applied then, and which apply today?
+1. What did teachers and administrators observe, document and communicate about the years of bullying and the subsequent assaults?
+2. What did the school do to stop the aggression and protect me? Why was I put in the library, how was the psychological referral arranged, and what was done about my visible injuries? Were my parents contacted, and did anyone investigate the violence and possible head injury before changing my academic placement?
+3. What records concern the officer’s response at the graduation party and any subsequent department review? Were my parents notified?
+4. Which medical, reporting, protective and records-retention procedures applied then, and which apply today?
 
-Records never created, lost, destroyed under a retention schedule, or withheld are different possibilities. The institutions should identify their searches and the basis for each conclusion.
+When a child is attacked, the adults should stop the violence, arrange medical assessment when warranted, keep the child in class when it is safe, offer psychological support discreetly, contact parents as appropriate and check afterward that the child is safe. School-wide prevention guidance and research support that approach; reporting duties depend on the law and procedures in force at the time.[^19][^20][^21]
 
-I describe myself as a child who needed protection and care. The adults’ intentions remain uncertain. Their decisions, and the records that could explain them, are the subject of the request.
+The records search should distinguish what was never written down from what was lost, lawfully destroyed or withheld. The institutions should explain what they searched and what they can establish. Research on institutional courage, including studies in workplaces, offers a framework for responding openly and supportively to reports of harm.[^22]
 
----
+For a long time I have measured these events by how little the adults seemed to make of them. I was a child who needed help. The district and the police department can examine what their staff did with the responsibility they had. I am asking them to do that now.
 
 ## Notes
 
-[^1]: CDC, "Bullying," *Youth Violence Prevention* (definition of bullying includes unwanted aggressive behavior, observed or perceived power imbalance, and repetition or likely repetition; potential harms include physical, psychological, social, or educational harm).  
-<https://www.cdc.gov/youth-violence/about/about-bullying.html>
+[^1]: Smith, C. P., & Freyd, J. J. (2014). Institutional betrayal. *American Psychologist, 69*(6), 575–587. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/25197837/). [doi:10.1037/a0037564](https://doi.org/10.1037/a0037564). [Accepted author manuscript](https://dynamic.uoregon.edu/jjf/articles/sfinpress.pdf).
 
-[^2]: StopBullying.gov, "Long-Term Effects of Bullying" (children who are bullied can experience negative physical, social, emotional, academic, and mental-health issues that may last into adulthood).
-<https://www.stopbullying.gov/bullying/effects>
+[^2]: Higgins, E. M., Fisher, B. W., & Nation, M. (2020). Seeing and responding: How students perceive school personnel to fail to respond to bullying. *Journal of Qualitative Criminal Justice & Criminology, 8*(2). [Full text](https://qualitativecriminology.pubpub.org/pub/v8i2p1/release/2). [doi:10.21428/88de04a1.fce361d6](https://doi.org/10.21428/88de04a1.fce361d6).
 
-[^3]: National Academies of Sciences, Engineering, and Medicine, *Preventing Bullying Through Science, Policy, and Practice* (2016), DOI: 10.17226/23482.  
-<https://nap.nationalacademies.org/catalog/23482/preventing-bullying-through-science-policy-and-practice>
+[^3]: Sokol, N., Bussey, K., & Rapee, R. M. (2016). The impact of victims’ responses on teacher reactions to bullying. *Teaching and Teacher Education, 55*, 78–87. [doi:10.1016/j.tate.2015.11.002](https://doi.org/10.1016/j.tate.2015.11.002).
 
-[^4]: Holt MK, Vivolo-Kantor AM, Polanin JR, et al., "Bullying and Suicidal Ideation and Behaviors: A Meta-Analysis," *Pediatrics* (2015).  
+[^4]: Bjereld, Y., Daneback, K., & Mishna, F. (2021). Adults’ responses to bullying: The victimized youth’s perspectives. *Research Papers in Education, 36*(3), 257–274. First published online in 2019. [Full text](https://doi.org/10.1080/02671522.2019.1646793).
+
+[^5]: Gronholm, P. C., Nye, E., & Michelson, D. (2018). Stigma related to targeted school-based mental health interventions: A systematic review of qualitative evidence. *Journal of Affective Disorders, 240*, 17–26. [doi:10.1016/j.jad.2018.07.023](https://doi.org/10.1016/j.jad.2018.07.023).
+
+[^6]: Hendrickx, M. M. H. G., Mainhard, M. T., Oudman, S., Boor-Klip, H. J., & Brekelmans, M. (2017). Teacher behavior and peer liking and disliking: The teacher as a social referent for peer status. *Journal of Educational Psychology, 109*(4), 546–558. [doi:10.1037/edu0000157](https://doi.org/10.1037/edu0000157).
+
+[^7]: Demol, K., Verschueren, K., Salmivalli, C., & Colpin, H. (2020). Perceived teacher responses to bullying influence students’ social cognitions. *Frontiers in Psychology, 11*, 592582. [Full text](https://doi.org/10.3389/fpsyg.2020.592582).
+
+[^8]: Schacter, H. L., White, S. J., Chang, V. Y., & Juvonen, J. (2015). “Why me?”: Characterological self-blame and continued victimization in the first year of middle school. *Journal of Clinical Child & Adolescent Psychology, 44*(3), 446–455. [doi:10.1080/15374416.2013.865194](https://doi.org/10.1080/15374416.2013.865194).
+
+[^9]: Holt MK, Vivolo-Kantor AM, Polanin JR, et al., "Bullying and Suicidal Ideation and Behaviors: A Meta-Analysis," *Pediatrics* (2015).  
 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4702491/>
 
-[^5]: Smith CP and Freyd JJ, "Institutional Betrayal," *American Psychologist* (2014).  
-<https://pubmed.ncbi.nlm.nih.gov/25197837/>
-
-[^6]: CDC HEADS UP, "Concussion Basics" (concussion is a type of traumatic brain injury; adults should watch for signs and symptoms after a bump, blow, or jolt to the head or body).  
-<https://www.cdc.gov/heads-up/about/index.html>
-
-[^7]: CDC HEADS UP, "Signs and Symptoms of Concussion" (danger signs and symptom patterns after possible concussion).  
+[^10]: CDC HEADS UP, "Signs and Symptoms of Concussion" (danger signs and symptom patterns after possible concussion).  
 <https://www.cdc.gov/heads-up/signs-symptoms/index.html>
 
-[^8]: CDC HEADS UP, "Concussion Signs and Symptoms Checklist" (school checklist recommending monitoring and referral to a healthcare professional with experience evaluating concussion when signs or symptoms appear after a bump, blow, or jolt to the head).  
+[^11]: CDC HEADS UP, "Concussion Signs and Symptoms Checklist" (school checklist recommending monitoring and referral to a healthcare professional with experience evaluating concussion when signs or symptoms appear after a bump, blow, or jolt to the head).  
 <https://www.cdc.gov/heads-up/media/pdfs/schools/TBI_schools_checklist_508-a.pdf>
 
-[^9]: Halstead ME, Walter KD, Moffatt K, et al., "Sport-Related Concussion in Children and Adolescents," *Pediatrics* (American Academy of Pediatrics, 2018).  
-<https://publications.aap.org/pediatrics/article/142/6/e20183074/37534/Sport-Related-Concussion-in-Children-and>
+[^12]: Rigby, K. (2020). How teachers deal with cases of bullying at school: What victims say. *International Journal of Environmental Research and Public Health, 17*(7), 2338. [Full text](https://doi.org/10.3390/ijerph17072338).
 
-[^10]: Mayo Clinic, "Teeth grinding (bruxism) -- Symptoms and causes" (awake bruxism may be due to anxiety, stress, anger, frustration, or tension; bruxism may also be a coping strategy or habit).  
-<https://www.mayoclinic.org/diseases-conditions/bruxism/symptoms-causes/syc-20356095>
+[^13]: Means, M. J., Myers, R. K., Master, C. L., Arbogast, K. B., Fein, J. A., & Corwin, D. J. (2022). Assault-related concussion in a pediatric population. *Pediatric Emergency Care, 38*(9), e1503–e1507. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10062197/). [doi:10.1097/PEC.0000000000002664](https://doi.org/10.1097/PEC.0000000000002664).
 
-[^11]: Polmann H, Domingos FL, Melo G, et al., "Association between sleep bruxism and anxiety symptoms in adults: A systematic review," *Journal of Oral Rehabilitation* (2019; findings were mixed for general anxiety symptoms).
-<https://pubmed.ncbi.nlm.nih.gov/30805947/>
-
-[^12]: Lal SJ, Sankari A, and Weber KK, "Bruxism Management," *StatPearls* (updated 2024; identifies anxiety as a common risk factor associated with sleep bruxism and describes awake bruxism as often associated with stress and heightened alertness).
-<https://www.ncbi.nlm.nih.gov/books/NBK482466/>
-
-[^13]: Center on the Developing Child at Harvard University, "Toxic Stress" (excessive or prolonged activation of stress-response systems can disrupt healthy brain architecture and other bodily systems; supportive relationships can buffer stress response).  
+[^14]: Center on the Developing Child at Harvard University, "Toxic Stress" (excessive or prolonged activation of stress-response systems can disrupt healthy brain architecture and other bodily systems; supportive relationships can buffer stress response).  
 <https://developingchild.harvard.edu/key-concept/toxic-stress/>
 
-[^14]: CDC, "About Adverse Childhood Experiences" (ACEs are potentially traumatic events that occur in childhood and can undermine safety, stability, and bonding).  
-<https://www.cdc.gov/aces/about/index.html>
-
-[^15]: Felitti VJ, Anda RF, Nordenberg D, et al., "Relationship of Childhood Abuse and Household Dysfunction to Many of the Leading Causes of Death in Adults," *American Journal of Preventive Medicine* (1998).  
-<https://pubmed.ncbi.nlm.nih.gov/9635069/>
-
-[^16]: Takizawa R, Maughan B, and Arseneault L, "Adult Health Outcomes of Childhood Bullying Victimization: Evidence From a Five-Decade Longitudinal British Birth Cohort," *American Journal of Psychiatry* (2014).  
+[^15]: Takizawa R, Maughan B, and Arseneault L, "Adult Health Outcomes of Childhood Bullying Victimization: Evidence From a Five-Decade Longitudinal British Birth Cohort," *American Journal of Psychiatry* (2014).  
 <https://pubmed.ncbi.nlm.nih.gov/24743774/>
 
-[^17]: Arseneault L, "The long-term impact of bullying victimization on mental health," *World Psychiatry* (2017).  
+[^16]: Arseneault L, "The long-term impact of bullying victimization on mental health," *World Psychiatry* (2017).  
 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5269482/>
 
-[^18]: Moore SE, Norman RE, Suetani S, et al., "Consequences of bullying victimization in childhood and adolescence: A systematic review and meta-analysis," *World Journal of Psychiatry* (2017).  
+[^17]: Moore SE, Norman RE, Suetani S, et al., "Consequences of bullying victimization in childhood and adolescence: A systematic review and meta-analysis," *World Journal of Psychiatry* (2017).  
 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5371173/>
 
-[^19]: StopBullying.gov, "Laws, Policies & Regulations" (most state laws, policies, and regulations require districts and schools to implement bullying policy and procedures to investigate and respond).  
-<https://www.stopbullying.gov/resources/laws>
+[^18]: Lidberg, J., Berne, S., & Frisén, A. (2023). Challenges in emerging adulthood related to the impact of childhood bullying victimization. *Emerging Adulthood, 11*(2), 346–364. [Full text](https://doi.org/10.1177/21676968211051475).
+
+[^19]: National Academies of Sciences, Engineering, and Medicine, *Preventing Bullying Through Science, Policy, and Practice* (2016), DOI: 10.17226/23482.  
+<https://nap.nationalacademies.org/catalog/23482/preventing-bullying-through-science-policy-and-practice>
 
 [^20]: StopBullying.gov, "Common Components in State Anti-Bullying Laws, Policies and Regulations" (model components include taking every incident seriously, definitions, procedures, and recognition of effects on learning, school safety, engagement, and climate).  
 <https://www.stopbullying.gov/resources/laws/key-components>

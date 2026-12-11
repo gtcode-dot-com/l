@@ -139,6 +139,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-02T02:46:06.444436+00:00"
   },
+  "news/ai-research/a-new-model-helps-ai-and-humans-team-up-effectively": {
+    "slug": "news/ai-research/a-new-model-helps-ai-and-humans-team-up-effectively",
+    "meta_description": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A new model helps AI and humans team up effectively\",\n  \"description\": \"MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve...\",\n  \"datePublished\": \"2026-12-11T03:55:03.477477+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:03.477477+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130\"\n  },\n  \"url\": \"https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:34.866935+00:00"
+  },
   "news/ai-research/a-new-unique-ai-dataset-for-animating-amateur-drawings": {
     "slug": "news/ai-research/a-new-unique-ai-dataset-for-animating-amateur-drawings",
     "meta_description": "A novel dataset of 180,000 annotated amateur drawings is released with animation code to help AI researchers innovate in digital-physical experiences an...",
@@ -208,6 +215,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Accelerating vision-language models with LFM2.5-VL-DSpark\",\n  \"description\": \"Today, we release an experimental DSpark draft model for our vision-language model (VLM) LFM2.5-VL-3B . As with our recently released LFM2.\",\n  \"datePublished\": \"2026-10-07T01:16:30.852093+00:00\",\n  \"dateModified\": \"2026-10-07T01:16:30.852093+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark\"\n  },\n  \"url\": \"https://huggingface.co/blog/LiquidAI/lfm2-5-vl-dspark\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-07T01:17:25.321365+00:00"
+  },
+  "news/ai-research/accurate-scientific-data-curation-and-citation-verification-with-google-antigravity": {
+    "slug": "news/ai-research/accurate-scientific-data-curation-and-citation-verification-with-google-antigravity",
+    "meta_description": "December 1, 2026 Science Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl Copied To help researchers spend less time combing...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Accurate scientific data curation and citation verification with Google Antigravity\",\n  \"description\": \"December 1, 2026 Science Anoushka Mazumdar, Lindsay Willmore, Taylan Cemgil, and Johannes Welbl Copied To help researchers spend less time combing...\",\n  \"datePublished\": \"2026-12-11T03:55:05.937972+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:05.937972+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity\"\n  },\n  \"url\": \"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:34.431263+00:00"
   },
   "news/ai-research/adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling": {
     "slug": "news/ai-research/adaptive-parallel-reasoning-the-next-paradigm-in-efficient-inference-scaling",
@@ -733,6 +747,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Car-GPT: Could LLMs finally make self-driving cars happen?\",\n  \"description\": \"In 1928, London was in the middle of a terrible health crisis, devastated by bacterial diseases like pneumonia, tuberculosis, and meningitis.\",\n  \"datePublished\": \"2026-02-25T05:16:58.381142+00:00\",\n  \"dateModified\": \"2026-02-25T05:16:58.381142+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thegradient.pub/car-gpt\"\n  },\n  \"url\": \"https://thegradient.pub/car-gpt\"\n}",
     "agent_callout": "",
     "generated_at": "2026-02-25T05:17:22.727150+00:00"
+  },
+  "news/ai-research/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
+    "slug": "news/ai-research/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "meta_description": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CellGemma: Predicting cell responses to help accelerate cancer research\",\n  \"description\": \"Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate...\",\n  \"datePublished\": \"2026-12-11T03:55:04.835189+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:04.835189+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research\"\n  },\n  \"url\": \"https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:36.084225+00:00"
   },
   "news/ai-research/chris-bourg-named-vice-provost-and-barbara-k-ostrom-1978-director-of-the-mit-libraries": {
     "slug": "news/ai-research/chris-bourg-named-vice-provost-and-barbara-k-ostrom-1978-director-of-the-mit-libraries",
@@ -1518,6 +1539,13 @@
     "agent_callout": "",
     "generated_at": "2026-02-19T04:27:06.848866+00:00"
   },
+  "news/ai-research/harness-engineering-through-configuration-what-vakra-taught-cuga": {
+    "slug": "news/ai-research/harness-engineering-through-configuration-what-vakra-taught-cuga",
+    "meta_description": "&gt; TL;DR: &gt; How much can we improve an AI agent without changing its model? We tested &gt; CUGA &gt; , our open-source agent, on the &gt;...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Harness Engineering Through Configuration: What VAKRA Taught CUGA\",\n  \"description\": \"&gt; TL;DR: &gt; How much can we improve an AI agent without changing its model? We tested &gt; CUGA &gt; , our open-source agent, on the &gt;...\",\n  \"datePublished\": \"2026-12-11T03:55:07.073489+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:07.073489+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:35.251139+00:00"
+  },
   "news/ai-research/harness-scaffold-and-the-ai-agent-terms-worth-getting-right": {
     "slug": "news/ai-research/harness-scaffold-and-the-ai-agent-terms-worth-getting-right",
     "meta_description": "When a field evolves quickly, its vocabulary often evolves faster than its shared understanding. Terms start to blur, get reused in different...",
@@ -2280,6 +2308,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Introducing Daggr: Chain apps programmatically, inspect visually\",\n  \"description\": \"TL;DR: Daggr is a new, open-source Python library for building AI workflows that connect Gradio apps, ML models, and custom functions.\",\n  \"datePublished\": \"2026-01-29T20:15:32.152634+00:00\",\n  \"dateModified\": \"2026-01-29T20:15:32.152634+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/daggr\"\n  },\n  \"url\": \"https://huggingface.co/blog/daggr\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:15.063197+00:00"
+  },
+  "news/ai-research/introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-environments": {
+    "slug": "news/ai-research/introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-environments",
+    "meta_description": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code [](https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments\",\n  \"description\": \"📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code [](https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.\",\n  \"datePublished\": \"2026-12-11T03:55:06.499934+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:06.499934+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/allenai/dr-tulu2\"\n  },\n  \"url\": \"https://huggingface.co/blog/allenai/dr-tulu2\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:35.626137+00:00"
   },
   "news/ai-research/introducing-falcon-asr": {
     "slug": "news/ai-research/introducing-falcon-asr",
@@ -9834,6 +9869,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-13T01:17:35.061892+00:00"
   },
+  "news/ai-security/hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deliver-remote-access-malware": {
+    "slug": "news/ai-security/hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deliver-remote-access-malware",
+    "meta_description": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files...\",\n  \"datePublished\": \"2026-12-11T03:54:48.780713+00:00\",\n  \"dateModified\": \"2026-12-11T03:54:48.780713+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:33.666432+00:00"
+  },
   "news/ai-security/hackers-use-compromised-connectwise-credential-to-sign-in-to-173-microsoft-365-tenants": {
     "slug": "news/ai-security/hackers-use-compromised-connectwise-credential-to-sign-in-to-173-microsoft-365-tenants",
     "meta_description": "Cybersecurity researchers are sounding the alarm related to an active campaign in which unknown threat actors are abusing a compromised Microsoft...",
@@ -10092,6 +10134,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How to Integrate AI into Modern SOC Workflows\",\n  \"description\": \"Artificial intelligence (AI) is making its way into security operations quickly, but many practitioners are still struggling to turn early...\",\n  \"datePublished\": \"2025-12-30T12:15:13.543990+00:00\",\n  \"dateModified\": \"2025-12-30T12:15:13.543990+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/12/how-to-integrate-ai-into-modern-soc.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/12/how-to-integrate-ai-into-modern-soc.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:00.732540+00:00"
+  },
+  "news/ai-security/how-to-keep-your-security-picture-current-when-attackers-move-at-ai-speed": {
+    "slug": "news/ai-security/how-to-keep-your-security-picture-current-when-attackers-move-at-ai-speed",
+    "meta_description": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How to Keep Your Security Picture Current When Attackers Move at AI Speed\",\n  \"description\": \"Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a...\",\n  \"datePublished\": \"2026-12-11T03:54:48.379813+00:00\",\n  \"dateModified\": \"2026-12-11T03:54:48.379813+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:32.821312+00:00"
   },
   "news/ai-security/how-to-protect-your-saas-from-bot-attacks-with-safeline-waf": {
     "slug": "news/ai-security/how-to-protect-your-saas-from-bot-attacks-with-safeline-waf",
@@ -13117,6 +13166,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:05.941508+00:00"
   },
+  "news/ai-security/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control": {
+    "slug": "news/ai-security/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote-system-control",
+    "meta_description": "Ravie Lakshmanan Nov 27, 2026 Malware / Social Engineering Cybersecurity researchers have disclosed details of a cyber attack in which a threat...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control\",\n  \"description\": \"Ravie Lakshmanan Nov 27, 2026 Malware / Social Engineering Cybersecurity researchers have disclosed details of a cyber attack in which a threat...\",\n  \"datePublished\": \"2026-12-11T03:54:47.952332+00:00\",\n  \"dateModified\": \"2026-12-11T03:54:47.952332+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:33.302674+00:00"
+  },
   "news/ai-security/microsoft-struggles-to-restore-email-and-other-services-in-a-global-outage": {
     "slug": "news/ai-security/microsoft-struggles-to-restore-email-and-other-services-in-a-global-outage",
     "meta_description": "From Asia to the U.S., Microsoft’s outage involving services like Outlook and Teams has dragged on for hours and impacted users, companies and...",
@@ -14670,6 +14726,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Patch Tuesday, May 2026 Edition\",\n  \"description\": \"Artificial intelligence platforms may be just as susceptible to social engineering as human beings, but they are proving remarkably good at...\",\n  \"datePublished\": \"2026-05-14T21:14:34.929592+00:00\",\n  \"dateModified\": \"2026-05-14T21:14:34.929592+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/05/patch-tuesday-may-2026-edition\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/05/patch-tuesday-may-2026-edition\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-14T21:15:32.224567+00:00"
+  },
+  "news/ai-security/pcloud-password-manager-hit-by-cyber-attack-involving-email-address-exposure-and-login-attempts": {
+    "slug": "news/ai-security/pcloud-password-manager-hit-by-cyber-attack-involving-email-address-exposure-and-login-attempts",
+    "meta_description": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts\",\n  \"description\": \"Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being...\",\n  \"datePublished\": \"2026-12-11T03:54:47.115990+00:00\",\n  \"dateModified\": \"2026-12-11T03:54:47.115990+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:34.037538+00:00"
   },
   "news/ai-security/pentagon-designates-anthropic-supply-chain-risk-over-ai-military-dispute": {
     "slug": "news/ai-security/pentagon-designates-anthropic-supply-chain-risk-over-ai-military-dispute",
@@ -16392,6 +16455,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Survey of 100+ Energy Systems Reveals Critical OT Cybersecurity Gaps\",\n  \"description\": \"A study by OMICRON has revealed widespread cybersecurity gaps in the operational technology (OT) networks of substations, power plants, and...\",\n  \"datePublished\": \"2026-01-29T12:15:13.383667+00:00\",\n  \"dateModified\": \"2026-01-29T12:15:13.383667+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/survey-of-100-energy-systems-reveals.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/survey-of-100-energy-systems-reveals.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:00.908778+00:00"
+  },
+  "news/ai-security/suspected-vietnam-linked-hackers-target-southeast-asia-in-south-china-sea-espionage-campaign": {
+    "slug": "news/ai-security/suspected-vietnam-linked-hackers-target-southeast-asia-in-south-china-sea-espionage-campaign",
+    "meta_description": "Ravie Lakshmanan Nov 27, 2026 Cyber Espionage / Government Security A Vietnam-sponsored hacking group has been attributed to attacks targeting...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign\",\n  \"description\": \"Ravie Lakshmanan Nov 27, 2026 Cyber Espionage / Government Security A Vietnam-sponsored hacking group has been attributed to attacks targeting...\",\n  \"datePublished\": \"2026-12-11T03:54:47.574872+00:00\",\n  \"dateModified\": \"2026-12-11T03:54:47.574872+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:32.416690+00:00"
   },
   "news/ai-security/swinney-calls-for-swift-and-decisive-action-in-tackling-climate-crisis": {
     "slug": "news/ai-security/swinney-calls-for-swift-and-decisive-action-in-tackling-climate-crisis",
@@ -19438,6 +19508,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-16T08:16:11.313599+00:00"
   },
+  "news/comp-journalism/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers": {
+    "slug": "news/comp-journalism/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers",
+    "meta_description": "AI &amp; Journalism AI Search &amp; Platforms Search &amp; Platforms Audience &amp; Creators Audience &amp; Creators Local News Local News...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Apple will pay publishers to feature news in Siri AI answers\",\n  \"description\": \"AI &amp; Journalism AI Search &amp; Platforms Search &amp; Platforms Audience &amp; Creators Audience &amp; Creators Local News Local News...\",\n  \"datePublished\": \"2026-12-11T03:55:22.318724+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:22.318724+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:36.443614+00:00"
+  },
   "news/comp-journalism/around-90-of-uk-local-news-agencies-appear-to-have-closed-since-the-1980s": {
     "slug": "news/comp-journalism/around-90-of-uk-local-news-agencies-appear-to-have-closed-since-the-1980s",
     "meta_description": "Former news agency chief Don Leigh Britain’s once-thriving network of independent news agencies has shrunk from hundreds of businesses supplying...",
@@ -22028,6 +22105,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-09T04:46:32.966151+00:00"
   },
+  "news/comp-journalism/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s": {
+    "slug": "news/comp-journalism/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s",
+    "meta_description": "As some newsroom roles go the way of the dinosaurs, brand-new jobs are being born. An occasional series of Q&amp;As with people who are the first...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Meet the first-ever senior editor of talent partnerships at The Guardian U.S.\",\n  \"description\": \"As some newsroom roles go the way of the dinosaurs, brand-new jobs are being born. An occasional series of Q&amp;As with people who are the first...\",\n  \"datePublished\": \"2026-12-11T03:55:21.787109+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:21.787109+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:37.202024+00:00"
+  },
   "news/comp-journalism/mehdi-hasan-launches-zeteo-in-uk-with-line-up-of-star-left-wing-writers": {
     "slug": "news/comp-journalism/mehdi-hasan-launches-zeteo-in-uk-with-line-up-of-star-left-wing-writers",
     "meta_description": "Zeteo UK’s launch team. Picture: Zeteo Former MSNBC host Mehdi Hasan is launching his left-of-centre newsbrand Zeteo in the UK after surpassing...",
@@ -23225,6 +23309,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-04T03:33:06.188043+00:00"
   },
+  "news/comp-journalism/reuters-targets-wider-market-with-sports-launch": {
+    "slug": "news/comp-journalism/reuters-targets-wider-market-with-sports-launch",
+    "meta_description": "Reuters is aiming to capture a bigger chunk of the growing market for newsroom sport content with the launch of Reuters Sports.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Reuters targets wider market with sports launch\",\n  \"description\": \"Reuters is aiming to capture a bigger chunk of the growing market for newsroom sport content with the launch of Reuters Sports.\",\n  \"datePublished\": \"2026-12-11T03:55:26.286717+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:26.286717+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/reuters-targets-wider-market-with-sports-launch\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/reuters-targets-wider-market-with-sports-launch\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:37.944716+00:00"
+  },
   "news/comp-journalism/revealed-harry-legal-team-s-tactics-ahead-of-mail-privacy-trial": {
     "slug": "news/comp-journalism/revealed-harry-legal-team-s-tactics-ahead-of-mail-privacy-trial",
     "meta_description": "Sir Elton John and David Furnish (left) and Prince Harry (right) arrive at the High Court in London on Monday 27 March 2023 for a hearing in their...",
@@ -23484,6 +23575,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-02T10:16:18.342158+00:00"
   },
+  "news/comp-journalism/spectator-returns-to-revenue-growth-after-sale-to-paul-marshall": {
+    "slug": "news/comp-journalism/spectator-returns-to-revenue-growth-after-sale-to-paul-marshall",
+    "meta_description": "The Spectator returned to revenue growth, but not profit, in 2025 – its first full year under Sir Paul Marshall’s ownership.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Spectator returns to revenue growth after sale to Paul Marshall\",\n  \"description\": \"The Spectator returned to revenue growth, but not profit, in 2025 – its first full year under Sir Paul Marshall’s ownership.\",\n  \"datePublished\": \"2026-12-11T03:55:25.022813+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:25.022813+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/media_business/spectator-revenue-losses-2025\"\n  },\n  \"url\": \"https://pressgazette.co.uk/media_business/spectator-revenue-losses-2025\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:38.322801+00:00"
+  },
   "news/comp-journalism/sports-editor-who-spent-25-years-at-brighton-argus-dies-aged-64": {
     "slug": "news/comp-journalism/sports-editor-who-spent-25-years-at-brighton-argus-dies-aged-64",
     "meta_description": "Chris Giles, former sports editor for The Argus. Picture: Frank le Duc Former Brighton Argus sports editor Chris Giles, known as Gilesy, has died...",
@@ -23714,6 +23812,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The creator of Wordle is back with a new game about cryptic crosswords\",\n  \"description\": \"The quickest way to feel dumb, in my experience, is to attempt a cryptic crossword . As Simon Parkin explains in the New Yorker : > American, or...\",\n  \"datePublished\": \"2026-05-13T04:15:02.903865+00:00\",\n  \"dateModified\": \"2026-05-13T04:15:02.903865+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/03/the-creator-of-wordle-is-back-with-a-new-game-about-cryptic-crosswords\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/03/the-creator-of-wordle-is-back-with-a-new-game-about-cryptic-crosswords\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-13T04:15:19.786026+00:00"
+  },
+  "news/comp-journalism/the-december-daily-test-yourself-with-our-geolocation-challenge": {
+    "slug": "news/comp-journalism/the-december-daily-test-yourself-with-our-geolocation-challenge",
+    "meta_description": "December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The December Daily: Test Yourself With Our Geolocation Challenge\",\n  \"description\": \"December is here, and so is our new feature: The ‘December Daily’. We’ve gathered 31 photos of unknown locations and we’re asking you, should you...\",\n  \"datePublished\": \"2026-12-11T03:55:23.681976+00:00\",\n  \"dateModified\": \"2026-12-11T03:55:23.681976+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge\"\n  },\n  \"url\": \"https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-11T03:55:37.553911+00:00"
   },
   "news/comp-journalism/the-demand-for-news-video-is-growing-and-thats-a-good-thing-for-publishers": {
     "slug": "news/comp-journalism/the-demand-for-news-video-is-growing-and-thats-a-good-thing-for-publishers",
